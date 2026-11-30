@@ -2,39 +2,39 @@
   "quotes": [
     {
       "name": "上证指数",
-      "price": 3606.44,
-      "change": -0.05,
-      "change_pct": -0.0
+      "price": 3674.49,
+      "change": 68.0,
+      "change_pct": 1.89
     },
     {
       "name": "深证成指",
-      "price": 10814.02,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 11153.74,
+      "change": 339.72,
+      "change_pct": 3.14
     },
     {
       "name": "创业板指",
-      "price": 2443.96,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 2542.18,
+      "change": 98.22,
+      "change_pct": 4.02
     },
     {
       "name": "恒生指数",
-      "price": 22694.77,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 22902.43,
+      "change": 207.66,
+      "change_pct": 0.92
     },
     {
       "name": "腾讯控股",
-      "price": 363.0,
-      "change": 11.0,
-      "change_pct": 3.13
+      "price": 359.2,
+      "change": 7.2,
+      "change_pct": 2.05
     },
     {
       "name": "美元人民币",
-      "price": 6.6541,
-      "change": 0.0,
-      "change_pct": 0.0
+      "price": 6.6521,
+      "change": -0.002,
+      "change_pct": -0.03
     }
   ],
   "history": [
@@ -3118,42 +3118,42 @@
       "quotes": [
         {
           "name": "上证指数",
-          "price": 3606.44,
-          "change": -0.05,
-          "change_pct": -0.0
+          "price": 3674.49,
+          "change": 68.0,
+          "change_pct": 1.89
         },
         {
           "name": "深证成指",
-          "price": 10814.02,
-          "change": 0.0,
-          "change_pct": 0.0
+          "price": 11153.74,
+          "change": 339.72,
+          "change_pct": 3.14
         },
         {
           "name": "创业板指",
-          "price": 2443.96,
-          "change": 0.0,
-          "change_pct": 0.0
+          "price": 2542.18,
+          "change": 98.22,
+          "change_pct": 4.02
         },
         {
           "name": "恒生指数",
-          "price": 22694.77,
-          "change": 0.0,
-          "change_pct": 0.0
+          "price": 22902.43,
+          "change": 207.66,
+          "change_pct": 0.92
         },
         {
           "name": "腾讯控股",
-          "price": 363.0,
-          "change": 11.0,
-          "change_pct": 3.13
+          "price": 359.2,
+          "change": 7.2,
+          "change_pct": 2.05
         },
         {
           "name": "美元人民币",
-          "price": 6.6541,
-          "change": 0.0,
-          "change_pct": 0.0
+          "price": 6.6521,
+          "change": -0.002,
+          "change_pct": -0.03
         }
       ]
     }
   ],
-  "fetched_at": "2026-11-30T09:21:23+08:00"
+  "fetched_at": "2026-11-30T17:44:35+08:00"
 }
