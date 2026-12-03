@@ -2,39 +2,39 @@
   "quotes": [
     {
       "name": "上证指数",
-      "price": 3667.76,
-      "change": 14.54,
-      "change_pct": 0.4
+      "price": 3664.02,
+      "change": -3.74,
+      "change_pct": -0.1
     },
     {
       "name": "深证成指",
-      "price": 11062.43,
-      "change": 60.97,
-      "change_pct": 0.55
+      "price": 11035.2,
+      "change": -27.23,
+      "change_pct": -0.25
     },
     {
       "name": "创业板指",
-      "price": 2484.3,
-      "change": 15.21,
-      "change_pct": 0.62
+      "price": 2464.51,
+      "change": -19.79,
+      "change_pct": -0.8
     },
     {
       "name": "恒生指数",
-      "price": 22663.35,
-      "change": -137.54,
-      "change_pct": -0.6
+      "price": 22536.62,
+      "change": -126.73,
+      "change_pct": -0.56
     },
     {
       "name": "腾讯控股",
-      "price": 345.0,
-      "change": -5.0,
-      "change_pct": -1.43
+      "price": 341.8,
+      "change": -3.2,
+      "change_pct": -0.93
     },
     {
       "name": "美元人民币",
-      "price": 6.6607,
-      "change": -0.0025,
-      "change_pct": -0.04
+      "price": 6.6587,
+      "change": -0.002,
+      "change_pct": -0.03
     }
   ],
   "history": [
@@ -3235,7 +3235,48 @@
           "change_pct": -0.04
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "quotes": [
+        {
+          "name": "上证指数",
+          "price": 3664.02,
+          "change": -3.74,
+          "change_pct": -0.1
+        },
+        {
+          "name": "深证成指",
+          "price": 11035.2,
+          "change": -27.23,
+          "change_pct": -0.25
+        },
+        {
+          "name": "创业板指",
+          "price": 2464.51,
+          "change": -19.79,
+          "change_pct": -0.8
+        },
+        {
+          "name": "恒生指数",
+          "price": 22536.62,
+          "change": -126.73,
+          "change_pct": -0.56
+        },
+        {
+          "name": "腾讯控股",
+          "price": 341.8,
+          "change": -3.2,
+          "change_pct": -0.93
+        },
+        {
+          "name": "美元人民币",
+          "price": 6.6587,
+          "change": -0.002,
+          "change_pct": -0.03
+        }
+      ]
     }
   ],
-  "fetched_at": "2026-12-03T06:37:51+08:00"
+  "fetched_at": "2026-12-03T21:27:11+08:00"
 }
