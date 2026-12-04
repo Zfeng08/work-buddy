@@ -1,124 +1,140 @@
 {
   "items": [
     {
-      "title": "微软工程师揭秘：软件如何冒用 Win11 资源管理器发“恐吓”警告",
-      "link": "https://www.ithome.com/1/036/928.htm",
-      "summary": "IT之家 12 月 4 日消息，《The Old New Thing》博客 12 月 1 日更新博文，微软资深工程师 Raymond Chen 披露称，部分软件可通过向 Windows 资源管理器注入代码，借用其名义发出看似系统级的安全警告，从而误导用户。Raymond Chen 举例称罗布乐思（Roblox）的反作弊系统 Hyperion 曾向 Windows 资源管理器注入代码，并以资源管理器",
+      "title": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
+      "link": "https://www.ithome.com/1/037/280.htm",
+      "summary": "IT之家 12 月 4 日消息，据路透社刚刚报道，SK 海力士（SK hynix）旗下 Solidigm 美国子公司已放弃在纽约州北部建设 NAND 闪存芯片工厂的计划。纽约州州长凯西 · 霍楚尔（Kathy Hochul）的发言人也证实了该公司撤回投资计划。发言人表示，Solidigm 决定不再考虑扩大其在纽约州的业务，州政府对此感到失望，但尊重公司的决定。该发言人还表示，令人遗憾的是，特朗普政",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 07:10:49 GMT"
+      "published": "Fri, 04 Dec 2026 13:33:32 GMT"
     },
     {
-      "title": "荣耀官宣 Magic9 Pro Max 新年限定红色，本月亮相",
-      "link": "https://www.ithome.com/1/036/927.htm",
-      "summary": "IT之家 12 月 4 日消息，荣耀全球首席营销官关海涛今日宣布，荣耀 Magic9 Pro Max 将推出新年限定红色，并透露该配色将于本月举行的全球粉丝年会和第一届影像创作者年会上正式亮相。此前，荣耀MagicOS 已上线名为“赤光”的动态主题，整体以红色为主。关海涛表示，不少网友已经猜到了新主题与新配色之间的关联，并向大家送上新年祝福。此外，关海涛还透露，截至 2026 年第 47 周，荣耀",
+      "title": "飞牛 EVO Ultra 四 / 六盘位 NAS 发布：英特尔酷睿 Ultra X7 358H、万兆网口",
+      "link": "https://www.ithome.com/1/037/279.htm",
+      "summary": "IT之家 12 月 4 日消息，飞牛 EVO 系列新增“Ultra”型号，提供四盘位和六盘位两种型号，标配 32GB DDR5 内存 + 128GB 系统盘，可选多种东芝 / 希捷机械硬盘套装，价格将于 12 月 9 日揭晓。京东飞牛新品 EVO Ultra（32G DDR5 + 128G 系统盘）高性能 Intel Ultra X7 358H 万兆大容量家庭存储网络存储本地 AI NAS 智能体",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 07:07:06 GMT"
+      "published": "Fri, 04 Dec 2026 13:18:28 GMT"
     },
     {
-      "title": "中国电信柯瑞文：坚持“国芯训国模”，将适度超前算力建设",
-      "link": "https://www.ithome.com/1/036/926.htm",
-      "summary": "IT之家 12 月 4 日消息，12 月 4 日，2026 数智科技生态大会主论坛在广州举行。中国电信董事长柯瑞文出席大会并发表题为《智云筑基智惠新程》的主旨演讲。据介绍，截至 10 月，中国电信智能服务收入突破 80 亿元，同比增长 70% 以上；10 月当月 Token 调用规模超过 120 万亿，较年初增长 15 倍；重点“AI+”产品累计用户近 6000 万。柯瑞文表示，中国电信始终坚持“",
+      "title": "华为星跃折叠键盘上架：支持蓝牙 / 星闪多设备连接，1299 元",
+      "link": "https://www.ithome.com/1/037/277.htm",
+      "summary": "IT之家 12 月 4 日消息，华为星跃折叠键盘上架预约，提供黑、白两色可选，12 月 7 日 10:08 发售，建议零售价 1299 元。商品页面显示，该产品重量仅 186g，轻巧便携，拥有 30 天超长续航，支持蓝牙 / 星闪多设备连接。IT之家注意到，这款新品于上个月与华为首款鸿蒙小折叠电脑 MateBook Fold S 一同亮相。后者采用纵向几何设计，提供幻夜黑、天际白、云海蓝三种配色，",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 07:03:56 GMT"
+      "published": "Fri, 04 Dec 2026 13:04:30 GMT"
     },
     {
-      "title": "全球最佳转录 AI 模型：微软推出 MAI Transcribe 2.5，一小时音频 6 秒内转完",
-      "link": "https://www.ithome.com/1/036/925.htm",
-      "summary": "IT之家 12 月 4 日消息，微软昨日（12 月 3 日）发布博文，宣布推出新一代语音识别模型 MAI Transcribe 2.5，全面升级转录准确率、说话人区分、多语言支持与处理速度，转录 1 小时音频不到 6 秒。微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，MAI Transcribe 2.5 是全球最佳转录 AI 模型。售价方面，MAI Transcr",
+      "title": "广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一",
+      "link": "https://www.ithome.com/1/037/276.htm",
+      "summary": "IT之家 12 月 4 日消息，广汽集团今日发文，公布了 11 月充电站建设情况及最新网络布局数据。截至 11 月底，广汽能源自营充电桩累计达 33049 根，保有量位居车企第一。在全国充电网络布局方面，广汽已累计建成充电站 2594 座。其中，直流充电桩 22004 根，V2G 桩 386 根，网络覆盖全国 31 个省份的 242 座城市，并提出“核心城市直线 1 公里必有站”的目标。广汽 11",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:59:21 GMT"
+      "published": "Fri, 04 Dec 2026 12:58:13 GMT"
     },
     {
-      "title": "2026 年中国电子竞技产业报告发布：实际销售收入 300.61 亿元，用户规模接近 5 亿",
-      "link": "https://www.ithome.com/1/036/924.htm",
-      "summary": "IT之家 12 月 4 日消息，2026 年 12 月 4 日，2026 年度中国电竞产业年会在北京市石景山区顺利举办。中国音像与数字出版协会副秘书长、电竞工委主任委员唐贾军在大会上对外发布《2026 年中国电子竞技产业报告》，并对报告进行解读。IT之家从报告获悉，2026 年，中国电子竞技产业实际销售收入为 300.61 亿元，同比增长 2.49%，整体增长稳中有进。从收入构成看，直播收入仍是第",
+      "title": "AMD 发布锐龙芯片组驱动 8.11.26.148：支持 Win11/10，修复 I2C、PSP、PMF 等组件问题",
+      "link": "https://www.ithome.com/1/037/275.htm",
+      "summary": "IT之家 12 月 4 日消息，AMD 于当地时间 12 月 3 日发布了最新 Ryzen 芯片组驱动程序 8.11.26.148，支持 Windows 10 和 Windows 11 64 位系统，覆盖锐龙 9000、8000G、7000、5000、3000 系列处理器以及部分 Threadripper 平台，没有新增功能。根据 AMD 官方发布说明，此次更新涉及 AMD I2C、PSP、PPM",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:58:00 GMT"
+      "published": "Fri, 04 Dec 2026 12:52:15 GMT"
     },
     {
-      "title": "TCL 华星 1000Hz LCD 面板量产交付，打入 LG 高端 IPS 电竞屏供应链",
-      "link": "https://www.ithome.com/1/036/923.htm",
-      "summary": "IT之家 12 月 4 日消息，TCL 华星今日宣布实现 1000Hz LCD 面板的量产交付，并正式进入 LG 电子高端电竞显示器供应链。据介绍，LG 近期推出的全球首款量产原生 1000Hz FHD 电竞显示器 UltraGear 25G590B 正是搭载了 TCL 华星供应的 24.5 英寸 IPS 液晶面板。参考IT之家此前报道，该显示器已于今年 7 月上市，面向专业电竞市场，支持 192",
+      "title": "雷鸟 32U8B QD-Mini LED 显示器预售：31.5 英寸 4K 160Hz 双模、内置 NPU，3329 元",
+      "link": "https://www.ithome.com/1/037/274.htm",
+      "summary": "IT之家 12 月 4 日消息，雷鸟 32U8B 显示器现已开启预售，零售价 3329 元，首发补贴价 2996 元。这款显示器搭载了一块 31.5 英寸 Fast IPS 面板，支持 4K 160Hz / FHD 320Hz 一键双模切换，内置独立 NPU 芯片，在 FHD 320Hz 模式下对低分辨率信号实时智能补强，把画面观感重建至接近 4K，且不占用显卡性能。这款显示器搭载 QD-Mini",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:56:00 GMT"
+      "published": "Fri, 04 Dec 2026 12:49:58 GMT"
     },
     {
-      "title": "《生化危机：安魂曲》制作人：剧情 DLC 开发进展顺利",
-      "link": "https://www.ithome.com/1/036/922.htm",
-      "summary": "IT之家 12 月 4 日消息，《生化危机：安魂曲》获得了 2026 年索尼 PlayStation Partner Awards Japan / Asia 大奖，作品总监中西晃史和制作人熊泽雅登代表团队领奖。当地时间 3 日，据《Fami 通》报道，熊泽雅登介绍了 DLC 的开发情况。“我们收到了很多粉丝反馈，大家都说很享受这款游戏。我想，很多人都对 DLC 的内容感到好奇。不过，开发工作进展顺",
+      "title": "影石 Snap 自拍屏全新套装 12 月 8 日上线，兼具补光与手机支架功能",
+      "link": "https://www.ithome.com/1/037/273.htm",
+      "summary": "IT之家 12 月 4 日消息，影石今日宣布，Snap 全新套装将于 12 月 8 日 20:00 上线。作为一款自拍屏产品，该新品支持多种竖屏、横屏形态，提供补光版本，并且可以作为手机支架使用。IT之家注意到，影石 Insta360 于 3 月 5 日推出一款手机影像创新配件 —— Snap 手机自拍屏，基础版 499 元，补光版 599 元。该产品支持磁吸直连、实时预览、全平台兼容，目标彻底解",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:53:47 GMT"
+      "published": "Fri, 04 Dec 2026 12:47:55 GMT"
     },
     {
-      "title": "方程豹方程 S / S GT 首次 OTA 开启推送，新增比亚迪超级 AI 智能体迪迪虾",
-      "link": "https://www.ithome.com/1/036/921.htm",
-      "summary": "IT之家 12 月 4 日消息，比亚迪方程豹汽车今日宣布，方程 S / S GT 首次 OTA 开启推送，新增比亚迪超级 AI 智能体迪迪虾，此外还有 8 项新增功能与 15 项优化功能。IT之家附主要新增功能如下：新增超级 AI 智能体迪迪虾新增音乐 App 三分屏，支持分屏尺寸灵活切换，可直接看歌词、调音效等车家互联新增多个供应商视频流设备（智能摄像头和智能门锁）接入喜马拉雅应用首页内容个性化",
+      "title": "JetBrains 宣布 2027 年 2 月 1 日起涨价，中国大陆除外",
+      "link": "https://www.ithome.com/1/037/272.htm",
+      "summary": "IT之家 12 月 4 日消息，JetBrains 于 12 月 3 日发布公告，宣布自 2027 年 2 月 1 日起，上调旗下 IDE、.NET 工具、dotUltimate 以及 All Products Pack 订阅价格。不过，此次全球价格调整不涉及中国大陆地区，相关产品的官方人民币定价将继续维持现有水平。JetBrains 表示，此次调价主要是由于运营成本持续上升，包括产品所依赖的基础",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:52:21 GMT"
+      "published": "Fri, 04 Dec 2026 12:34:34 GMT"
     },
     {
-      "title": "NASA 欧罗巴快船飞掠地球：借助引力加速，预计 2030 年抵达木星",
-      "link": "https://www.ithome.com/1/036/919.htm",
-      "summary": "IT之家 12 月 4 日消息，美国东部时间 12 月 3 日 15 时 14 分（北京时间 12 月 4 日 4 时 14 分），NASA“欧罗巴快船”探测器近距离飞掠地球，借助地球引力加速飞往木星。据 NASA 喷气推进实验室（JPL）说明，该探测器飞掠高度约为 1950 至 2133 英里（IT之家注：约 3138 至 3433 公里），接近国际空间站轨道高度的 10 倍。JPL 表示，探测",
+      "title": "大疆 Osmo Pocket 4P 云台相机探索 / 长续航套装上架，12 月 9 日开售",
+      "link": "https://www.ithome.com/1/037/271.htm",
+      "summary": "IT之家 12 月 4 日消息，大疆 Osmo Pocket 4P 云台相机探索 / 长续航套装现已上架电商平台，将于 12 月 9 日 20:00 开售，具体售价暂未公布。在标准套装基础上，Osmo Pocket 4P 云台相机探索套装额外包含增广镜、续航手柄、取景遥控器、迷你三脚架、收纳包等配件；长续航套装额外包含续航手柄、迷你三脚架。据IT之家此前报道，6 月 15 日，大疆发布双主摄口袋电",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:47:22 GMT"
+      "published": "Fri, 04 Dec 2026 12:34:05 GMT"
     },
     {
-      "title": "《旅行青蛙》国服官宣继续运营，全平台下载入口、新用户注册及游戏充值功能恢复",
-      "link": "https://www.ithome.com/1/036/916.htm",
-      "summary": "IT之家 12 月 4 日消息，今天（4 日）下午，《旅行青蛙 · 中国之旅》发布继续运营公告。IT之家附上公告如下：亲爱的养蛙人：大家好！今天，我们想和大家分享一个好消息：经过持续沟通，《旅行青蛙 · 中国之旅》已与版权方就新的合作方案达成一致，原定于 2026 年 12 月 8 日停止运营的安排将不再执行，游戏将继续运营。在过去的几个月里，我们收到了许多养蛙人的留言、关心与鼓励。大家对小青蛙的",
+      "title": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%",
+      "link": "https://www.ithome.com/1/037/270.htm",
+      "summary": "IT之家 12 月 4 日消息，Counterpoint Research 今日发布《2026 年第三季度全球存储市场追踪报告》，三星（Samsung）以 24% 的比特出货量份额继续领跑，SK 海力士（SK hynix）以 21% 紧随其后。长江存储连续两个季度位居第三，市场份额为 16%，较去年同期提升近 4 个百分点。▲ 来源：Counterpoint Research《全球存储市场追踪报告",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:46:43 GMT"
+      "published": "Fri, 04 Dec 2026 12:29:18 GMT"
     },
     {
-      "title": "盛色推出“G53Max”23.8 英寸显示器：2K 210Hz，898 元",
-      "link": "https://www.ithome.com/1/036/918.htm",
-      "summary": "IT之家 12 月 4 日消息，盛色现已在京东上架型号为“G53Max”的 23.8 英寸显示器，该机主打 2K 210Hz，定价为 898 元，部分地区国补后低至 729 元。京东 SANC 盛色 G53Max 显示器 898 元直达链接该机配备一块 2560x1440 分辨率 210Hz 超频（原生 200Hz）Fast IPS 面板，显示器亮度 350 尼特，对比度 1000:1，显示器支持",
+      "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
+      "link": "https://www.ithome.com/1/037/268.htm",
+      "summary": "IT之家 12 月 4 日消息，据 TechCrunch 当地时间 12 月 3 日报道，美国多家银行被曝会将用户个人信息泄露给 Reddit 和 X 等广告平台，将用户个人信息变成了冰冷的钞票。其中有部分银行在收到用户在线开户申请时，会将其个人信息实时发送给 Reddit、X 等第三方广告及技术平台，其中包括社会安全号码（SSN）、电子邮箱、电话号码，部分情况下还涉及驾照号码、护照号码及银行账户",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:43:40 GMT"
+      "published": "Fri, 04 Dec 2026 12:19:22 GMT"
     },
     {
-      "title": "字节朱文佳回应“Seed 为何不蒸馏”：难以持续，且无法获得连贯、完整的方法论和经验",
-      "link": "https://www.ithome.com/1/036/917.htm",
-      "summary": "IT之家 12 月 4 日消息，据 The Information 此前报道，今年 7 月，字节跳动创始人张一鸣在 Seed 团队全体会议上明确表示，即使意味着暂时落后于竞争对手，公司也不会依赖 AI 蒸馏技术来改进其模型。据智能涌现报道，字节跳动 Seed 管理层朱文佳昨天（3 日）在 2026 字节跳动奖学金活动的现场进一步回应了 Seed 为什么不蒸馏。一方面是难以持续，价值越来越低；另一方",
+      "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+      "link": "https://www.ithome.com/1/037/267.htm",
+      "summary": "IT之家 12 月 4 日消息，安克今日宣布推出睡眠耳机 Sleep 4，现已开始预约，新品首发价 1699 元，首发补贴价 1299 元。这款耳机提供白色、蓝色、粉色三种配色；充电盒升级为 3 麦融合阵列，支持 360° 鼾声拾音监测，可精准识别鼾声音量与类型，耳机端 AI 实时分析并自适应调整播放的掩蔽音频，盖过鼾声起伏。降噪方面，Sleep 4 针对睡眠环境中常见的家电嗡鸣、车流轰鸣、邻里人",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:41:02 GMT"
+      "published": "Fri, 04 Dec 2026 12:15:29 GMT"
     },
     {
-      "title": "富士通公布 AI 模型优化技术 Kozuchi PHOTON，可实现多达 10 倍提速",
-      "link": "https://www.ithome.com/1/036/915.htm",
-      "summary": "IT之家 12 月 4 日消息，富士通 (Fujitsu) 日本当地时间今日公布了 AI 模型优化技术 Kozuchi PHOTON，宣称对于基于 Transformer 架构的 LLM 模型可实现多达 10 倍的提速。IT之家注意到，Kozuchi PHOTON 首先将文本解释为有意义的单元，通过自顶向下的分层避免频繁的全局计算，仅在需要时进行深入阅读，改善 LLM 模型在长上下文环境中的表现。",
+      "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
+      "link": "https://www.ithome.com/1/037/265.htm",
+      "summary": "IT之家 12 月 4 日消息，根据 Reddit 英伟达板块上的一篇热门文章，英伟达入门级显卡 RTX 5050 所采用的 GPU 芯片成本约为 39 美元，远超 2017 年旗舰卡 GTX 1080 Ti 的 24 美元。由于当下显卡价格居高不下，该话题迅速引发网友热议。从规格来看，GTX 1080 Ti 采用 GP102 核心，基于台积电 16nm 工艺制造，芯片面积为 471mm²，晶体管",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:33:47 GMT"
+      "published": "Fri, 04 Dec 2026 12:05:06 GMT"
     },
     {
-      "title": "麒麟 9030 Pro 芯片：华为 Mate80 Pro Max 风驰版 16+512G 8499 → 5499 元",
-      "link": "https://www.ithome.com/1/036/914.htm",
-      "summary": "华为 Mate80 Pro Max 风驰版今年 3 月开售，搭载隐藏式无感出风设计，16GB+512GB 版定价 8499 元。今日京东大部分地区支持政府补贴 500 元（本次国补限地区），折后 5499 元即可入手。学生用户再减 100 元，仅需 5399 元新低：京东 HUAWEI Mate 80 Pro Max 金 风驰版 16GB+512GB 国补后 5499 元直达链接京东 HUAWEI",
+      "title": "深蓝航天雷霆 RS 发动机单机累计热试车突破 1300 秒，达真实飞行时长 7 倍",
+      "link": "https://www.ithome.com/1/037/264.htm",
+      "summary": "IT之家 12 月 4 日消息，今日，深蓝航天宣布自主研制的 130 吨级雷霆 RS 针栓式液氧煤油发动机，历经 16 次连续热试车迭代考核，在额定工况条件下，单机地面热试车累计时长成功突破 1300 秒，取得研制阶段重要里程碑进展。IT之家从公告获悉，该累计时长达到一级真实飞行任务时长的 7 倍以上，验证了发动机在额定工况下工作的可靠性和性能参数的稳定性。本系列试车流程完整，发动机起动、稳态工作",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:30:44 GMT"
+      "published": "Fri, 04 Dec 2026 11:51:02 GMT"
     },
     {
-      "title": "CounterPoint 称 2026Q3 苹果 iPhone 均价首破 1000 美元，拿下全球 50% 智能手机收入",
-      "link": "https://www.ithome.com/1/036/913.htm",
-      "summary": "IT之家 12 月 4 日消息，市场研究机构 Counterpoint Research 昨日（12 月 3 日）发布报告，称在 2026 年第三季度苹果的 iPad、iPhone 和 MacBook 三大产品类别中，出货量份额与收入份额均实现同比增长，展现出较强的硬件业务韧性。其中，MacBook 表现最为亮眼：苹果在全球笔记本电脑出货量中的份额从去年同期的 11% 跃升至 20%，成为五大追踪",
+      "title": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
+      "link": "https://www.ithome.com/1/037/262.htm",
+      "summary": "洒拖（SATUO）LITE2 擦窗机器人日常 940 元，冬季可用，不伤玻璃胶条，今日仅需 398 元破冰新低。擦拭压力 50N，72 转 / min 同一点每分钟反复擦拭 58 次，清洁盘外扩 1cm 贴边不漏擦。先领 100 元加码券：点此领券点击下方卡片 → 售价下方可选“京东组合购”与官方推荐的凑单品一起下单下单页面选择“以旧换新” → 个护健康 → 电动牙刷（不回收）实付 448 元 6",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 04 Dec 2026 06:29:55 GMT"
+      "published": "Fri, 04 Dec 2026 11:40:54 GMT"
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "link": "https://sspai.com/post/120038",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
+      "source": "少数派",
+      "category": "效率工具",
+      "published": "Fri, 04 Dec 2026 18:39:05 +0800"
+    },
+    {
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "link": "https://sspai.com/post/119145",
+      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
+      "source": "少数派",
+      "category": "效率工具",
+      "published": "Fri, 04 Dec 2026 14:48:59 +0800"
     },
     {
       "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
@@ -185,20 +201,60 @@
       "published": "Wed, 02 Dec 2026 14:55:00 +0800"
     },
     {
-      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-      "link": "https://sspai.com/post/119867",
-      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
-      "source": "少数派",
-      "category": "效率工具",
-      "published": "Wed, 02 Dec 2026 11:37:05 +0800"
+      "title": "世界最大野生动物通道在加州启用",
+      "link": "https://www.solidot.org/story?sid=86078",
+      "summary": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路，旨在保护面临威胁的美洲狮，使其免受与汽车发生碰撞的伤害，防止因栖息地割裂导致的",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 18:17:02 +0800"
     },
     {
-      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-      "link": "https://sspai.com/post/119902",
-      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
-      "source": "少数派",
-      "category": "效率工具",
-      "published": "Wed, 02 Dec 2026 08:56:16 +0800"
+      "title": "亚马逊限制销售 AI 玩具",
+      "link": "https://www.solidot.org/story?sid=86077",
+      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 17:31:26 +0800"
+    },
+    {
+      "title": "Mastodon 5.0 释出",
+      "link": "https://www.solidot.org/story?sid=86076",
+      "summary": "去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移到单一页面；性能修正，在删除账号时减少向其它服务器发送的通知数量；用户可在侧边栏创建自定义信息流，能在不同信息流之间进行切换；侧边栏支持收起，等等。",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 16:26:55 +0800"
+    },
+    {
+      "title": "比特币币值跌至 5 万美元",
+      "link": "https://www.solidot.org/story?sid=86075",
+      "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背景下加密货币比特币跌至了两年来的最低点。比特币币值跌至 5 万美元左右。美国白宫表示，SpaceX、Google、Meta、英伟达、OpenAI 和Anthropic 的代表与特朗普政府的 AI 特别工作组进行了会晤，讨论了相关技术协议的细",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 15:53:51 +0800"
+    },
+    {
+      "title": "工信部起草人形机器人人机关系伦理标准",
+      "link": "https://www.solidot.org/story?sid=86074",
+      "summary": "工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制人类与人形机器人之间的过度情感陪伴，机器人需定期提醒用户它并非人类，在与人类进行身体接触前征得用户同意。新标准还要求设置一键关闭情感模式的功能，要求基本的安全与陪伴功能保持免费，不设任何付费门槛。中国是全球最大的人形机器人生产国，预计今年产",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 15:33:24 +0800"
+    },
+    {
+      "title": "今年冬季中国气温总体偏高",
+      "link": "https://www.solidot.org/story?sid=86073",
+      "summary": "中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中国气温总体偏高，但冷暖起伏大，冷空气过程和寒潮频次偏多，呈前冬冷、后冬暖，12 月上旬后期至 1 月上旬总体偏冷，1 月中旬至 2 月总体偏暖；冬季降水总体偏多，北方强降雪、南方阶段性低温雨雪冰冻灾害风险高。2026 年 9 月，赤道中东太",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 14:51:24 +0800"
+    },
+    {
+      "title": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+      "link": "https://www.solidot.org/story?sid=86072",
+      "summary": "根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物如何抵御病毒感染却知之甚少。例如有鳞爬行动物（或称有鳞类）包含 1 万 2000 多个现存物种，它们代表了一个经数亿年演化塑造而成的古老谱系。一些有鳞类（包括鬣蜥）能抵抗正黄病毒——这是一类蚊媒病原体，包括登革热病毒、寨卡病毒、西尼罗河病毒",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 14:43:09 +0800"
     },
     {
       "title": "水熊虫如何在无水条件下存活 30 年",
@@ -265,62 +321,6 @@
       "published": "Thu, 03 Dec 2026 16:47:51 +0800"
     },
     {
-      "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-      "link": "https://www.solidot.org/story?sid=86063",
-      "summary": "OpenAI 去年完成了公司架构调整，转变为一家营利性公司以方便筹集资金，原来的非营利组织则变成了 OpenAI 基金会，持有营利性公司 26% 的股权。根据 OpenAI 最新的税务申报文件，基金会所持股份的价值约为 1670 亿美元。这意味着其资产规模已超过礼来基金会(Lilly Endowment)和盖茨基金会等美国最大的个人慈善组织。OpenAI 基金会手中拥有的现金仍然很少，2025 年",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 15:52:47 +0800"
-    },
-    {
-      "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
-      "link": "https://www.solidot.org/story?sid=86062",
-      "summary": "币安律师找到了一种方法向没人知道位置的黑客递交法院命令：将其写进比特币区块链。周二早晨，一个比特币地址向 23,000 多个地址发送了小额款项；这些地址全都与 10 月针对币安的一起黑客攻击事件相关，币安被盗走了逾 60 亿美元的加密货币，其中约 30 亿美元的稳定币被追回，其余比特币等则被分散到了数以千计的地址。律师在比特币交易中附带了英文、中文和韩文信息，指引黑客查看托管在币安服务器上的法院文",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 15:05:41 +0800"
-    },
-    {
-      "title": "NSA 建议立即转向后量子加密",
-      "link": "https://www.solidot.org/story?sid=86060",
-      "summary": "NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政府，披露了目前使用的加密系统的安全问题。现代技术都依赖加密技术去实现安全通信和构建可信系统。当旧的加密系统发现弱点之后，过渡到更安全的后量子加密技术有助于确保长期安全。",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 13:47:58 +0800"
-    },
-    {
-      "title": "小行星 Bennu 发现含磷化合物",
-      "link": "https://www.solidot.org/story?sid=86059",
-      "summary": "研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的地质过程形成。含磷化合物常见于地球上的有机分子中，包括ATP(三磷酸腺苷)、DNA(脱氧核糖核酸)中的核酸、磷脂。其广泛存在表明，这些化合物早在生命起源之前就已大量出现，提示它们是在地球上产生或来自地外。之前很少在小行星这类地外天体上检测到",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 13:10:05 +0800"
-    },
-    {
-      "title": "玩家在 Steam 上减少原价购买游戏",
-      "link": "https://www.solidot.org/story?sid=86058",
-      "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的主要原因。平台优惠和会员奖励对玩家有较强的吸引力，44% 的用户会因此转向 Steam 以外的平台。36% 的用户看重第三方平台允许玩家交易、转售或赠送闲置激活",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 00:49:38 +0800"
-    },
-    {
-      "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
-      "link": "https://www.solidot.org/story?sid=86057",
-      "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存在数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下，如此强度的厄尔尼诺事件被认为是两千年一遇。但目前的气候下它正变成约 300 ",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Wed, 02 Dec 2026 23:21:00 +0800"
-    },
-    {
-      "title": "教师在帮助学生解难题上优于 AI",
-      "link": "https://www.solidot.org/story?sid=86056",
-      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意设定在 A-level 标准之上。学生被随机分到三组，分别获得人类教师、AI 辅导工具 Khanmigo Lite，禁用 AI 功能的网络搜索引擎的帮助。人类教",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Wed, 02 Dec 2026 22:58:23 +0800"
-    },
-    {
       "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
       "summary": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -345,9 +345,49 @@
       "published": "2026-11-20T00:07:30Z"
     },
     {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 200 # Comments: 35",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 09:15:31 +0000"
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "link": "https://tornikeo.com/avoiding-embarrassment/",
+      "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 208 # Comments: 120",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 07:29:18 +0000"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 255 # Comments: 213",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 07:24:44 +0000"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 352 # Comments: 189",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 05:16:56 +0000"
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points: 297 # Comments: 252",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Fri, 04 Dec 2026 04:14:12 +0000"
+    },
+    {
       "title": "Qwen4-35B-A3B",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 529 # Comments: 111",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 808 # Comments: 190",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Fri, 04 Dec 2026 02:12:12 +0000"
@@ -361,9 +401,17 @@
       "published": "Fri, 04 Dec 2026 00:55:48 +0000"
     },
     {
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia...https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yopp Comments URL: https://news.ycombinator.com/item",
+      "source": "Hacker News 精选",
+      "category": "技术",
+      "published": "Thu, 03 Dec 2026 23:09:47 +0000"
+    },
+    {
       "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
       "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 276 # Comments: 202",
+      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 334 # Comments: 246",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 21:41:18 +0000"
@@ -371,7 +419,7 @@
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 245 # Comments: 227",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 253 # Comments: 229",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 20:58:47 +0000"
@@ -379,7 +427,7 @@
     {
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 292 # Comments: 61",
+      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 359 # Comments: 88",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 20:30:54 +0000"
@@ -387,7 +435,7 @@
     {
       "title": "NixOS 26.11",
       "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 446 # Comments: 189",
+      "summary": "Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/ Comments URL: https://news.ycombinator.com/item?id=50751083 Points: 475 # Comments: 214",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 19:24:34 +0000"
@@ -395,7 +443,7 @@
     {
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "link": "https://tailscale.com/blog/pqc-key-exchange",
-      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 395 # Comments: 69",
+      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 465 # Comments: 86",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 18:29:02 +0000"
@@ -403,7 +451,7 @@
     {
       "title": "Prelude 9B open European model",
       "link": "https://openeurollm.eu/blog/prelude-announcement",
-      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 861 # Comments: 218",
+      "summary": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 928 # Comments: 246",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 17:32:51 +0000"
@@ -411,62 +459,14 @@
     {
       "title": "Rex is now available to everyone",
       "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 809 # Comments: 270",
+      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 941 # Comments: 326",
       "source": "Hacker News 精选",
       "category": "技术",
       "published": "Thu, 03 Dec 2026 17:20:53 +0000"
-    },
-    {
-      "title": "Laravel for COBOL",
-      "link": "https://github.com/pihedy/laravel-cobol",
-      "summary": "Article URL: https://github.com/pihedy/laravel-cobol Comments URL: https://news.ycombinator.com/item?id=50748433 Points: 420 # Comments: 130",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 16:37:44 +0000"
-    },
-    {
-      "title": "How far behind are open-weight models?",
-      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 619 # Comments: 495",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 16:22:57 +0000"
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 473 # Comments: 157",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 15:52:34 +0000"
-    },
-    {
-      "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-      "link": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-      "summary": "Article URL: https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778 Comments URL: https://news.ycombinator.com/item?id=50747415 Points: 309 #",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 15:40:23 +0000"
-    },
-    {
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "link": "https://www.grilled.media/feed-a-bee/",
-      "summary": "Article URL: https://www.grilled.media/feed-a-bee/ Comments URL: https://news.ycombinator.com/item?id=50746447 Points: 515 # Comments: 179",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 14:43:06 +0000"
-    },
-    {
-      "title": "Workers' share of economic pie has slid to less than 50%",
-      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-      "summary": "Article URL: https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236 Comments URL: https://news.ycombinator.com/item?id=50745275 Points: 374 # Comments: 379",
-      "source": "Hacker News 精选",
-      "category": "技术",
-      "published": "Thu, 03 Dec 2026 13:25:18 +0000"
     }
   ],
   "count": 58,
   "sources_ok": 5,
   "errors": [],
-  "fetched_at": "2026-12-04T15:22:47+08:00"
+  "fetched_at": "2026-12-04T21:59:59+08:00"
 }
