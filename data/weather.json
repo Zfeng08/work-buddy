@@ -5,14 +5,14 @@
       "note": "北京",
       "cn_id": "101010100",
       "current": {
-        "temperature": 5.4,
-        "apparent": 2.9,
+        "temperature": 5.3,
+        "apparent": 2.8,
         "humidity": 69,
-        "wind_speed": 2.1,
+        "wind_speed": 2.0,
         "weather_code": 3,
-        "pm25": 68.7,
-        "pm10": 76.4,
-        "time": "2026-12-05T15:45"
+        "pm25": 83.6,
+        "pm10": 91.5,
+        "time": "2026-12-05T16:45"
       },
       "daily": [
         {
@@ -57,14 +57,14 @@
       "note": "上海",
       "cn_id": "101020100",
       "current": {
-        "temperature": 24.3,
-        "apparent": 25.9,
-        "humidity": 75,
-        "wind_speed": 13.7,
-        "weather_code": 2,
-        "pm25": 37.3,
-        "pm10": 40.4,
-        "time": "2026-12-05T15:45"
+        "temperature": 23.3,
+        "apparent": 24.9,
+        "humidity": 78,
+        "wind_speed": 12.3,
+        "weather_code": 1,
+        "pm25": 40.0,
+        "pm10": 42.3,
+        "time": "2026-12-05T16:45"
       },
       "daily": [
         {
@@ -109,14 +109,14 @@
       "note": "广东",
       "cn_id": "101280101",
       "current": {
-        "temperature": 28.1,
-        "apparent": 30.5,
-        "humidity": 68,
-        "wind_speed": 15.5,
+        "temperature": 27.1,
+        "apparent": 29.7,
+        "humidity": 72,
+        "wind_speed": 14.5,
         "weather_code": 51,
-        "pm25": 21.6,
-        "pm10": 26.0,
-        "time": "2026-12-05T15:45"
+        "pm25": 21.7,
+        "pm10": 26.1,
+        "time": "2026-12-05T16:45"
       },
       "daily": [
         {
@@ -161,14 +161,14 @@
       "note": "四川",
       "cn_id": "101270101",
       "current": {
-        "temperature": 19.4,
-        "apparent": 18.6,
-        "humidity": 54,
-        "wind_speed": 5.6,
+        "temperature": 18.8,
+        "apparent": 18.7,
+        "humidity": 61,
+        "wind_speed": 3.0,
         "weather_code": 0,
-        "pm25": 49.9,
-        "pm10": 50.1,
-        "time": "2026-12-05T15:45"
+        "pm25": 51.0,
+        "pm10": 51.1,
+        "time": "2026-12-05T16:45"
       },
       "daily": [
         {
@@ -213,14 +213,14 @@
       "note": "浙江",
       "cn_id": "101210101",
       "current": {
-        "temperature": 27.6,
-        "apparent": 28.6,
-        "humidity": 55,
-        "wind_speed": 11.7,
+        "temperature": 25.3,
+        "apparent": 27.4,
+        "humidity": 65,
+        "wind_speed": 6.1,
         "weather_code": 0,
-        "pm25": 19.0,
-        "pm10": 20.9,
-        "time": "2026-12-05T15:45"
+        "pm25": 22.0,
+        "pm10": 23.9,
+        "time": "2026-12-05T16:45"
       },
       "daily": [
         {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-05T15:48:23+08:00"
+  "fetched_at": "2026-12-05T16:56:35+08:00"
 }
