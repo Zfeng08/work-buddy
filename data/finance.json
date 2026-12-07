@@ -32,9 +32,9 @@
     },
     {
       "name": "美元人民币",
-      "price": 6.6659,
-      "change": 0.0019,
-      "change_pct": 0.03
+      "price": 6.6655,
+      "change": 0.0015,
+      "change_pct": 0.02
     }
   ],
   "history": [
@@ -3435,12 +3435,12 @@
         },
         {
           "name": "美元人民币",
-          "price": 6.6659,
-          "change": 0.0019,
-          "change_pct": 0.03
+          "price": 6.6655,
+          "change": 0.0015,
+          "change_pct": 0.02
         }
       ]
     }
   ],
-  "fetched_at": "2026-12-07T17:42:29+08:00"
+  "fetched_at": "2026-12-07T21:27:04+08:00"
 }
