@@ -1,7 +1,7 @@
 {
   "count": 69,
-  "on_air_count": 4,
-  "rated_count": 13,
+  "on_air_count": 3,
+  "rated_count": 16,
   "platforms": {
     "youku": {
       "name": "优酷",
@@ -10,6 +10,27 @@
       "id": "youku",
       "count": 14,
       "items": [
+        {
+          "title": "雨霖铃",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_afcb2d65c6a34b798d77.html",
+          "status": "37集全",
+          "on_air": false,
+          "episodes": 37,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2026,
+          "rank": {
+            "youku": 1
+          },
+          "douban": null,
+          "hot": false
+        },
         {
           "title": "难哄",
           "platforms": [
@@ -26,7 +47,7 @@
           "premiere": "",
           "year": 2025,
           "rank": {
-            "youku": 1
+            "youku": 2
           },
           "douban": null,
           "hot": false
@@ -47,162 +68,7 @@
           "premiere": "",
           "year": 2026,
           "rank": {
-            "youku": 2
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "我的山与海",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_beeacc87d8e8444d8615.html",
-          "status": "30集全",
-          "on_air": false,
-          "episodes": 30,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2026,
-          "rank": {
             "youku": 3
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "以法之名",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_cbff0b0703e54d659628.html",
-          "status": "34集全",
-          "on_air": false,
-          "episodes": 34,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 4
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "乡村爱情18",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_daeadf90a91e4056bec6.html",
-          "status": "40集全",
-          "on_air": false,
-          "episodes": 40,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2026,
-          "rank": {
-            "youku": 5
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "雨霖铃",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_afcb2d65c6a34b798d77.html",
-          "status": "37集全",
-          "on_air": false,
-          "episodes": 37,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2026,
-          "rank": {
-            "youku": 6
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "藏海传",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921513308.jpg",
-          "url": "https://www.youku.com/v_show/id_06efbfbd08efbfbdefbf.html",
-          "status": "40集全",
-          "on_air": false,
-          "episodes": 40,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 7
-          },
-          "douban": {
-            "douban_id": "27181010",
-            "douban_title": "藏海传",
-            "douban_rating": 7.1,
-            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921513308.jpg",
-            "douban_url": "https://movie.douban.com/subject/27181010/",
-            "episodes_info": "",
-            "is_new": false
-          },
-          "hot": false
-        },
-        {
-          "title": "七根心简",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_bdfb0949ae4c4ac39168.html",
-          "status": "32集全",
-          "on_air": false,
-          "episodes": 32,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 8
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "樱桃琥珀",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_ccaae91a82cf49e4a6fe.html",
-          "status": "24集全",
-          "on_air": false,
-          "episodes": 24,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 9
           },
           "douban": null,
           "hot": false
@@ -223,9 +89,101 @@
           "premiere": "",
           "year": 2026,
           "rank": {
-            "youku": 10
+            "youku": 4
           },
           "douban": null,
+          "hot": false
+        },
+        {
+          "title": "以法之名",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_cbff0b0703e54d659628.html",
+          "status": "34集全",
+          "on_air": false,
+          "episodes": 34,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2025,
+          "rank": {
+            "youku": 5
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "乡村爱情18",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_daeadf90a91e4056bec6.html",
+          "status": "40集全",
+          "on_air": false,
+          "episodes": 40,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2026,
+          "rank": {
+            "youku": 6
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "我的山与海",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_beeacc87d8e8444d8615.html",
+          "status": "30集全",
+          "on_air": false,
+          "episodes": 30,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2026,
+          "rank": {
+            "youku": 7
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "藏海传",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921513308.jpg",
+          "url": "https://www.youku.com/v_show/id_06efbfbd08efbfbdefbf.html",
+          "status": "40集全",
+          "on_air": false,
+          "episodes": 40,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2025,
+          "rank": {
+            "youku": 8
+          },
+          "douban": {
+            "douban_id": "27181010",
+            "douban_title": "藏海传",
+            "douban_rating": 7.1,
+            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921513308.jpg",
+            "douban_url": "https://movie.douban.com/subject/27181010/",
+            "episodes_info": "",
+            "is_new": false
+          },
           "hot": false
         },
         {
@@ -244,49 +202,7 @@
           "premiere": "",
           "year": 2025,
           "rank": {
-            "youku": 11
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "蛮好的人生",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_acfe239151fe48b9b38e.html",
-          "status": "36集全",
-          "on_air": false,
-          "episodes": 36,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 12
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "掌心",
-          "platforms": [
-            "youku"
-          ],
-          "cover": "",
-          "url": "https://www.youku.com/v_show/id_fefcdf0f2324489b8600.html",
-          "status": "30集全",
-          "on_air": false,
-          "episodes": 30,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": 2025,
-          "rank": {
-            "youku": 13
+            "youku": 9
           },
           "douban": null,
           "hot": false
@@ -307,9 +223,109 @@
           "premiere": "",
           "year": 2025,
           "rank": {
-            "youku": 14
+            "youku": 10
           },
           "douban": null,
+          "hot": false
+        },
+        {
+          "title": "黑夜告白",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_dccc1a382ea3456eaa77.html",
+          "status": "28集全",
+          "on_air": false,
+          "episodes": 28,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2026,
+          "rank": {
+            "youku": 11
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "长安二十四计",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2927846781.jpg",
+          "url": "https://www.youku.com/v_show/id_beecc45b903b4ea9b19a.html",
+          "status": "28集全",
+          "on_air": false,
+          "episodes": 28,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2025,
+          "rank": {
+            "youku": 12
+          },
+          "douban": {
+            "douban_id": "36782453",
+            "douban_title": "长安二十四计",
+            "douban_rating": 6.9,
+            "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2927846781.jpg",
+            "douban_url": "https://movie.douban.com/subject/36782453/",
+            "episodes_info": "",
+            "is_new": false
+          },
+          "hot": false
+        },
+        {
+          "title": "重案解密",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "",
+          "url": "https://www.youku.com/v_show/id_bbaf2557249a4f2a9447.html",
+          "status": "12集全",
+          "on_air": false,
+          "episodes": 12,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2026,
+          "rank": {
+            "youku": 13
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "沙尘暴",
+          "platforms": [
+            "youku"
+          ],
+          "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2919690721.jpg",
+          "url": "https://www.youku.com/v_show/id_dbcb67bec6d04235a82b.html",
+          "status": "12集全",
+          "on_air": false,
+          "episodes": 12,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": 2025,
+          "rank": {
+            "youku": 14
+          },
+          "douban": {
+            "douban_id": "36305412",
+            "douban_title": "沙尘暴",
+            "douban_rating": 8.1,
+            "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2919690721.jpg",
+            "douban_url": "https://movie.douban.com/subject/36305412/",
+            "episodes_info": "",
+            "is_new": false
+          },
           "hot": false
         }
       ]
@@ -319,7 +335,7 @@
       "color": "#00be06",
       "home": "https://www.iqiyi.com/",
       "id": "iqiyi",
-      "count": 28,
+      "count": 29,
       "items": [
         {
           "title": "两京十五日",
@@ -379,7 +395,7 @@
           "year": 2026,
           "rank": {
             "iqiyi": 2,
-            "tencent": 6
+            "tencent": 10
           },
           "douban": {
             "douban_id": "36295508",
@@ -545,7 +561,7 @@
           ],
           "cover": "http://pic5.iqiyipic.com/image/20261204/a1/d3/a_101841640_m_601_m5.jpg",
           "url": "http://www.iqiyi.com/v_1782trb70fo.html",
-          "status": "更新至14集 / 共24集",
+          "status": "更新至18集 / 共24集",
           "on_air": true,
           "episodes": 24,
           "categories": [
@@ -642,6 +658,35 @@
           "hot": false
         },
         {
+          "title": "折金枝",
+          "platforms": [
+            "iqiyi"
+          ],
+          "cover": "http://pic1.iqiyipic.com/image/20261204/b7/3c/a_101903038_m_601_m3.jpg",
+          "url": "http://www.iqiyi.com/v_nuub5xetn4.html",
+          "status": "全15集",
+          "on_air": false,
+          "episodes": 15,
+          "categories": [
+            "汉唐",
+            "清装",
+            "宋元"
+          ],
+          "desc": "苏晚乔是王妃阮希音的陪嫁丫鬟。新婚夜，阮希音为掩盖自己并非处子，逼她替自己与成王谢言彧圆房。苏晚乔生下孩子后，阮希音诬陷她与人私通，摔死她的孩儿，又假传王爷之令，将她沉入明月湖。再睁眼，苏晚乔竟回到替睡那一夜。她借谢言彧的宠爱揭穿阮希音的谎言，让她失去王妃之位，锒铛入狱。谢言彧许她正妻之位，苏晚乔也最终决定与谢言彧携手余生，共同守护孩子平安长大。孩子降生后，阮希音从狱中跑出刺杀二人，谢言彧舍命护住了苏晚乔。直到他临终，苏晚乔才知道，他早已记起前世，也知她是为复仇而来。她更没想到，前世她沉湖后，那个她以为始终没有来的人，也曾跳进冰冷的湖水，拼命救她。",
+          "actors": [
+            "苏晚乔",
+            "谢言彧",
+            "阮希音"
+          ],
+          "premiere": "2026-12-06",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 10
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
           "title": "余红旧事",
           "platforms": [
             "iqiyi"
@@ -663,7 +708,7 @@
           "premiere": "2026-09-30",
           "year": 2026,
           "rank": {
-            "iqiyi": 10
+            "iqiyi": 11
           },
           "douban": {
             "douban_id": "37560173",
@@ -699,7 +744,7 @@
           "premiere": "2026-11-14",
           "year": 2026,
           "rank": {
-            "iqiyi": 11
+            "iqiyi": 12
           },
           "douban": null,
           "hot": false
@@ -726,35 +771,6 @@
             "任帅"
           ],
           "premiere": "2026-10-27",
-          "year": 2026,
-          "rank": {
-            "iqiyi": 12
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "追捕",
-          "platforms": [
-            "iqiyi"
-          ],
-          "cover": "http://pic6.iqiyipic.com/image/20261124/dc/2b/a_101821942_m_601_m3.jpg",
-          "url": "http://www.iqiyi.com/v_258l75zwpsc.html",
-          "status": "全28集",
-          "on_air": false,
-          "episodes": 28,
-          "categories": [
-            "悬疑",
-            "罪案",
-            "普通话"
-          ],
-          "desc": "2011年5月，声势浩大的“清网行动”战役打响。吉州公安局刑警队正副队长带领的特别追逃小组，带领七名公安干警，成功追捕了“东方神偷”、“嗜血拳王”、“神枪手”、“半兽怪”、“科技怪杰”、“毒枭女”，以及涉黑涉暴的匪首陈天华等犯罪分子，塑造了赵树涛、肖玲、蔡力辉等可敬可爱的警察形象，展现了新时期，我警在新型理念指导下、以先进科技为依托、以现代手段为保障、以坚定信念为驱动，以精湛业务技能为主因，最终打赢追逃战役的精彩历程。",
-          "actors": [
-            "张永刚",
-            "侯梦莎",
-            "陶洋"
-          ],
-          "premiere": "2026-11-27",
           "year": 2026,
           "rank": {
             "iqiyi": 13
@@ -792,6 +808,35 @@
           "hot": false
         },
         {
+          "title": "追捕",
+          "platforms": [
+            "iqiyi"
+          ],
+          "cover": "http://pic6.iqiyipic.com/image/20261124/dc/2b/a_101821942_m_601_m3.jpg",
+          "url": "http://www.iqiyi.com/v_258l75zwpsc.html",
+          "status": "全28集",
+          "on_air": false,
+          "episodes": 28,
+          "categories": [
+            "悬疑",
+            "罪案",
+            "普通话"
+          ],
+          "desc": "2011年5月，声势浩大的“清网行动”战役打响。吉州公安局刑警队正副队长带领的特别追逃小组，带领七名公安干警，成功追捕了“东方神偷”、“嗜血拳王”、“神枪手”、“半兽怪”、“科技怪杰”、“毒枭女”，以及涉黑涉暴的匪首陈天华等犯罪分子，塑造了赵树涛、肖玲、蔡力辉等可敬可爱的警察形象，展现了新时期，我警在新型理念指导下、以先进科技为依托、以现代手段为保障、以坚定信念为驱动，以精湛业务技能为主因，最终打赢追逃战役的精彩历程。",
+          "actors": [
+            "张永刚",
+            "侯梦莎",
+            "陶洋"
+          ],
+          "premiere": "2026-11-27",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 15
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
           "title": "魅影神捕",
           "platforms": [
             "iqiyi"
@@ -814,7 +859,7 @@
           "premiere": "2026-10-08",
           "year": 2026,
           "rank": {
-            "iqiyi": 15
+            "iqiyi": 16
           },
           "douban": null,
           "hot": false
@@ -841,35 +886,6 @@
             "郭晓东"
           ],
           "premiere": "2026-08-30",
-          "year": 2026,
-          "rank": {
-            "iqiyi": 16
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
-          "title": "自首真相",
-          "platforms": [
-            "iqiyi"
-          ],
-          "cover": "http://pic7.iqiyipic.com/image/20261120/a3/87/a_101317864_m_601_m11.jpg",
-          "url": "http://www.iqiyi.com/v_oxhivuglmk.html",
-          "status": "全35集",
-          "on_air": false,
-          "episodes": 35,
-          "categories": [
-            "悬疑",
-            "罪案",
-            "普通话"
-          ],
-          "desc": "十八件高能烧脑惨案对应十八层地狱刑罚，刑警队长题安和心理师赵耀，从一个个看似离奇的案件背后，探究幽微的人性，缉拿人心中的怪物。",
-          "actors": [
-            "许魏洲",
-            "肖燕",
-            "郭俊辰"
-          ],
-          "premiere": "2026-11-10",
           "year": 2026,
           "rank": {
             "iqiyi": 17
@@ -935,34 +951,6 @@
           "hot": false
         },
         {
-          "title": "错嫁仇门",
-          "platforms": [
-            "iqiyi"
-          ],
-          "cover": "http://pic9.iqiyipic.com/image/20261202/28/d0/a_101845068_m_601_m4.jpg",
-          "url": "http://www.iqiyi.com/v_y75e22eq7s.html",
-          "status": "全17集",
-          "on_air": false,
-          "episodes": 17,
-          "categories": [
-            "汉唐",
-            "清装",
-            "宋元"
-          ],
-          "desc": "四年前，宁王府惨遭灭门，萧婉卿侥幸逃生，隐忍蛰伏只为查清真相。她与仇人霍沐安重逢，两人各怀目的成婚，在猜忌与试探中，逐渐发现真凶另有其人。误会解除后，他们联手追查幕后黑手，终为两家洗冤。最终，二人放下血海深仇，一个守边关，一个常相伴，携手守护家国安宁。",
-          "actors": [
-            "萧婉卿",
-            "霍沐安"
-          ],
-          "premiere": "2026-12-02",
-          "year": 2026,
-          "rank": {
-            "iqiyi": 20
-          },
-          "douban": null,
-          "hot": false
-        },
-        {
           "title": "重器",
           "platforms": [
             "iqiyi"
@@ -982,6 +970,35 @@
             "于和伟"
           ],
           "premiere": "2026-08-21",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 20
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
+          "title": "自首真相",
+          "platforms": [
+            "iqiyi"
+          ],
+          "cover": "http://pic7.iqiyipic.com/image/20261120/a3/87/a_101317864_m_601_m11.jpg",
+          "url": "http://www.iqiyi.com/v_oxhivuglmk.html",
+          "status": "全35集",
+          "on_air": false,
+          "episodes": 35,
+          "categories": [
+            "悬疑",
+            "罪案",
+            "普通话"
+          ],
+          "desc": "十八件高能烧脑惨案对应十八层地狱刑罚，刑警队长题安和心理师赵耀，从一个个看似离奇的案件背后，探究幽微的人性，缉拿人心中的怪物。",
+          "actors": [
+            "许魏洲",
+            "肖燕",
+            "郭俊辰"
+          ],
+          "premiere": "2026-11-10",
           "year": 2026,
           "rank": {
             "iqiyi": 21
@@ -1043,14 +1060,42 @@
           "hot": false
         },
         {
+          "title": "错嫁仇门",
+          "platforms": [
+            "iqiyi"
+          ],
+          "cover": "http://pic9.iqiyipic.com/image/20261202/28/d0/a_101845068_m_601_m4.jpg",
+          "url": "http://www.iqiyi.com/v_y75e22eq7s.html",
+          "status": "全17集",
+          "on_air": false,
+          "episodes": 17,
+          "categories": [
+            "汉唐",
+            "清装",
+            "宋元"
+          ],
+          "desc": "四年前，宁王府惨遭灭门，萧婉卿侥幸逃生，隐忍蛰伏只为查清真相。她与仇人霍沐安重逢，两人各怀目的成婚，在猜忌与试探中，逐渐发现真凶另有其人。误会解除后，他们联手追查幕后黑手，终为两家洗冤。最终，二人放下血海深仇，一个守边关，一个常相伴，携手守护家国安宁。",
+          "actors": [
+            "萧婉卿",
+            "霍沐安"
+          ],
+          "premiere": "2026-12-02",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 24
+          },
+          "douban": null,
+          "hot": false
+        },
+        {
           "title": "谜局鉴宝",
           "platforms": [
             "iqiyi"
           ],
           "cover": "http://pic2.iqiyipic.com/image/20261202/fb/03/a_101903615_m_601_m6.jpg",
           "url": "http://www.iqiyi.com/v_1o7appjobmk.html",
-          "status": "更新至20集 / 共24集",
-          "on_air": true,
+          "status": "全24集",
+          "on_air": false,
           "episodes": 24,
           "categories": [
             "奇幻",
@@ -1065,7 +1110,7 @@
           "premiere": "2026-12-02",
           "year": 2026,
           "rank": {
-            "iqiyi": 24
+            "iqiyi": 25
           },
           "douban": null,
           "hot": false
@@ -1073,7 +1118,8 @@
         {
           "title": "这一秒过火",
           "platforms": [
-            "iqiyi"
+            "iqiyi",
+            "tencent"
           ],
           "cover": "http://pic8.iqiyipic.com/image/20260227/ec/73/a_100646254_m_601_m5.jpg",
           "url": "http://www.iqiyi.com/v_c8g49ee4g4.html",
@@ -1092,10 +1138,11 @@
           "premiere": "2026-08-03",
           "year": 2026,
           "rank": {
-            "iqiyi": 25
+            "iqiyi": 26,
+            "tencent": 28
           },
           "douban": null,
-          "hot": false
+          "hot": true
         },
         {
           "title": "黑岛监狱",
@@ -1121,7 +1168,7 @@
           "premiere": "2026-09-23",
           "year": 2026,
           "rank": {
-            "iqiyi": 26
+            "iqiyi": 27
           },
           "douban": null,
           "hot": false
@@ -1150,7 +1197,7 @@
           "premiere": "2026-08-12",
           "year": 2026,
           "rank": {
-            "iqiyi": 27
+            "iqiyi": 28
           },
           "douban": null,
           "hot": false
@@ -1177,7 +1224,7 @@
           "premiere": "2026-09-10",
           "year": 2026,
           "rank": {
-            "iqiyi": 28
+            "iqiyi": 29
           },
           "douban": null,
           "hot": false
@@ -1213,27 +1260,6 @@
           "hot": true
         },
         {
-          "title": "诸神黄昏",
-          "platforms": [
-            "tencent"
-          ],
-          "cover": "",
-          "url": "",
-          "status": "",
-          "on_air": false,
-          "episodes": 0,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": null,
-          "rank": {
-            "tencent": 2
-          },
-          "douban": null,
-          "hot": true
-        },
-        {
           "title": "兰香如故",
           "platforms": [
             "tencent"
@@ -1249,7 +1275,7 @@
           "premiere": "",
           "year": null,
           "rank": {
-            "tencent": 3
+            "tencent": 2
           },
           "douban": {
             "douban_id": "36449295",
@@ -1257,6 +1283,85 @@
             "douban_rating": 7.6,
             "douban_cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933527614.jpg",
             "douban_url": "https://movie.douban.com/subject/36449295/",
+            "episodes_info": "",
+            "is_new": false
+          },
+          "hot": true
+        },
+        {
+          "title": "多喜一家人",
+          "platforms": [
+            "tencent"
+          ],
+          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
+          "url": "",
+          "status": "更新至28集",
+          "on_air": true,
+          "episodes": 0,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": null,
+          "rank": {
+            "tencent": 3
+          },
+          "douban": {
+            "douban_id": "36155994",
+            "douban_title": "多喜一家人",
+            "douban_rating": null,
+            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
+            "douban_url": "https://movie.douban.com/subject/36155994/",
+            "episodes_info": "更新至28集",
+            "is_new": false
+          },
+          "hot": true
+        },
+        {
+          "title": "京城奇探",
+          "platforms": [
+            "tencent"
+          ],
+          "cover": "",
+          "url": "",
+          "status": "",
+          "on_air": false,
+          "episodes": 0,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": null,
+          "rank": {
+            "tencent": 4
+          },
+          "douban": null,
+          "hot": true
+        },
+        {
+          "title": "逐玉",
+          "platforms": [
+            "tencent"
+          ],
+          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920718637.jpg",
+          "url": "",
+          "status": "",
+          "on_air": false,
+          "episodes": 0,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": null,
+          "rank": {
+            "tencent": 5
+          },
+          "douban": {
+            "douban_id": "36554061",
+            "douban_title": "逐玉",
+            "douban_rating": 6.4,
+            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920718637.jpg",
+            "douban_url": "https://movie.douban.com/subject/36554061/",
             "episodes_info": "",
             "is_new": false
           },
@@ -1278,7 +1383,7 @@
           "premiere": "",
           "year": null,
           "rank": {
-            "tencent": 4
+            "tencent": 6
           },
           "douban": {
             "douban_id": "36942992",
@@ -1290,74 +1395,6 @@
             "is_new": false
           },
           "hot": true
-        },
-        {
-          "title": "多喜一家人",
-          "platforms": [
-            "tencent"
-          ],
-          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
-          "url": "",
-          "status": "更新至27集",
-          "on_air": true,
-          "episodes": 0,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": null,
-          "rank": {
-            "tencent": 5
-          },
-          "douban": {
-            "douban_id": "36155994",
-            "douban_title": "多喜一家人",
-            "douban_rating": null,
-            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
-            "douban_url": "https://movie.douban.com/subject/36155994/",
-            "episodes_info": "更新至27集",
-            "is_new": false
-          },
-          "hot": true
-        },
-        {
-          "title": "风生水起",
-          "platforms": [
-            "iqiyi",
-            "tencent"
-          ],
-          "cover": "http://pic1.iqiyipic.com/image/20261130/27/ef/a_101682454_m_601_m9.jpg",
-          "url": "http://www.iqiyi.com/v_hzb9amhrv8.html",
-          "status": "全24集",
-          "on_air": false,
-          "episodes": 24,
-          "categories": [
-            "悬疑",
-            "普通话",
-            "内地"
-          ],
-          "desc": "警员唐晋责（韩东君饰）卧底捣毁 \"黑蛇\" 组织后，与杨静雅（傅菁饰）相恋，却在婚前旅行遭报复，杨静雅 \"身亡\"，他自此消沉。三年后渝江市再发要案，唐晋责加入专案组重出江湖，多起环环相扣的单元案件接连上演，从诈骗绑架到连环命案，背后牵出惊天阴谋，杨静雅竟 \"死而复生\"。经过唐晋责和其他警员的层层追查，终将幕后黑手绳之以法，成功守护了一方净土。",
-          "actors": [
-            "韩东君",
-            "傅菁"
-          ],
-          "premiere": "2026-11-15",
-          "year": 2026,
-          "rank": {
-            "iqiyi": 2,
-            "tencent": 6
-          },
-          "douban": {
-            "douban_id": "36295508",
-            "douban_title": "风生水起",
-            "douban_rating": null,
-            "douban_cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936845544.jpg",
-            "douban_url": "https://movie.douban.com/subject/36295508/",
-            "episodes_info": "24集全",
-            "is_new": true
-          },
-          "hot": true,
-          "is_new": true
         },
         {
           "title": "尚公主",
@@ -1424,37 +1461,7 @@
           "hot": true
         },
         {
-          "title": "古乐风华录",
-          "platforms": [
-            "tencent"
-          ],
-          "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
-          "url": "",
-          "status": "更新至16集",
-          "on_air": true,
-          "episodes": 0,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": null,
-          "rank": {
-            "tencent": 9
-          },
-          "douban": {
-            "douban_id": "35235327",
-            "douban_title": "古乐风华录",
-            "douban_rating": null,
-            "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
-            "douban_url": "https://movie.douban.com/subject/35235327/",
-            "episodes_info": "更新至16集",
-            "is_new": true
-          },
-          "hot": true,
-          "is_new": true
-        },
-        {
-          "title": "京城奇探",
+          "title": "二次相爱的法则",
           "platforms": [
             "tencent"
           ],
@@ -1469,10 +1476,49 @@
           "premiere": "",
           "year": null,
           "rank": {
-            "tencent": 10
+            "tencent": 9
           },
           "douban": null,
           "hot": true
+        },
+        {
+          "title": "风生水起",
+          "platforms": [
+            "iqiyi",
+            "tencent"
+          ],
+          "cover": "http://pic1.iqiyipic.com/image/20261130/27/ef/a_101682454_m_601_m9.jpg",
+          "url": "http://www.iqiyi.com/v_hzb9amhrv8.html",
+          "status": "全24集",
+          "on_air": false,
+          "episodes": 24,
+          "categories": [
+            "悬疑",
+            "普通话",
+            "内地"
+          ],
+          "desc": "警员唐晋责（韩东君饰）卧底捣毁 \"黑蛇\" 组织后，与杨静雅（傅菁饰）相恋，却在婚前旅行遭报复，杨静雅 \"身亡\"，他自此消沉。三年后渝江市再发要案，唐晋责加入专案组重出江湖，多起环环相扣的单元案件接连上演，从诈骗绑架到连环命案，背后牵出惊天阴谋，杨静雅竟 \"死而复生\"。经过唐晋责和其他警员的层层追查，终将幕后黑手绳之以法，成功守护了一方净土。",
+          "actors": [
+            "韩东君",
+            "傅菁"
+          ],
+          "premiere": "2026-11-15",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 2,
+            "tencent": 10
+          },
+          "douban": {
+            "douban_id": "36295508",
+            "douban_title": "风生水起",
+            "douban_rating": null,
+            "douban_cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936845544.jpg",
+            "douban_url": "https://movie.douban.com/subject/36295508/",
+            "episodes_info": "24集全",
+            "is_new": true
+          },
+          "hot": true,
+          "is_new": true
         },
         {
           "title": "主角",
@@ -1504,11 +1550,11 @@
           "hot": true
         },
         {
-          "title": "逐玉",
+          "title": "庶女",
           "platforms": [
             "tencent"
           ],
-          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920718637.jpg",
+          "cover": "",
           "url": "",
           "status": "",
           "on_air": false,
@@ -1521,15 +1567,7 @@
           "rank": {
             "tencent": 12
           },
-          "douban": {
-            "douban_id": "36554061",
-            "douban_title": "逐玉",
-            "douban_rating": 6.4,
-            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920718637.jpg",
-            "douban_url": "https://movie.douban.com/subject/36554061/",
-            "episodes_info": "",
-            "is_new": false
-          },
+          "douban": null,
           "hot": true
         },
         {
@@ -1554,14 +1592,14 @@
           "hot": true
         },
         {
-          "title": "骄阳似我",
+          "title": "古乐风华录",
           "platforms": [
             "tencent"
           ],
-          "cover": "",
+          "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
           "url": "",
-          "status": "",
-          "on_air": false,
+          "status": "更新至18集",
+          "on_air": true,
           "episodes": 0,
           "categories": [],
           "desc": "",
@@ -1569,13 +1607,22 @@
           "premiere": "",
           "year": null,
           "rank": {
-            "tencent": 15
+            "tencent": 14
           },
-          "douban": null,
-          "hot": true
+          "douban": {
+            "douban_id": "35235327",
+            "douban_title": "古乐风华录",
+            "douban_rating": null,
+            "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
+            "douban_url": "https://movie.douban.com/subject/35235327/",
+            "episodes_info": "更新至18集",
+            "is_new": true
+          },
+          "hot": true,
+          "is_new": true
         },
         {
-          "title": "她似巫山",
+          "title": "骄阳似我",
           "platforms": [
             "tencent"
           ],
@@ -1596,7 +1643,7 @@
           "hot": true
         },
         {
-          "title": "反诈对决",
+          "title": "她似巫山",
           "platforms": [
             "tencent"
           ],
@@ -1617,7 +1664,7 @@
           "hot": true
         },
         {
-          "title": "许我耀眼",
+          "title": "莫离",
           "platforms": [
             "tencent"
           ],
@@ -1638,7 +1685,7 @@
           "hot": true
         },
         {
-          "title": "莫离",
+          "title": "反诈对决",
           "platforms": [
             "tencent"
           ],
@@ -1659,7 +1706,7 @@
           "hot": true
         },
         {
-          "title": "爱情公寓3",
+          "title": "许我耀眼",
           "platforms": [
             "tencent"
           ],
@@ -1701,7 +1748,7 @@
           "hot": true
         },
         {
-          "title": "陷入我们的热恋",
+          "title": "爱情公寓3",
           "platforms": [
             "tencent"
           ],
@@ -1722,7 +1769,7 @@
           "hot": true
         },
         {
-          "title": "庶女",
+          "title": "西游记",
           "platforms": [
             "tencent"
           ],
@@ -1743,11 +1790,11 @@
           "hot": true
         },
         {
-          "title": "西游记",
+          "title": "美人余",
           "platforms": [
             "tencent"
           ],
-          "cover": "",
+          "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936557042.jpg",
           "url": "",
           "status": "",
           "on_air": false,
@@ -1760,11 +1807,19 @@
           "rank": {
             "tencent": 24
           },
-          "douban": null,
+          "douban": {
+            "douban_id": "36962068",
+            "douban_title": "美人余",
+            "douban_rating": 6.4,
+            "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936557042.jpg",
+            "douban_url": "https://movie.douban.com/subject/36962068/",
+            "episodes_info": "",
+            "is_new": false
+          },
           "hot": true
         },
         {
-          "title": "狙击蝴蝶",
+          "title": "陷入我们的热恋",
           "platforms": [
             "tencent"
           ],
@@ -1785,7 +1840,7 @@
           "hot": true
         },
         {
-          "title": "繁华落尽第二季",
+          "title": "狙击蝴蝶",
           "platforms": [
             "tencent"
           ],
@@ -1806,48 +1861,6 @@
           "hot": true
         },
         {
-          "title": "天命在我手",
-          "platforms": [
-            "tencent"
-          ],
-          "cover": "",
-          "url": "",
-          "status": "",
-          "on_air": false,
-          "episodes": 0,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": null,
-          "rank": {
-            "tencent": 27
-          },
-          "douban": null,
-          "hot": true
-        },
-        {
-          "title": "百花杀",
-          "platforms": [
-            "tencent"
-          ],
-          "cover": "",
-          "url": "",
-          "status": "",
-          "on_air": false,
-          "episodes": 0,
-          "categories": [],
-          "desc": "",
-          "actors": [],
-          "premiere": "",
-          "year": null,
-          "rank": {
-            "tencent": 28
-          },
-          "douban": null,
-          "hot": true
-        },
-        {
           "title": "九重紫",
           "platforms": [
             "tencent"
@@ -1863,7 +1876,7 @@
           "premiere": "",
           "year": null,
           "rank": {
-            "tencent": 29
+            "tencent": 27
           },
           "douban": {
             "douban_id": "36185935",
@@ -1877,7 +1890,57 @@
           "hot": true
         },
         {
-          "title": "折腰",
+          "title": "这一秒过火",
+          "platforms": [
+            "iqiyi",
+            "tencent"
+          ],
+          "cover": "http://pic8.iqiyipic.com/image/20260227/ec/73/a_100646254_m_601_m5.jpg",
+          "url": "http://www.iqiyi.com/v_c8g49ee4g4.html",
+          "status": "全33集",
+          "on_air": false,
+          "episodes": 33,
+          "categories": [
+            "言情"
+          ],
+          "desc": "讲述了民国乱世，备受冷眼的世家少爷慕容清峄与饱受苦难的复仇孤女任素素阴差阳错结缘相识，却因误会含恨而别。两人再重逢，却身份错位，陷入爱恨交织的极限拉扯中。二人历经世事波折与生离死别，最后携手直面乱世危局。",
+          "actors": [
+            "王楚然",
+            "张凌赫",
+            "毛孩"
+          ],
+          "premiere": "2026-08-03",
+          "year": 2026,
+          "rank": {
+            "iqiyi": 26,
+            "tencent": 28
+          },
+          "douban": null,
+          "hot": true
+        },
+        {
+          "title": "繁华落尽第二季",
+          "platforms": [
+            "tencent"
+          ],
+          "cover": "",
+          "url": "",
+          "status": "",
+          "on_air": false,
+          "episodes": 0,
+          "categories": [],
+          "desc": "",
+          "actors": [],
+          "premiere": "",
+          "year": null,
+          "rank": {
+            "tencent": 29
+          },
+          "douban": null,
+          "hot": true
+        },
+        {
+          "title": "新三国",
           "platforms": [
             "tencent"
           ],
@@ -1908,7 +1971,7 @@
       ],
       "cover": "http://pic5.iqiyipic.com/image/20261204/a1/d3/a_101841640_m_601_m5.jpg",
       "url": "http://www.iqiyi.com/v_1782trb70fo.html",
-      "status": "更新至14集 / 共24集",
+      "status": "更新至18集 / 共24集",
       "on_air": true,
       "episodes": 24,
       "categories": [
@@ -1931,41 +1994,13 @@
       "hot": false
     },
     {
-      "title": "谜局鉴宝",
-      "platforms": [
-        "iqiyi"
-      ],
-      "cover": "http://pic2.iqiyipic.com/image/20261202/fb/03/a_101903615_m_601_m6.jpg",
-      "url": "http://www.iqiyi.com/v_1o7appjobmk.html",
-      "status": "更新至20集 / 共24集",
-      "on_air": true,
-      "episodes": 24,
-      "categories": [
-        "奇幻",
-        "汉唐",
-        "清装"
-      ],
-      "desc": "上世纪八十年代初，改革开放浪潮下，陕西古玩行业蓬勃兴起，成为全国藏家与研究者的汇聚之地。平凡的刘志刚混迹古董圈，虽鉴宝本事平平，却深谙人心。一场车祸，让他唤醒了沉睡千年守护太子陵寝的将军庞亦元神魂，自此拥有超凡鉴宝能力。庞亦元精通古物，却遗失自身过往，为寻铜镜残片与刘志刚结伴。在庞亦元相助下，刘志刚于古玩界崭露头角，与武威社浪爷玲珑帮宋夫人等各方势力周旋博弈。他一心要击败浪爷，查清父亲被害的旧事。古董江湖波谲云诡，刘志刚在一次次鉴宝交锋中，逐步揭开陈年真相与古物承载的隐秘历史。历经重重冒险考验，最终他选择成为文物修复师，以新的方式守护千年珍宝。",
-      "actors": [
-        "潘麓宇",
-        "穆乐恩"
-      ],
-      "premiere": "2026-12-02",
-      "year": 2026,
-      "rank": {
-        "iqiyi": 24
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
       "title": "多喜一家人",
       "platforms": [
         "tencent"
       ],
       "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
       "url": "",
-      "status": "更新至27集",
+      "status": "更新至28集",
       "on_air": true,
       "episodes": 0,
       "categories": [],
@@ -1974,7 +2009,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 5
+        "tencent": 3
       },
       "douban": {
         "douban_id": "36155994",
@@ -1982,7 +2017,7 @@
         "douban_rating": null,
         "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg",
         "douban_url": "https://movie.douban.com/subject/36155994/",
-        "episodes_info": "更新至27集",
+        "episodes_info": "更新至28集",
         "is_new": false
       },
       "hot": true
@@ -1994,7 +2029,7 @@
       ],
       "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
       "url": "",
-      "status": "更新至16集",
+      "status": "更新至18集",
       "on_air": true,
       "episodes": 0,
       "categories": [],
@@ -2003,7 +2038,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 9
+        "tencent": 14
       },
       "douban": {
         "douban_id": "35235327",
@@ -2011,7 +2046,7 @@
         "douban_rating": null,
         "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg",
         "douban_url": "https://movie.douban.com/subject/35235327/",
-        "episodes_info": "更新至16集",
+        "episodes_info": "更新至18集",
         "is_new": true
       },
       "hot": true,
@@ -2080,6 +2115,35 @@
         "is_new": false
       },
       "hot": true
+    },
+    {
+      "title": "沙尘暴",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2919690721.jpg",
+      "url": "https://www.youku.com/v_show/id_dbcb67bec6d04235a82b.html",
+      "status": "12集全",
+      "on_air": false,
+      "episodes": 12,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2025,
+      "rank": {
+        "youku": 14
+      },
+      "douban": {
+        "douban_id": "36305412",
+        "douban_title": "沙尘暴",
+        "douban_rating": 8.1,
+        "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2919690721.jpg",
+        "douban_url": "https://movie.douban.com/subject/36305412/",
+        "episodes_info": "",
+        "is_new": false
+      },
+      "hot": false
     },
     {
       "title": "小城良方",
@@ -2175,7 +2239,7 @@
       "premiere": "2026-09-30",
       "year": 2026,
       "rank": {
-        "iqiyi": 10
+        "iqiyi": 11
       },
       "douban": {
         "douban_id": "37560173",
@@ -2204,7 +2268,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 29
+        "tencent": 27
       },
       "douban": {
         "douban_id": "36185935",
@@ -2233,7 +2297,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 3
+        "tencent": 2
       },
       "douban": {
         "douban_id": "36449295",
@@ -2262,7 +2326,7 @@
       "premiere": "",
       "year": 2025,
       "rank": {
-        "youku": 7
+        "youku": 8
       },
       "douban": {
         "douban_id": "27181010",
@@ -2270,6 +2334,35 @@
         "douban_rating": 7.1,
         "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921513308.jpg",
         "douban_url": "https://movie.douban.com/subject/27181010/",
+        "episodes_info": "",
+        "is_new": false
+      },
+      "hot": false
+    },
+    {
+      "title": "长安二十四计",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2927846781.jpg",
+      "url": "https://www.youku.com/v_show/id_beecc45b903b4ea9b19a.html",
+      "status": "28集全",
+      "on_air": false,
+      "episodes": 28,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2025,
+      "rank": {
+        "youku": 12
+      },
+      "douban": {
+        "douban_id": "36782453",
+        "douban_title": "长安二十四计",
+        "douban_rating": 6.9,
+        "douban_cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2927846781.jpg",
+        "douban_url": "https://movie.douban.com/subject/36782453/",
         "episodes_info": "",
         "is_new": false
       },
@@ -2291,7 +2384,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 4
+        "tencent": 6
       },
       "douban": {
         "douban_id": "36942992",
@@ -2382,7 +2475,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 12
+        "tencent": 5
       },
       "douban": {
         "douban_id": "36554061",
@@ -2390,6 +2483,35 @@
         "douban_rating": 6.4,
         "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2920718637.jpg",
         "douban_url": "https://movie.douban.com/subject/36554061/",
+        "episodes_info": "",
+        "is_new": false
+      },
+      "hot": true
+    },
+    {
+      "title": "美人余",
+      "platforms": [
+        "tencent"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936557042.jpg",
+      "url": "",
+      "status": "",
+      "on_air": false,
+      "episodes": 0,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": null,
+      "rank": {
+        "tencent": 24
+      },
+      "douban": {
+        "douban_id": "36962068",
+        "douban_title": "美人余",
+        "douban_rating": 6.4,
+        "douban_cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936557042.jpg",
+        "douban_url": "https://movie.douban.com/subject/36962068/",
         "episodes_info": "",
         "is_new": false
       },
@@ -2433,6 +2555,27 @@
       "hot": false
     },
     {
+      "title": "雨霖铃",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_afcb2d65c6a34b798d77.html",
+      "status": "37集全",
+      "on_air": false,
+      "episodes": 37,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2026,
+      "rank": {
+        "youku": 1
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
       "title": "难哄",
       "platforms": [
         "youku"
@@ -2448,7 +2591,7 @@
       "premiere": "",
       "year": 2025,
       "rank": {
-        "youku": 1
+        "youku": 2
       },
       "douban": null,
       "hot": false
@@ -2469,133 +2612,7 @@
       "premiere": "",
       "year": 2026,
       "rank": {
-        "youku": 2
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "我的山与海",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_beeacc87d8e8444d8615.html",
-      "status": "30集全",
-      "on_air": false,
-      "episodes": 30,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2026,
-      "rank": {
         "youku": 3
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "以法之名",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_cbff0b0703e54d659628.html",
-      "status": "34集全",
-      "on_air": false,
-      "episodes": 34,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2025,
-      "rank": {
-        "youku": 4
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "乡村爱情18",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_daeadf90a91e4056bec6.html",
-      "status": "40集全",
-      "on_air": false,
-      "episodes": 40,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2026,
-      "rank": {
-        "youku": 5
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "雨霖铃",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_afcb2d65c6a34b798d77.html",
-      "status": "37集全",
-      "on_air": false,
-      "episodes": 37,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2026,
-      "rank": {
-        "youku": 6
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "七根心简",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_bdfb0949ae4c4ac39168.html",
-      "status": "32集全",
-      "on_air": false,
-      "episodes": 32,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2025,
-      "rank": {
-        "youku": 8
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "樱桃琥珀",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_ccaae91a82cf49e4a6fe.html",
-      "status": "24集全",
-      "on_air": false,
-      "episodes": 24,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2025,
-      "rank": {
-        "youku": 9
       },
       "douban": null,
       "hot": false
@@ -2616,7 +2633,70 @@
       "premiere": "",
       "year": 2026,
       "rank": {
-        "youku": 10
+        "youku": 4
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "以法之名",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_cbff0b0703e54d659628.html",
+      "status": "34集全",
+      "on_air": false,
+      "episodes": 34,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2025,
+      "rank": {
+        "youku": 5
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "乡村爱情18",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_daeadf90a91e4056bec6.html",
+      "status": "40集全",
+      "on_air": false,
+      "episodes": 40,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2026,
+      "rank": {
+        "youku": 6
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "我的山与海",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_beeacc87d8e8444d8615.html",
+      "status": "30集全",
+      "on_air": false,
+      "episodes": 30,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2026,
+      "rank": {
+        "youku": 7
       },
       "douban": null,
       "hot": false
@@ -2637,49 +2717,7 @@
       "premiere": "",
       "year": 2025,
       "rank": {
-        "youku": 11
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "蛮好的人生",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_acfe239151fe48b9b38e.html",
-      "status": "36集全",
-      "on_air": false,
-      "episodes": 36,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2025,
-      "rank": {
-        "youku": 12
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "掌心",
-      "platforms": [
-        "youku"
-      ],
-      "cover": "",
-      "url": "https://www.youku.com/v_show/id_fefcdf0f2324489b8600.html",
-      "status": "30集全",
-      "on_air": false,
-      "episodes": 30,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": 2025,
-      "rank": {
-        "youku": 13
+        "youku": 9
       },
       "douban": null,
       "hot": false
@@ -2700,7 +2738,49 @@
       "premiere": "",
       "year": 2025,
       "rank": {
-        "youku": 14
+        "youku": 10
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "黑夜告白",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_dccc1a382ea3456eaa77.html",
+      "status": "28集全",
+      "on_air": false,
+      "episodes": 28,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2026,
+      "rank": {
+        "youku": 11
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "重案解密",
+      "platforms": [
+        "youku"
+      ],
+      "cover": "",
+      "url": "https://www.youku.com/v_show/id_bbaf2557249a4f2a9447.html",
+      "status": "12集全",
+      "on_air": false,
+      "episodes": 12,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": 2026,
+      "rank": {
+        "youku": 13
       },
       "douban": null,
       "hot": false
@@ -2730,7 +2810,7 @@
       "year": 2026,
       "rank": {
         "iqiyi": 2,
-        "tencent": 6
+        "tencent": 10
       },
       "douban": {
         "douban_id": "36295508",
@@ -2820,6 +2900,35 @@
       "hot": false
     },
     {
+      "title": "折金枝",
+      "platforms": [
+        "iqiyi"
+      ],
+      "cover": "http://pic1.iqiyipic.com/image/20261204/b7/3c/a_101903038_m_601_m3.jpg",
+      "url": "http://www.iqiyi.com/v_nuub5xetn4.html",
+      "status": "全15集",
+      "on_air": false,
+      "episodes": 15,
+      "categories": [
+        "汉唐",
+        "清装",
+        "宋元"
+      ],
+      "desc": "苏晚乔是王妃阮希音的陪嫁丫鬟。新婚夜，阮希音为掩盖自己并非处子，逼她替自己与成王谢言彧圆房。苏晚乔生下孩子后，阮希音诬陷她与人私通，摔死她的孩儿，又假传王爷之令，将她沉入明月湖。再睁眼，苏晚乔竟回到替睡那一夜。她借谢言彧的宠爱揭穿阮希音的谎言，让她失去王妃之位，锒铛入狱。谢言彧许她正妻之位，苏晚乔也最终决定与谢言彧携手余生，共同守护孩子平安长大。孩子降生后，阮希音从狱中跑出刺杀二人，谢言彧舍命护住了苏晚乔。直到他临终，苏晚乔才知道，他早已记起前世，也知她是为复仇而来。她更没想到，前世她沉湖后，那个她以为始终没有来的人，也曾跳进冰冷的湖水，拼命救她。",
+      "actors": [
+        "苏晚乔",
+        "谢言彧",
+        "阮希音"
+      ],
+      "premiere": "2026-12-06",
+      "year": 2026,
+      "rank": {
+        "iqiyi": 10
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
       "title": "我和妈妈的长征",
       "platforms": [
         "iqiyi"
@@ -2842,7 +2951,7 @@
       "premiere": "2026-11-14",
       "year": 2026,
       "rank": {
-        "iqiyi": 11
+        "iqiyi": 12
       },
       "douban": null,
       "hot": false
@@ -2869,35 +2978,6 @@
         "任帅"
       ],
       "premiere": "2026-10-27",
-      "year": 2026,
-      "rank": {
-        "iqiyi": 12
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "追捕",
-      "platforms": [
-        "iqiyi"
-      ],
-      "cover": "http://pic6.iqiyipic.com/image/20261124/dc/2b/a_101821942_m_601_m3.jpg",
-      "url": "http://www.iqiyi.com/v_258l75zwpsc.html",
-      "status": "全28集",
-      "on_air": false,
-      "episodes": 28,
-      "categories": [
-        "悬疑",
-        "罪案",
-        "普通话"
-      ],
-      "desc": "2011年5月，声势浩大的“清网行动”战役打响。吉州公安局刑警队正副队长带领的特别追逃小组，带领七名公安干警，成功追捕了“东方神偷”、“嗜血拳王”、“神枪手”、“半兽怪”、“科技怪杰”、“毒枭女”，以及涉黑涉暴的匪首陈天华等犯罪分子，塑造了赵树涛、肖玲、蔡力辉等可敬可爱的警察形象，展现了新时期，我警在新型理念指导下、以先进科技为依托、以现代手段为保障、以坚定信念为驱动，以精湛业务技能为主因，最终打赢追逃战役的精彩历程。",
-      "actors": [
-        "张永刚",
-        "侯梦莎",
-        "陶洋"
-      ],
-      "premiere": "2026-11-27",
       "year": 2026,
       "rank": {
         "iqiyi": 13
@@ -2935,6 +3015,35 @@
       "hot": false
     },
     {
+      "title": "追捕",
+      "platforms": [
+        "iqiyi"
+      ],
+      "cover": "http://pic6.iqiyipic.com/image/20261124/dc/2b/a_101821942_m_601_m3.jpg",
+      "url": "http://www.iqiyi.com/v_258l75zwpsc.html",
+      "status": "全28集",
+      "on_air": false,
+      "episodes": 28,
+      "categories": [
+        "悬疑",
+        "罪案",
+        "普通话"
+      ],
+      "desc": "2011年5月，声势浩大的“清网行动”战役打响。吉州公安局刑警队正副队长带领的特别追逃小组，带领七名公安干警，成功追捕了“东方神偷”、“嗜血拳王”、“神枪手”、“半兽怪”、“科技怪杰”、“毒枭女”，以及涉黑涉暴的匪首陈天华等犯罪分子，塑造了赵树涛、肖玲、蔡力辉等可敬可爱的警察形象，展现了新时期，我警在新型理念指导下、以先进科技为依托、以现代手段为保障、以坚定信念为驱动，以精湛业务技能为主因，最终打赢追逃战役的精彩历程。",
+      "actors": [
+        "张永刚",
+        "侯梦莎",
+        "陶洋"
+      ],
+      "premiere": "2026-11-27",
+      "year": 2026,
+      "rank": {
+        "iqiyi": 15
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
       "title": "魅影神捕",
       "platforms": [
         "iqiyi"
@@ -2957,7 +3066,7 @@
       "premiere": "2026-10-08",
       "year": 2026,
       "rank": {
-        "iqiyi": 15
+        "iqiyi": 16
       },
       "douban": null,
       "hot": false
@@ -2984,35 +3093,6 @@
         "郭晓东"
       ],
       "premiere": "2026-08-30",
-      "year": 2026,
-      "rank": {
-        "iqiyi": 16
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
-      "title": "自首真相",
-      "platforms": [
-        "iqiyi"
-      ],
-      "cover": "http://pic7.iqiyipic.com/image/20261120/a3/87/a_101317864_m_601_m11.jpg",
-      "url": "http://www.iqiyi.com/v_oxhivuglmk.html",
-      "status": "全35集",
-      "on_air": false,
-      "episodes": 35,
-      "categories": [
-        "悬疑",
-        "罪案",
-        "普通话"
-      ],
-      "desc": "十八件高能烧脑惨案对应十八层地狱刑罚，刑警队长题安和心理师赵耀，从一个个看似离奇的案件背后，探究幽微的人性，缉拿人心中的怪物。",
-      "actors": [
-        "许魏洲",
-        "肖燕",
-        "郭俊辰"
-      ],
-      "premiere": "2026-11-10",
       "year": 2026,
       "rank": {
         "iqiyi": 17
@@ -3078,34 +3158,6 @@
       "hot": false
     },
     {
-      "title": "错嫁仇门",
-      "platforms": [
-        "iqiyi"
-      ],
-      "cover": "http://pic9.iqiyipic.com/image/20261202/28/d0/a_101845068_m_601_m4.jpg",
-      "url": "http://www.iqiyi.com/v_y75e22eq7s.html",
-      "status": "全17集",
-      "on_air": false,
-      "episodes": 17,
-      "categories": [
-        "汉唐",
-        "清装",
-        "宋元"
-      ],
-      "desc": "四年前，宁王府惨遭灭门，萧婉卿侥幸逃生，隐忍蛰伏只为查清真相。她与仇人霍沐安重逢，两人各怀目的成婚，在猜忌与试探中，逐渐发现真凶另有其人。误会解除后，他们联手追查幕后黑手，终为两家洗冤。最终，二人放下血海深仇，一个守边关，一个常相伴，携手守护家国安宁。",
-      "actors": [
-        "萧婉卿",
-        "霍沐安"
-      ],
-      "premiere": "2026-12-02",
-      "year": 2026,
-      "rank": {
-        "iqiyi": 20
-      },
-      "douban": null,
-      "hot": false
-    },
-    {
       "title": "重器",
       "platforms": [
         "iqiyi"
@@ -3125,6 +3177,35 @@
         "于和伟"
       ],
       "premiere": "2026-08-21",
+      "year": 2026,
+      "rank": {
+        "iqiyi": 20
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "自首真相",
+      "platforms": [
+        "iqiyi"
+      ],
+      "cover": "http://pic7.iqiyipic.com/image/20261120/a3/87/a_101317864_m_601_m11.jpg",
+      "url": "http://www.iqiyi.com/v_oxhivuglmk.html",
+      "status": "全35集",
+      "on_air": false,
+      "episodes": 35,
+      "categories": [
+        "悬疑",
+        "罪案",
+        "普通话"
+      ],
+      "desc": "十八件高能烧脑惨案对应十八层地狱刑罚，刑警队长题安和心理师赵耀，从一个个看似离奇的案件背后，探究幽微的人性，缉拿人心中的怪物。",
+      "actors": [
+        "许魏洲",
+        "肖燕",
+        "郭俊辰"
+      ],
+      "premiere": "2026-11-10",
       "year": 2026,
       "rank": {
         "iqiyi": 21
@@ -3186,9 +3267,66 @@
       "hot": false
     },
     {
-      "title": "这一秒过火",
+      "title": "错嫁仇门",
       "platforms": [
         "iqiyi"
+      ],
+      "cover": "http://pic9.iqiyipic.com/image/20261202/28/d0/a_101845068_m_601_m4.jpg",
+      "url": "http://www.iqiyi.com/v_y75e22eq7s.html",
+      "status": "全17集",
+      "on_air": false,
+      "episodes": 17,
+      "categories": [
+        "汉唐",
+        "清装",
+        "宋元"
+      ],
+      "desc": "四年前，宁王府惨遭灭门，萧婉卿侥幸逃生，隐忍蛰伏只为查清真相。她与仇人霍沐安重逢，两人各怀目的成婚，在猜忌与试探中，逐渐发现真凶另有其人。误会解除后，他们联手追查幕后黑手，终为两家洗冤。最终，二人放下血海深仇，一个守边关，一个常相伴，携手守护家国安宁。",
+      "actors": [
+        "萧婉卿",
+        "霍沐安"
+      ],
+      "premiere": "2026-12-02",
+      "year": 2026,
+      "rank": {
+        "iqiyi": 24
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "谜局鉴宝",
+      "platforms": [
+        "iqiyi"
+      ],
+      "cover": "http://pic2.iqiyipic.com/image/20261202/fb/03/a_101903615_m_601_m6.jpg",
+      "url": "http://www.iqiyi.com/v_1o7appjobmk.html",
+      "status": "全24集",
+      "on_air": false,
+      "episodes": 24,
+      "categories": [
+        "奇幻",
+        "汉唐",
+        "清装"
+      ],
+      "desc": "上世纪八十年代初，改革开放浪潮下，陕西古玩行业蓬勃兴起，成为全国藏家与研究者的汇聚之地。平凡的刘志刚混迹古董圈，虽鉴宝本事平平，却深谙人心。一场车祸，让他唤醒了沉睡千年守护太子陵寝的将军庞亦元神魂，自此拥有超凡鉴宝能力。庞亦元精通古物，却遗失自身过往，为寻铜镜残片与刘志刚结伴。在庞亦元相助下，刘志刚于古玩界崭露头角，与武威社浪爷玲珑帮宋夫人等各方势力周旋博弈。他一心要击败浪爷，查清父亲被害的旧事。古董江湖波谲云诡，刘志刚在一次次鉴宝交锋中，逐步揭开陈年真相与古物承载的隐秘历史。历经重重冒险考验，最终他选择成为文物修复师，以新的方式守护千年珍宝。",
+      "actors": [
+        "潘麓宇",
+        "穆乐恩"
+      ],
+      "premiere": "2026-12-02",
+      "year": 2026,
+      "rank": {
+        "iqiyi": 25
+      },
+      "douban": null,
+      "hot": false
+    },
+    {
+      "title": "这一秒过火",
+      "platforms": [
+        "iqiyi",
+        "tencent"
       ],
       "cover": "http://pic8.iqiyipic.com/image/20260227/ec/73/a_100646254_m_601_m5.jpg",
       "url": "http://www.iqiyi.com/v_c8g49ee4g4.html",
@@ -3207,10 +3345,11 @@
       "premiere": "2026-08-03",
       "year": 2026,
       "rank": {
-        "iqiyi": 25
+        "iqiyi": 26,
+        "tencent": 28
       },
       "douban": null,
-      "hot": false
+      "hot": true
     },
     {
       "title": "黑岛监狱",
@@ -3236,7 +3375,7 @@
       "premiere": "2026-09-23",
       "year": 2026,
       "rank": {
-        "iqiyi": 26
+        "iqiyi": 27
       },
       "douban": null,
       "hot": false
@@ -3265,7 +3404,7 @@
       "premiere": "2026-08-12",
       "year": 2026,
       "rank": {
-        "iqiyi": 27
+        "iqiyi": 28
       },
       "douban": null,
       "hot": false
@@ -3292,7 +3431,7 @@
       "premiere": "2026-09-10",
       "year": 2026,
       "rank": {
-        "iqiyi": 28
+        "iqiyi": 29
       },
       "douban": null,
       "hot": false
@@ -3319,27 +3458,6 @@
       "hot": true
     },
     {
-      "title": "诸神黄昏",
-      "platforms": [
-        "tencent"
-      ],
-      "cover": "",
-      "url": "",
-      "status": "",
-      "on_air": false,
-      "episodes": 0,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": null,
-      "rank": {
-        "tencent": 2
-      },
-      "douban": null,
-      "hot": true
-    },
-    {
       "title": "京城奇探",
       "platforms": [
         "tencent"
@@ -3355,7 +3473,49 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 10
+        "tencent": 4
+      },
+      "douban": null,
+      "hot": true
+    },
+    {
+      "title": "二次相爱的法则",
+      "platforms": [
+        "tencent"
+      ],
+      "cover": "",
+      "url": "",
+      "status": "",
+      "on_air": false,
+      "episodes": 0,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": null,
+      "rank": {
+        "tencent": 9
+      },
+      "douban": null,
+      "hot": true
+    },
+    {
+      "title": "庶女",
+      "platforms": [
+        "tencent"
+      ],
+      "cover": "",
+      "url": "",
+      "status": "",
+      "on_air": false,
+      "episodes": 0,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": null,
+      "rank": {
+        "tencent": 12
       },
       "douban": null,
       "hot": true
@@ -3418,7 +3578,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 15
+        "tencent": 16
       },
       "douban": null,
       "hot": true
@@ -3439,49 +3599,7 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 16
-      },
-      "douban": null,
-      "hot": true
-    },
-    {
-      "title": "反诈对决",
-      "platforms": [
-        "tencent"
-      ],
-      "cover": "",
-      "url": "",
-      "status": "",
-      "on_air": false,
-      "episodes": 0,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": null,
-      "rank": {
         "tencent": 17
-      },
-      "douban": null,
-      "hot": true
-    },
-    {
-      "title": "许我耀眼",
-      "platforms": [
-        "tencent"
-      ],
-      "cover": "",
-      "url": "",
-      "status": "",
-      "on_air": false,
-      "episodes": 0,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": null,
-      "rank": {
-        "tencent": 18
       },
       "douban": null,
       "hot": true
@@ -3502,13 +3620,34 @@
       "premiere": "",
       "year": null,
       "rank": {
+        "tencent": 18
+      },
+      "douban": null,
+      "hot": true
+    },
+    {
+      "title": "反诈对决",
+      "platforms": [
+        "tencent"
+      ],
+      "cover": "",
+      "url": "",
+      "status": "",
+      "on_air": false,
+      "episodes": 0,
+      "categories": [],
+      "desc": "",
+      "actors": [],
+      "premiere": "",
+      "year": null,
+      "rank": {
         "tencent": 19
       },
       "douban": null,
       "hot": true
     },
     {
-      "title": "爱情公寓3",
+      "title": "许我耀眼",
       "platforms": [
         "tencent"
       ],
@@ -3529,7 +3668,7 @@
       "hot": true
     },
     {
-      "title": "陷入我们的热恋",
+      "title": "爱情公寓3",
       "platforms": [
         "tencent"
       ],
@@ -3550,7 +3689,7 @@
       "hot": true
     },
     {
-      "title": "庶女",
+      "title": "西游记",
       "platforms": [
         "tencent"
       ],
@@ -3571,28 +3710,7 @@
       "hot": true
     },
     {
-      "title": "西游记",
-      "platforms": [
-        "tencent"
-      ],
-      "cover": "",
-      "url": "",
-      "status": "",
-      "on_air": false,
-      "episodes": 0,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": null,
-      "rank": {
-        "tencent": 24
-      },
-      "douban": null,
-      "hot": true
-    },
-    {
-      "title": "狙击蝴蝶",
+      "title": "陷入我们的热恋",
       "platforms": [
         "tencent"
       ],
@@ -3613,7 +3731,7 @@
       "hot": true
     },
     {
-      "title": "繁华落尽第二季",
+      "title": "狙击蝴蝶",
       "platforms": [
         "tencent"
       ],
@@ -3634,7 +3752,7 @@
       "hot": true
     },
     {
-      "title": "天命在我手",
+      "title": "繁华落尽第二季",
       "platforms": [
         "tencent"
       ],
@@ -3649,34 +3767,13 @@
       "premiere": "",
       "year": null,
       "rank": {
-        "tencent": 27
+        "tencent": 29
       },
       "douban": null,
       "hot": true
     },
     {
-      "title": "百花杀",
-      "platforms": [
-        "tencent"
-      ],
-      "cover": "",
-      "url": "",
-      "status": "",
-      "on_air": false,
-      "episodes": 0,
-      "categories": [],
-      "desc": "",
-      "actors": [],
-      "premiere": "",
-      "year": null,
-      "rank": {
-        "tencent": 28
-      },
-      "douban": null,
-      "hot": true
-    },
-    {
-      "title": "折腰",
+      "title": "新三国",
       "platforms": [
         "tencent"
       ],
@@ -3697,5 +3794,5 @@
       "hot": true
     }
   ],
-  "fetched_at": "2026-12-06T09:32:13+08:00"
+  "fetched_at": "2026-12-07T09:32:22+08:00"
 }

@@ -2,39 +2,39 @@
   "quotes": [
     {
       "name": "上证指数",
-      "price": 3618.69,
-      "change": -45.33,
-      "change_pct": -1.24
+      "price": 3604.11,
+      "change": -14.58,
+      "change_pct": -0.4
     },
     {
       "name": "深证成指",
-      "price": 10701.06,
-      "change": -334.14,
-      "change_pct": -3.03
+      "price": 10649.48,
+      "change": -51.58,
+      "change_pct": -0.48
     },
     {
       "name": "创业板指",
-      "price": 2354.09,
-      "change": -110.42,
-      "change_pct": -4.48
+      "price": 2327.34,
+      "change": -26.75,
+      "change_pct": -1.14
     },
     {
       "name": "恒生指数",
       "price": 22272.52,
-      "change": -264.1,
-      "change_pct": -1.17
+      "change": 0.0,
+      "change_pct": 0.0
     },
     {
       "name": "腾讯控股",
-      "price": 334.4,
-      "change": -7.4,
-      "change_pct": -2.17
+      "price": 335.0,
+      "change": 0.6,
+      "change_pct": 0.18
     },
     {
       "name": "美元人民币",
       "price": 6.664,
-      "change": 0.0039,
-      "change_pct": 0.06
+      "change": 0.0,
+      "change_pct": 0.0
     }
   ],
   "history": [
@@ -3399,7 +3399,48 @@
           "change_pct": 0.06
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "quotes": [
+        {
+          "name": "上证指数",
+          "price": 3604.11,
+          "change": -14.58,
+          "change_pct": -0.4
+        },
+        {
+          "name": "深证成指",
+          "price": 10649.48,
+          "change": -51.58,
+          "change_pct": -0.48
+        },
+        {
+          "name": "创业板指",
+          "price": 2327.34,
+          "change": -26.75,
+          "change_pct": -1.14
+        },
+        {
+          "name": "恒生指数",
+          "price": 22272.52,
+          "change": 0.0,
+          "change_pct": 0.0
+        },
+        {
+          "name": "腾讯控股",
+          "price": 335.0,
+          "change": 0.6,
+          "change_pct": 0.18
+        },
+        {
+          "name": "美元人民币",
+          "price": 6.664,
+          "change": 0.0,
+          "change_pct": 0.0
+        }
+      ]
     }
   ],
-  "fetched_at": "2026-12-07T05:30:09+08:00"
+  "fetched_at": "2026-12-07T09:31:03+08:00"
 }
