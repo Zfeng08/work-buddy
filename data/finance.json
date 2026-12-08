@@ -2,39 +2,39 @@
   "quotes": [
     {
       "name": "上证指数",
-      "price": 3600.62,
-      "change": -18.07,
-      "change_pct": -0.5
+      "price": 3585.02,
+      "change": -15.6,
+      "change_pct": -0.43
     },
     {
       "name": "深证成指",
-      "price": 10599.24,
-      "change": -101.82,
-      "change_pct": -0.95
+      "price": 10523.02,
+      "change": -76.22,
+      "change_pct": -0.72
     },
     {
       "name": "创业板指",
-      "price": 2301.07,
-      "change": -53.02,
-      "change_pct": -2.25
+      "price": 2274.69,
+      "change": -26.38,
+      "change_pct": -1.15
     },
     {
       "name": "恒生指数",
-      "price": 22351.86,
-      "change": 79.34,
-      "change_pct": 0.36
+      "price": 22398.4,
+      "change": 46.54,
+      "change_pct": 0.21
     },
     {
       "name": "腾讯控股",
-      "price": 339.2,
-      "change": 4.8,
-      "change_pct": 1.44
+      "price": 343.0,
+      "change": 3.8,
+      "change_pct": 1.12
     },
     {
       "name": "美元人民币",
-      "price": 6.6655,
-      "change": 0.0015,
-      "change_pct": 0.02
+      "price": 6.6682,
+      "change": 0.002,
+      "change_pct": 0.03
     }
   ],
   "history": [
@@ -3440,7 +3440,48 @@
           "change_pct": 0.02
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "quotes": [
+        {
+          "name": "上证指数",
+          "price": 3585.02,
+          "change": -15.6,
+          "change_pct": -0.43
+        },
+        {
+          "name": "深证成指",
+          "price": 10523.02,
+          "change": -76.22,
+          "change_pct": -0.72
+        },
+        {
+          "name": "创业板指",
+          "price": 2274.69,
+          "change": -26.38,
+          "change_pct": -1.15
+        },
+        {
+          "name": "恒生指数",
+          "price": 22398.4,
+          "change": 46.54,
+          "change_pct": 0.21
+        },
+        {
+          "name": "腾讯控股",
+          "price": 343.0,
+          "change": 3.8,
+          "change_pct": 1.12
+        },
+        {
+          "name": "美元人民币",
+          "price": 6.6682,
+          "change": 0.002,
+          "change_pct": 0.03
+        }
+      ]
     }
   ],
-  "fetched_at": "2026-12-07T21:27:04+08:00"
+  "fetched_at": "2026-12-08T09:36:17+08:00"
 }
