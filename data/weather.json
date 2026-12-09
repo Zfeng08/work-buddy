@@ -5,14 +5,14 @@
       "note": "北京",
       "cn_id": "101010100",
       "current": {
-        "temperature": -4.9,
+        "temperature": -5.0,
         "apparent": -8.6,
-        "humidity": 45,
-        "wind_speed": 0.5,
+        "humidity": 46,
+        "wind_speed": 0.4,
         "weather_code": 3,
         "pm25": 339.0,
         "pm10": 341.8,
-        "time": "2026-12-09T20:30"
+        "time": "2026-12-09T20:45"
       },
       "daily": [
         {
@@ -57,14 +57,14 @@
       "note": "上海",
       "cn_id": "101020100",
       "current": {
-        "temperature": 7.8,
+        "temperature": 7.7,
         "apparent": 4.8,
-        "humidity": 74,
-        "wind_speed": 9.6,
+        "humidity": 75,
+        "wind_speed": 9.3,
         "weather_code": 3,
         "pm25": 30.3,
         "pm10": 33.9,
-        "time": "2026-12-09T20:30"
+        "time": "2026-12-09T20:45"
       },
       "daily": [
         {
@@ -110,13 +110,13 @@
       "cn_id": "101280101",
       "current": {
         "temperature": 16.8,
-        "apparent": 15.0,
-        "humidity": 69,
-        "wind_speed": 14.8,
+        "apparent": 14.8,
+        "humidity": 68,
+        "wind_speed": 15.1,
         "weather_code": 3,
         "pm25": 20.5,
         "pm10": 20.7,
-        "time": "2026-12-09T20:30"
+        "time": "2026-12-09T20:45"
       },
       "daily": [
         {
@@ -161,14 +161,14 @@
       "note": "四川",
       "cn_id": "101270101",
       "current": {
-        "temperature": 9.2,
-        "apparent": 7.3,
+        "temperature": 9.1,
+        "apparent": 7.2,
         "humidity": 72,
-        "wind_speed": 3.5,
+        "wind_speed": 3.2,
         "weather_code": 3,
         "pm25": 71.0,
         "pm10": 73.8,
-        "time": "2026-12-09T20:30"
+        "time": "2026-12-09T20:45"
       },
       "daily": [
         {
@@ -216,11 +216,11 @@
         "temperature": 7.4,
         "apparent": 4.7,
         "humidity": 85,
-        "wind_speed": 9.9,
+        "wind_speed": 10.0,
         "weather_code": 51,
         "pm25": 49.8,
         "pm10": 51.8,
-        "time": "2026-12-09T20:30"
+        "time": "2026-12-09T20:45"
       },
       "daily": [
         {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-09T20:36:15+08:00"
+  "fetched_at": "2026-12-09T20:46:47+08:00"
 }
