@@ -1,124 +1,140 @@
 {
   "items": [
     {
-      "title": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战",
-      "link": "https://www.ithome.com/1/038/841.htm",
-      "summary": "IT之家 12 月 8 日消息，字节跳动今日宣布进行新一轮组织架构调整。本轮调整在保持业务线相对独立的同时，进一步加强产品与技术驱动，推动产品与技术职能化，以适应 AI 技术快速发展带来的挑战。此次调整涉及信息平台和 AI 两大业务领域。信息平台业务方面，字节跳动将抖音、TikTok、今日头条、番茄小说和红果短剧等产品的产品战略、研发及算法团队整合，分别由支颖、梁宇明和刘作涛负责。AI 业务方面，",
+      "title": "微软推送 Win10 今年最后一个扩展安全更新，修复打印等问题",
+      "link": "https://www.ithome.com/1/039/137.htm",
+      "summary": "IT之家 12 月 9 日消息，在本月补丁星期二活动日（12 月 8 日）中，微软面向符合条件的 Windows 10 用户，推送 KB5134642 扩展安全更新，这也是 2026 年最后一个累积安全更新。版本号方面，处于扩展支持更新状态下的 Windows 10 安装后版本号升至 Build 19045.7940，而 Windows 10 Enterprise LTSC 安装后升至 Build",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:27:06 GMT"
+      "published": "Wed, 09 Dec 2026 06:22:03 GMT"
     },
     {
-      "title": "消息称特斯拉解散 4680 电池团队，人员分流至其他部门",
-      "link": "https://www.ithome.com/1/038/840.htm",
-      "summary": "IT之家 12 月 8 日消息，特斯拉负责电池生产的副总裁 Bonne Eggleston 大约一个月前离职，据“极片 Lab”公众号今日爆料，这名副总裁离职后没有继任者接替。同时，特斯拉撤销了独立的 4680 电池团队，该业务不再作为独立部门向马斯克汇报，相关人员划归制造高级副总裁朱晓彤、车辆工程副总裁 Lars Moravy 等管理。IT之家从原报道获悉，Bonne 于 2017 年加入特斯拉",
+      "title": "澳大利亚全球首创青少年社媒禁令上路一周年，却仍能被假生日绕过",
+      "link": "https://www.ithome.com/1/039/135.htm",
+      "summary": "IT之家 12 月 9 日消息，今天（9 日）下午，据路透社报道，澳大利亚针对 16 岁以下人群的全球首创社交媒体禁令将于当地时间 10 日迎来实施一周年，但目前成效寥寥。多项研究发现，青少年的社交媒体使用情况基本没有变化，遵守禁令的比例反而有所下降。目前唯一一项已发表、在禁令实施后多个时间点调查青少年的独立研究发现，到年中时，只有 6% 的未成年用户仍未使用这些应用，而禁令实施最初几个月，这一比",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:21:42 GMT"
+      "published": "Wed, 09 Dec 2026 06:15:29 GMT"
     },
     {
-      "title": "雷蛇毒蝰 V4 专业版 [碳纤维] 今日开售：重量降至约 47 克，1999 元",
-      "link": "https://www.ithome.com/1/038/839.htm",
-      "summary": "IT之家 12 月 8 日消息，雷蛇官方宣布，全新的毒蝰 V4 专业版 [碳纤维] 将于今晚 20:00 正式开售，官方定价 1999 元（IT之家注：炼狱蝰蛇 V4 Pro 碳纤维版此前已开售，同样 1999 元）。据雷蛇官方介绍，碳纤维版本的最大变化在于外壳材质。毒蝰 V4 专业版碳纤维版采用干式碳纤维外壳，重量进一步降至 47 克，相比普通版黑色款的 49 克减轻约 2 克。毒蝰 V4 专业",
+      "title": "同比增 2603.51%！微软本月修复 1541 个漏洞，刷新补丁星期二活动纪录",
+      "link": "https://www.ithome.com/1/039/134.htm",
+      "summary": "IT之家 12 月 9 日消息，在本月补丁星期二活动日（12 月 8 日）中，微软为 Windows 11、Windows 10、Office、Edge 等产品，共计修复 1,541 个漏洞，再次刷新微软历月活动修复漏洞数纪录。在本次修复的安全漏洞中，微软共修复了 105 个“关键”（Critical）级别漏洞，其中包括 78 个远程代码执行 (RCE) 漏洞、26 个权限提升 (EoP) 漏洞和",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:16:20 GMT"
+      "published": "Wed, 09 Dec 2026 06:12:41 GMT"
     },
     {
-      "title": "因苹果审核收紧：氛围编程平台 Anything 将于 12 月 11 日停止 AI 应用构建，明年 1 月关闭托管服务",
-      "link": "https://www.ithome.com/1/038/838.htm",
-      "summary": "IT之家 12 月 8 日消息，据 TechCrunch 报道，AI 氛围编程平台 Anything 现已向用户发送通知邮件，将于 12 月 11 日停止平台 AI 应用编辑 / 构建服务，并计划于 2027 年 1 月关闭托管服务。Anything 此举与苹果持续收紧“氛围编程（Vibe Coding）”App Store 应用审核有关，虽然苹果并未明确禁止氛围编程应用上架 App Store，",
+      "title": "脉冲流强世界最高：强流重离子加速器装置通过国家验收，在广东惠州正式投运",
+      "link": "https://www.ithome.com/1/039/133.htm",
+      "summary": "IT之家 12 月 9 日消息，12 月 9 日，国家重大科技基础设施 —— 强流重离子加速器装置（HIAF）通过国家验收，在广东省惠州市正式投入运行。据央视新闻报道，作为世界上脉冲流强最高的大型全离子加速器，强流重离子加速器装置将为我国在核科学前沿、重离子束应用等领域取得重大原创突破提供关键研究利器。强流重离子加速器装置的核心科学目标是探索原子核存在极限、揭示核天体物理过程、推动核能开发和多学科",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:12:10 GMT"
+      "published": "Wed, 09 Dec 2026 06:09:20 GMT"
     },
     {
-      "title": "QQ 鸿蒙版 App 发布 9.2.95 邀测升级，支持显示华为设备“小尾巴”",
-      "link": "https://www.ithome.com/1/038/836.htm",
-      "summary": "IT之家 12 月 8 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.2.95 (3744) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/8-2026/12/29。此次更新，QQ 并未发布详细的测试说明，仅显示“修复一些已知体验问题”。IT之家实测，最新版本 QQ 已支持显示 HarmonyOS NEXT 系统的华为设备“小",
+      "title": "全校师生免费用：中国科大“词元计划”Token 消耗总量突破 10 万亿，国内高校第一",
+      "link": "https://www.ithome.com/1/039/132.htm",
+      "summary": "IT之家 12 月 9 日消息，据安徽日报，12 月 8 日晚，中国科学技术大学（中国科大）“词元计划”中的 Token 消耗总量突破 10 万亿，大幅领跑全国一众高校。5 月 7 日，中国科大在全国高校中率先推出向学生发放免费 Token，这项计划为全校师生每人每天提供 1 亿 Token 的免费大模型调用额度，零点重置。中国科大网络信息中心主任薛开平表示，学校自有算力就像自有电厂，每天的发电能",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:07:46 GMT"
+      "published": "Wed, 09 Dec 2026 06:04:26 GMT"
     },
     {
-      "title": "苹果欧洲首家开发者中心在德国柏林启用，帮助开发者提升应用设计、质量和性能",
-      "link": "https://www.ithome.com/1/038/835.htm",
-      "summary": "IT之家 12 月 8 日消息，苹果今日在德国柏林米特启用 Apple Developer Center，这是苹果在欧洲设立的首个开发者中心。欧洲各地开发者将能够在此接触苹果专家、参与相关活动，深入了解苹果最新的工具和技术。据了解，该设施位于柏林米特区（IT之家注：Mitte），与位于库比蒂诺、上海、新加坡和班加罗尔的开发者中心齐名。该中心面向各个规模的团队，覆盖应用开发的各个阶段，重点帮助开发者",
+      "title": "微软高管：不该让企业为了 Win11 流畅而被迫买高配电脑",
+      "link": "https://www.ithome.com/1/039/131.htm",
+      "summary": "IT之家 12 月 9 日消息，在 11 月召开的 Ignite 专场活动中，微软高管公开回应表示，不该让企业为 Windows 11 流畅体验被迫升级硬件。本次专场活动由罗宾 · 塞勒（Robin Seiler）和伊恩 · 勒格罗（Ian LeGrow）主持，其中塞勒负责收集企业客户反馈，而勒格罗是 Core OS 企业副总裁，他的团队负责内核、驱动程序、内存管理等 Windows 底层部分。I",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 11:01:01 GMT"
+      "published": "Wed, 09 Dec 2026 06:00:33 GMT"
     },
     {
-      "title": "Sensor Tower：2026 年 11 月中国手游厂商全球吸金 19 亿美元，腾讯蝉联榜首、米哈游收入环比增长 78%",
-      "link": "https://www.ithome.com/1/038/831.htm",
-      "summary": "IT之家 12 月 8 日消息，Sensor Tower 数据显示，2026 年 11 月共有 35 家中国手游发行商入围全球手游发行商收入榜 TOP 100，合计收入约 19 亿美元（IT之家注：现汇率约合 126.91 亿元人民币），占全球 TOP 100 手游发行商收入的 39.5%。腾讯、点点互动、柠檬微趣和网易稳居中国手游发行商全球收入榜前四。米哈游、灵犀互娱、鹰角网络、叠纸网络等厂商则",
+      "title": "EPOMAKER HE60 Lite 单模磁轴键盘上市：60% 紧凑配列，249 元",
+      "link": "https://www.ithome.com/1/039/130.htm",
+      "summary": "IT之家 12 月 9 日消息，EPOMAKER 今日发售了单模磁轴键盘新品 HE60 Lite。这一型号支持 1kHz 回报率、32kHz 扫描率、0.001mm Rapid Trigger 精度，可选黑 / 白 2 种配色，售价 249 元。HE60 Lite 拥有 ABS 机身，采用 60% 紧凑配列；内部为 Tray Mount“船壳”固定结构，结合全键热插拔 PCB、PC 定位板、5 层",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:42:54 GMT"
+      "published": "Wed, 09 Dec 2026 05:59:50 GMT"
     },
     {
-      "title": "军事模拟游戏《战争雷霆》将于明年关闭旗下官方论坛，社区整体迁至 Discord",
-      "link": "https://www.ithome.com/1/038/834.htm",
-      "summary": "IT之家 12 月 8 日消息，知名军事模拟游戏《战争雷霆（War Thunder）》的开发商 Gaijin 宣布，自当地时间 12 月 28 日起，《战争雷霆》官方论坛将切换为只读模式，论坛将于 2027 年（明年）2 月 8 日后彻底关闭，所有帖子、评论和私信等数据都会在论坛正式关闭后一并清除。事实上，过去五年间，《战争雷霆》论坛曾多次成为舆论焦点，玩家为了争论游戏内载具性能的真实性，先后约 ",
+      "title": "漫步者 NEW CYBER 星曜娘限定联名款音箱发布：内置立体手办，到手 1469 元",
+      "link": "https://www.ithome.com/1/039/128.htm",
+      "summary": "IT之家 12 月 9 日消息，漫步者推出了 NEW CYBER 星曜娘限定联名款一体式桌搭蓝牙音箱，新品到手价 1469 元。 京东 漫步者【星曜娘限定联名款】NEW CYBER 桌搭蓝牙音箱 1632 元 直达链接 这款音箱由漫步者花再与影驰星曜娘 LUNA 联名打造，采用透明海景房一体化设计，提供极光白与幻夜黑两种配色，机身尺寸为 293.6mm×150.7mm×213.6mm。联名款带来四",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:53:14 GMT"
+      "published": "Wed, 09 Dec 2026 05:54:35 GMT"
     },
     {
-      "title": "iPhone 17 京东 4991 元，12.12 自营 PLUS 补贴后再破五千",
-      "link": "https://www.ithome.com/1/038/833.htm",
-      "summary": "iPhone 17 手机 256G 版官网售价 6799 元，今日京东联通自营直降至 5071 元。PLUS 会员 20:00 可 2 积分抢兑 800-80 元券：点此兑换。兑换 80 元券后，实付 4991 元近期自营好价。京东 Apple iPhone 17256GB 国补后 5071 元直达链接",
+      "title": "XPPen 推出 Magic Studio 16 数位屏：15.6 英寸 4K OLED 屏、16K 压感、锐龙 AI 7 350，售价 17499 元",
+      "link": "https://www.ithome.com/1/039/127.htm",
+      "summary": "IT之家 12 月 9 日消息，汉王友基公司旗下品牌 XPPen 宣布推出全新 Magic Studio 16 数位屏，售价 17499 元。这款新品搭载 AMD Ryzen AI 7 350 芯片，32GB 内存 + 1TB 固态，搭载 Windows 11 Pro 系统，内置 Clip Studio Paint、Krita 以及 Blender 等创作软件；采用双风扇散热，重约 1.35kg、",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:46:56 GMT"
+      "published": "Wed, 09 Dec 2026 05:47:01 GMT"
     },
     {
-      "title": "司机在高速开辅助驾驶睡着，车辆冲入施工区酿事故被认定全责",
-      "link": "https://www.ithome.com/1/038/832.htm",
-      "summary": "IT之家 12 月 8 日消息，据公安部交通管理局昨日披露，11 月 7 日，溧宁高速杭州段。一名胡姓驾驶人开车行经借道施工路段时，直接冲入施工区域撞上防撞水马，车子顿时腾空而起随后落地，现场顿时水花漫天，十分惊险。经查，胡某开车时开启了辅助驾驶功能，随后自己疲劳犯困睡了过去，车子在无人控制的状态下径直冲入施工区酿成事故。交警认定，胡某负事故全部责任，应赔偿全部路产损失，其同时因疲劳驾驶被依法处罚",
+      "title": "太空级 Linux 基金会启动：打造面向航天系统的参考 Linux 发行版",
+      "link": "https://www.ithome.com/1/039/126.htm",
+      "summary": "IT之家 12 月 9 日消息，Linux 基金会当地时间在日本开源峰会上宣布启动太空级 Linux 基金会，计划通过这一组织管理和维护面向航天系统的参考 Linux 发行版 Space Grade Linux。IT之家了解到，Space Grade Linux 基于面向嵌入式和物联网的 Yocto 发行版，旨在通过中立技术平台解决太空任务中存在的软件生态碎片化与重复开发问题，也便于跨硬件平台的长",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:45:04 GMT"
+      "published": "Wed, 09 Dec 2026 05:46:57 GMT"
     },
     {
-      "title": "TGA 2026「玩家之声」终局之战：《GTA 6》《鸣潮》等入围，《影之刃零》《原神》止步十强",
-      "link": "https://www.ithome.com/1/038/830.htm",
-      "summary": "IT之家 12 月 8 日消息，TGA 2026「玩家之声」奖第三轮、也是最终一轮投票正式开启，最终五强名单正式出炉。根据 The Game Awards 官网，最终轮入围的五款游戏分别是 Rockstar《GTA 6》、库洛《鸣潮》、卡普空《识质存在》和《生化危机：安魂曲》，以及任天堂《塞尔达传说：时之笛》重制版。此前进入第二轮投票的另外五款游戏，包括《影之刃零》《原神》《红色沙漠》《控制：共鸣",
+      "title": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
+      "link": "https://www.ithome.com/1/039/124.htm",
+      "summary": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新，这也是微软 2026 年推送的最后一个安全累积更新。版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。功能方面，本次更新最大的亮点，在于全面",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:39:50 GMT"
+      "published": "Wed, 09 Dec 2026 05:38:55 GMT"
     },
     {
-      "title": "水月雨预告 PILL 2 耳夹式耳机，即将上架",
-      "link": "https://www.ithome.com/1/038/829.htm",
-      "summary": "IT之家 12 月 8 日消息，水月雨官方今天在微博预告 PILL 2 耳夹式耳机，新品将在近期上架。据介绍，这款耳机从外观设计到日常使用，在音质、佩戴、通话与续航等方面“全方位精进”，带来更加成熟与完善的产品体验。该产品提供黑绿色、黄色和白色三种配色，耳机盒仍是半透明造型。截至目前，水月雨暂未公布这款耳机的更多信息。IT之家将持续关注，第一时间带来最新消息。",
+      "title": "AI 逼近加密防线：比特币陷入史上最长下跌，过去 425 天已下跌 68%",
+      "link": "https://www.ithome.com/1/039/123.htm",
+      "summary": "IT之家 12 月 9 日消息，彭博社今天（12 月 9 日）发布博文，报道称比特币的处境仍在恶化。自 2025 年 10 月暴跌以来，比特币已连续下行超过 428 天，创下历史上最长的下跌周期，过去 425 天累计跌幅约 68%。美国国家安全局与多家大型科技公司上周三联合警告，包括比特币在内广泛使用的一种加密方法，因 AI 的最新进展而面临风险，并建议尽快过渡到新系统。这番表态直接动摇了市场对资",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:37:02 GMT"
+      "published": "Wed, 09 Dec 2026 05:26:11 GMT"
     },
     {
-      "title": "前《魔兽世界》首席设计师的游戏《Arkheron》将关服：8000 万美元、六年开发，最终仅上线 35 天",
-      "link": "https://www.ithome.com/1/038/828.htm",
-      "summary": "IT之家 12 月 8 日消息，Bonfire Studios 创始人罗布・帕多（Rob Pardo）于今日在 Steam 发布公告，宣布《Arkheron》游戏的服务器将于 12 月 31 日关闭，工作室一并关停。罗布・帕多在公告里写，抢先体验的表现“远未达到维持《Arkheron》和 Bonfire Studios 所需的玩家规模与收入”，且工作室的资金已经用尽，无力继续维护。虽然游戏将要停服",
+      "title": "Omdia：2026 年第三季度全球可穿戴腕带设备出货量同比增长 2.9%，华为小米苹果前三",
+      "link": "https://www.ithome.com/1/039/122.htm",
+      "summary": "IT之家 12 月 9 日消息，Omdia 发文，据估算，2026 年第三季度，全球可穿戴腕带设备出货量同比增长 2.9%，达到 5,620 万台，继第一季度同比持平、第二季度同比下降 2% 后恢复增长。本次复苏伴随平均售价（ASP）创下历史新高：基础手环均价为 64 美元（IT之家注：现汇率约合 427.8 元人民币），智能手表均价为 434 美元（现汇率约合 2,901 元人民币），正向更高价",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:31:27 GMT"
+      "published": "Wed, 09 Dec 2026 05:21:30 GMT"
     },
     {
-      "title": "卡普空：《鬼武者：剑之道》游戏销量突破 200 万",
-      "link": "https://www.ithome.com/1/038/827.htm",
-      "summary": "IT之家 12 月 8 日消息，卡普空今天宣布，其武士题材动作冒险游戏《鬼武者：剑之道》全球销量已突破 200 万份。IT之家了解到，《鬼武者：剑之道》是今年 9 月 4 日推出的新作，登陆 PlayStation 5、XBOX Series X|S、Switch 2 和 PC 等平台。游戏发售后的最初几天内，销量便突破了 100 万份。本作是《鬼武者》系列自 2006 年《新 · 鬼武者》之后，",
+      "title": "Pulsar eS FPS-IEM 游戏耳机预售：具备 FPS 专属调音，619 元",
+      "link": "https://www.ithome.com/1/039/120.htm",
+      "summary": "IT之家 12 月 9 日消息，韩国外设品牌 Pulsar（派世）今日启动了其首款音频设备 eS FPS-IEM 游戏耳机的预售。其采用入耳式设计，支持 3.5mm 有线连接，具备 FPS 专属调音，价格为 619 元。IT之家了解到，eS FPS-IEM 搭载定制平衡电枢（动铁）单元，灵敏度 123±3 dB，阻抗 4Ω±50%，失真度≤3%，额定功率 2mW。其质量仅 11.5g，结合密闭声学",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:23:45 GMT"
+      "published": "Wed, 09 Dec 2026 05:12:31 GMT"
     },
     {
-      "title": "3v3 格斗游戏《恐龙战队：能量之战》在线服务将于 12 月 31 日关闭，玩家仍可游玩离线模式",
-      "link": "https://www.ithome.com/1/038/826.htm",
-      "summary": "IT之家 12 月 8 日消息，据 IGN 报道，开发商 nWay 宣布旗下 3v3 格斗游戏《恐龙战队：能量之战（Power Rangers：Battle for the Grid）》目前已从所有平台下架。nWay 表示，本作的在线服务将于 2026 年 12 月 31 日起正式关闭，游戏排位赛、休闲模式匹配、在线大厅、跨平台联机以及排行榜等功能将受到影响。此前已经购买游戏的玩家仍可继续体验街机",
+      "title": "最强 AI PPT 盲测产品：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
+      "link": "https://www.ithome.com/1/039/119.htm",
+      "summary": "IT之家 12 月 9 日消息，DesignArena 背后团队 Intelligence 于 12 月 7 日发布最新 AI PPT 幻灯片排行榜，Manus 2.0（于 9 月 28 日发布）以 1,315 的 Elo 评分位列综合第一。IT之家注：DesignArena 是众包式 AI 设计基准平台。用户输入一个创作需求，平台把同一提示词发给多个模型，匿名并排展示结果，再由用户投票选出更好的",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Tue, 08 Dec 2026 10:23:09 GMT"
+      "published": "Wed, 09 Dec 2026 05:08:48 GMT"
+    },
+    {
+      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+      "link": "https://sspai.com/post/120073",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+      "source": "少数派",
+      "category": "效率工具",
+      "published": "Wed, 09 Dec 2026 10:41:01 +0800"
+    },
+    {
+      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+      "link": "https://sspai.com/post/120249",
+      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文",
+      "source": "少数派",
+      "category": "效率工具",
+      "published": "Wed, 09 Dec 2026 08:30:59 +0800"
     },
     {
       "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
@@ -185,20 +201,28 @@
       "published": "Mon, 07 Dec 2026 07:28:19 +0800"
     },
     {
-      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
-      "link": "https://sspai.com/post/119330",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-      "source": "少数派",
-      "category": "效率工具",
-      "published": "Sun, 06 Dec 2026 15:16:26 +0800"
+      "title": "科学家发现一种隐藏生物钟与月球相关",
+      "link": "https://www.solidot.org/story?sid=86116",
+      "summary": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/Qom 社区的 192 位原居民，加州圈养的铜色伶猴(Plecturocebus cupreus) 。数据显示，当月球引力达到峰值时（每 15 天一次），人类平",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Tue, 08 Dec 2026 22:57:02 +0800"
     },
     {
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "link": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "summary": "[......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-      "source": "少数派",
-      "category": "效率工具",
-      "published": "Sat, 05 Dec 2026 17:01:11 +0800"
+      "title": "《战争雷霆》论坛关闭",
+      "link": "https://www.solidot.org/story?sid=86115",
+      "summary": "曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭。《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。最近几年情况发生了变化，官方论坛正逐渐被更快捷的网络交流方式所取代。现在是时候做出改变了。它宣布用 Discord 取代论坛进行游戏讨论。从 12 月 28 日起，《战争雷霆》官方论坛将转为只读模式；2 月 8 ",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Tue, 08 Dec 2026 22:25:06 +0800"
+    },
+    {
+      "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+      "link": "https://www.solidot.org/story?sid=86114",
+      "summary": "Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮助下撰写了游戏文本，导致内容质量未能达到标准。Oltner 称，《Crusader Kings 3》大多数内容通常首先由设计团队在他指导下撰写，经过内部审核流程",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Tue, 08 Dec 2026 21:03:59 +0800"
     },
     {
       "title": "Roman 望远镜发布首批图像",
@@ -211,7 +235,7 @@
     {
       "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
       "link": "https://www.solidot.org/story?sid=86112",
-      "summary": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们的工",
+      "summary": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访者表示 AI 显著改变了其所在职场的工作方式。在职受访者中逾半数（54%）表示雇主会追踪他们对 AI 工具的使用情况。59% 的在职受访者表示 AI 增加了他们",
       "source": "奇客 Solidot",
       "category": "技术",
       "published": "Tue, 08 Dec 2026 17:45:50 +0800"
@@ -297,30 +321,6 @@
       "published": "Mon, 07 Dec 2026 22:08:26 +0800"
     },
     {
-      "title": "古腾堡项目下线两周后重新上线",
-      "link": "https://www.solidot.org/story?sid=86101",
-      "summary": "古腾堡项目（Project Gutenberg）下线逾两周后重新上线。此前有黑客利用该项目已故 CEO 的凭据，在多个热门书籍页面中植入了色情网站链接。古腾堡项目成立于 1971 年，是历史最悠久的数字图书馆，提供数以万计的免费和版权过期电子书，用户无需注册或付费即可访问。古腾堡项目文学档案基金会执行董事 Eric Hellman 表示，安全事件发生于 11 月 15 日，几小时后便被工作人员发现",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Mon, 07 Dec 2026 18:52:56 +0800"
-    },
-    {
-      "title": "LibreOffice 过去半年周平均下载量逾百万",
-      "link": "https://www.solidot.org/story?sid=86100",
-      "summary": "负责开源办公软件套件 LibreOffice 项目的基金会 The Document Foundation 披露，LibreOffice 26.8 发布之后下载量出现激增，周平均下载量逾百万，认为世界各国都认识到过于依赖少数几家美国公司所带来的问题，正通过拥抱开源软件、开放标准和数字主权去纠正以前犯下的错误。LibreOffice 在 7 月和 8 月月下载量接近 400 万次，9 月突破 450",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Mon, 07 Dec 2026 18:29:55 +0800"
-    },
-    {
-      "title": "LG 新能源因勒索软件攻击停产",
-      "link": "https://www.solidot.org/story?sid=86098",
-      "summary": "韩国电池制造商 LG 新能源遭到网络攻击后，于 12 月 6 日起暂停分布于全球各地的生产设施。韩企因网络攻击而在全球范围内全面暂停生产活动，实属罕见。LG 新能源于 12 月 6 日凌晨发现遭到网络攻击，为防止损失进一步扩大，随即关闭网络系统，由此暂停国内外的一切生产活动，复产时间待定。LG 新能源初步判断，公司遭到“勒索软件”攻击，并关闭与国内外生产线连接的网络系统电源，随后向负责应对网络安全",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Mon, 07 Dec 2026 17:14:25 +0800"
-    },
-    {
       "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
       "summary": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -345,128 +345,128 @@
       "published": "2026-11-20T00:07:30Z"
     },
     {
-      "title": "Ten years ago I asked HN for help",
-      "link": "https://news.ycombinator.com/item?id=50805617",
-      "summary": "2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a sof",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 222 # Comments: 125",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Tue, 08 Dec 2026 08:17:34 +0000"
+      "published": "Wed, 09 Dec 2026 00:32:14 +0000"
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=50803268 Points: 267 # ",
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 328 # Comments: 211",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Tue, 08 Dec 2026 01:43:08 +0000"
+      "published": "Tue, 08 Dec 2026 20:58:32 +0000"
     },
     {
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "link": "https://mrbruh.com/zoom/",
-      "summary": "Article URL: https://mrbruh.com/zoom/ Comments URL: https://news.ycombinator.com/item?id=50803168 Points: 228 # Comments: 38",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 299 # Comments: 110",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Tue, 08 Dec 2026 01:32:55 +0000"
+      "published": "Tue, 08 Dec 2026 19:57:30 +0000"
     },
     {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "summary": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 355 # Comments: 278",
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 363 # Comments: 88",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 23:34:06 +0000"
+      "published": "Tue, 08 Dec 2026 19:19:10 +0000"
     },
     {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https://news.ycombinator.com/item?id=50800830 Points: 29",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "summary": "Article URL: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380 Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 557 # Comments: 291",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 21:20:41 +0000"
+      "published": "Tue, 08 Dec 2026 18:09:27 +0000"
     },
     {
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "summary": "https://agus.red/writeups/tcp-port-hijack/ Comments URL: https://news.ycombinator.com/item?id=50800677 Points: 646 # Comments: 152",
+      "title": "Frank Miller has died",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 2",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 21:06:26 +0000"
+      "published": "Tue, 08 Dec 2026 17:15:28 +0000"
     },
     {
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "link": "https://cohere.com/blog/transcribe-2",
-      "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 378 # Comments: 109",
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 972 # Comments: 478",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 19:49:54 +0000"
+      "published": "Tue, 08 Dec 2026 17:03:55 +0000"
     },
     {
-      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "link": "https://defyallchallenges.com/",
-      "summary": "Article URL: https://defyallchallenges.com/ Comments URL: https://news.ycombinator.com/item?id=50799160 Points: 379 # Comments: 85",
+      "title": "State of AI, 2026",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 401 # Comments: 140",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 19:11:24 +0000"
+      "published": "Tue, 08 Dec 2026 17:00:16 +0000"
     },
     {
-      "title": "Thank You HN: Six Years of Mathematics",
-      "link": "https://news.ycombinator.com/item?id=50798828",
-      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 761 # Comments: 295",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 18:46:09 +0000"
+      "published": "Tue, 08 Dec 2026 16:59:41 +0000"
     },
     {
-      "title": "Ask HN: Is learning a waste of time?",
-      "link": "https://news.ycombinator.com/item?id=50797973",
-      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon a",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 247 # Comments: 90",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 17:37:36 +0000"
+      "published": "Tue, 08 Dec 2026 16:36:12 +0000"
     },
     {
-      "title": "They are vibecoding in the field",
-      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 586 # Comments: 316",
+      "title": "Record number of downloads and donations for LibreOffice",
+      "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "summary": "Article URL: https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/ Comments URL: https://news.ycombinator.com/item?id=50810194 Points: 328 # Com",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 17:00:54 +0000"
+      "published": "Tue, 08 Dec 2026 16:11:31 +0000"
     },
     {
-      "title": "GitHub needs collective moderation primitives",
-      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 212 # Comments: 122",
+      "title": "Updates to R2 Pricing in 2027",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 201 # Comments: 103",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 16:54:26 +0000"
+      "published": "Tue, 08 Dec 2026 15:11:58 +0000"
     },
     {
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 386 # Comments: 222",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 794 # Comments: 542",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 16:44:34 +0000"
+      "published": "Tue, 08 Dec 2026 14:48:53 +0000"
     },
     {
-      "title": "Little Snitch 7 is available",
-      "link": "https://www.obdev.at/products/littlesnitch/index.html",
-      "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 236 # Comments: 122",
+      "title": "Ask HN: I'm burned out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet a",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 16:35:15 +0000"
+      "published": "Tue, 08 Dec 2026 14:25:02 +0000"
     },
     {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "link": "https://news.ycombinator.com/item?id=50796504",
-      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 772 # Comments: 331",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Mon, 07 Dec 2026 15:39:06 +0000"
+      "published": "Tue, 08 Dec 2026 12:57:15 +0000"
     }
   ],
   "count": 58,
   "sources_ok": 5,
   "errors": [],
-  "fetched_at": "2026-12-08T19:48:12+08:00"
+  "fetched_at": "2026-12-09T14:32:29+08:00"
 }
