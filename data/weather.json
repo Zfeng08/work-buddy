@@ -5,14 +5,14 @@
       "note": "北京",
       "cn_id": "101010100",
       "current": {
-        "temperature": 0.0,
+        "temperature": -0.0,
         "apparent": -4.6,
         "humidity": 26,
-        "wind_speed": 6.7,
+        "wind_speed": 6.4,
         "weather_code": 2,
-        "pm25": 36.3,
-        "pm10": 45.9,
-        "time": "2026-12-18T13:45"
+        "pm25": 33.1,
+        "pm10": 41.2,
+        "time": "2026-12-18T14:15"
       },
       "daily": [
         {
@@ -58,13 +58,13 @@
       "cn_id": "101020100",
       "current": {
         "temperature": 7.8,
-        "apparent": 4.8,
-        "humidity": 88,
-        "wind_speed": 13.4,
+        "apparent": 4.9,
+        "humidity": 87,
+        "wind_speed": 12.6,
         "weather_code": 51,
-        "pm25": 49.0,
-        "pm10": 51.3,
-        "time": "2026-12-18T13:45"
+        "pm25": 41.7,
+        "pm10": 43.7,
+        "time": "2026-12-18T14:15"
       },
       "daily": [
         {
@@ -109,14 +109,14 @@
       "note": "广东",
       "cn_id": "101280101",
       "current": {
-        "temperature": 15.3,
+        "temperature": 15.4,
         "apparent": 14.4,
-        "humidity": 88,
-        "wind_speed": 13.0,
+        "humidity": 87,
+        "wind_speed": 13.7,
         "weather_code": 51,
-        "pm25": 32.1,
-        "pm10": 33.4,
-        "time": "2026-12-18T13:45"
+        "pm25": 33.2,
+        "pm10": 34.2,
+        "time": "2026-12-18T14:15"
       },
       "daily": [
         {
@@ -161,14 +161,14 @@
       "note": "四川",
       "cn_id": "101270101",
       "current": {
-        "temperature": 7.0,
+        "temperature": 7.2,
         "apparent": 2.6,
-        "humidity": 48,
-        "wind_speed": 12.7,
+        "humidity": 47,
+        "wind_speed": 13.9,
         "weather_code": 2,
-        "pm25": 34.0,
-        "pm10": 35.3,
-        "time": "2026-12-18T13:45"
+        "pm25": 32.9,
+        "pm10": 34.5,
+        "time": "2026-12-18T14:15"
       },
       "daily": [
         {
@@ -213,14 +213,14 @@
       "note": "浙江",
       "cn_id": "101210101",
       "current": {
-        "temperature": 6.8,
-        "apparent": 4.5,
-        "humidity": 92,
-        "wind_speed": 8.3,
+        "temperature": 6.9,
+        "apparent": 4.6,
+        "humidity": 93,
+        "wind_speed": 8.6,
         "weather_code": 51,
-        "pm25": 59.1,
-        "pm10": 61.9,
-        "time": "2026-12-18T13:45"
+        "pm25": 55.2,
+        "pm10": 57.9,
+        "time": "2026-12-18T14:15"
       },
       "daily": [
         {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-18T13:56:13+08:00"
+  "fetched_at": "2026-12-18T14:27:17+08:00"
 }
