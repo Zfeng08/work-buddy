@@ -1,124 +1,124 @@
 {
   "items": [
     {
-      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-      "link": "https://www.ithome.com/1/044/341.htm",
-      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了多语言情感语音模型 IndexTTS 2.5。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了面向昇腾 Atlas 800T A2 的原生训练技术方案，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模",
+      "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "link": "https://www.ithome.com/1/044/490.htm",
+      "summary": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉 · 阿莫迪（Daniela Amodei）共同当选。IT之家查询公开资料，《金融时报》 的年度人物最早可以追溯到 1970 年，首位获奖者是时任欧洲委员会主席让 · 雷（Jean Rey）。近年来该杂志的年度人物聚焦科",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 15:16:18 GMT"
+      "published": "Sat, 19 Dec 2026 05:51:17 GMT"
     },
     {
-      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-      "link": "https://www.ithome.com/1/044/340.htm",
-      "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92% 的欧洲受访者认为应主动放缓 AI 发展速度，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。该报告由 IE 大学变革治理中心发布。调查于 2026 年 10 月开展，覆盖爱沙尼亚、法国、德国、意大",
+      "title": "寄相机手机却收到电源线：王自如称自家团队的同城急送订单竟遭掉包，顺丰致歉",
+      "link": "https://www.ithome.com/1/044/489.htm",
+      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一根台式机电源线。▲ 图源“王自如 AI”微博王自如称，这批物品是第二天赴武汉出差要用的工作设备，发现问题后已第一时间报警，民警到场做了笔录，目前已拿到立案回执，警方次日将过来拷贝完整监控素材。微博中同时附上了报警回执、骑",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 15:13:06 GMT"
+      "published": "Sat, 19 Dec 2026 05:49:14 GMT"
     },
     {
-      "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
-      "link": "https://www.ithome.com/1/044/339.htm",
-      "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。据 Darkline 官网介绍，该工具支持 PDF 文档阅读、文本选择、全文搜索、页面编辑、内容标注、表单填",
+      "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+      "link": "https://www.ithome.com/1/044/488.htm",
+      "summary": "IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，中国东航新开国产大飞机 C919“上海浦东 — 澳门”定期航线。首航航班 MU2007 由全球首架空地互联版 C919 客机执飞，这也标志着 C919 飞向澳门的第一条定期客运航线正式开通，国产大飞机 C919 实现港澳航点全覆盖。根据计划，未来每天都将有 1 架 C919 客机执飞沪澳航线，去程航班计划于 12:50 从上海浦",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 15:12:55 GMT"
+      "published": "Sat, 19 Dec 2026 05:42:21 GMT"
     },
     {
-      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-      "link": "https://www.ithome.com/1/044/338.htm",
-      "summary": "IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为全球首款量产搭载地平线星空 Starry®6P 舱驾融合芯片与咖咖虾 KKClaw®整车智能体操作系统的车型，号称将打造“中国首款整车智能体 SUV”。IT",
+      "title": "AOC“宙斯盾 Q27G4Z8”27 英寸显示器上架：2K 280Hz、支持“48 分区 AI 动态低蓝光”功能，1110 元",
+      "link": "https://www.ithome.com/1/044/487.htm",
+      "summary": "IT之家 12 月 19 日消息，AOC 现已在京东上架一款型号为“Q27G4Z8”的 27 英寸显示器，该机主打 2K 280Hz，定价为 1110 元，部分地区国补后低至 999 元。京东 AOC“宙斯盾 Q27G4Z8”显示器 1110 元直达链接该机配备一块 2560x1440 分辨率 280Hz Fast IPS 面板，支持“48 分区 AI 动态低蓝光”功能，显示器峰值亮度 450 尼",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 15:02:45 GMT"
+      "published": "Sat, 19 Dec 2026 05:41:30 GMT"
     },
     {
-      "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
-      "link": "https://www.ithome.com/1/044/335.htm",
-      "summary": "IT之家 12 月 18 日消息，韩国单板计算机 (SBC) 厂商 Hardkernel 当地时间 17 日宣布推出新品 ODROID-R1。这一型号长宽 90×72 (mm)，搭载了相对少见的瑞昱 RTD1501 应用处理器。IT之家了解到，RTD1501 集成 4 核 Arm Cortex-A78 CPU（默认 2GHz，超频 2.3GHz），Arm Mali-G310 V5 GPU，媒体引擎",
+      "title": "Meta 最强本地 AI 模型：Muse Glimmer 1.5 发布，32GB 显存装下 100 万词元上下文",
+      "link": "https://www.ithome.com/1/044/486.htm",
+      "summary": "IT之家 12 月 19 日消息，Meta 昨日（12 月 18 日）推出开源多模态模型 Muse Glimmer 1.5，为 30B 参数的稠密 AI 模型，可以在消费级显卡设备上部署运行。IT之家附上相关演示视频如下：Muse Glimmer 1.5 模型沿用 1.0 版本的高效架构，原生支持图像和视频输入，可在本地离线使用。它采用 Apache 2.0 许可，已上架 dev.meta.ai ",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:53:29 GMT"
+      "published": "Sat, 19 Dec 2026 05:39:23 GMT"
     },
     {
-      "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
-      "link": "https://www.ithome.com/1/044/334.htm",
-      "summary": "IT之家 12 月 18 日消息，任天堂今晚宣布，将于当地时间 12 月 22 日举行《塞尔达传说》真人电影特别直面会，届时将首次公开电影画面，让观众一窥真人电影呈现的海拉鲁世界。据任天堂介绍，本次发布会将展示电影相关影像，但官方尚未明确这些内容究竟是正式预告片，还是电影正片片段。按照公布的时间，北京时间为 12 月 22 日 22:00，IT之家届时将为大家带来详细报道。这部影片正式名称为《塞尔",
+      "title": "支持 iPhone AVS + 华为 66W + 小米 67W：绿联 70W 快充头 99 → 75 元国补直降",
+      "link": "https://www.ithome.com/1/044/303.htm",
+      "summary": "绿联 70W 全协议快充头官方定价 99 元，尺寸 40.4*33*31mm，净重约 75g，非常小巧。支持协议：PD3.2（苹果 AVS 至高 70W）66W 华为超级快充67W 小米澎湃有线秒充QC3.0PPSApple 2.4A、FCP、SCP、AFC 等快充今日京东国补后仅需 75 元，支持包邮次日达，有需求的小伙伴可以囤一个：京东绿联 70W 多协议充电头折后 75 元直达链接PLUS ",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:50:03 GMT"
+      "published": "Fri, 18 Dec 2026 12:05:21 GMT"
     },
     {
-      "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
-      "link": "https://www.ithome.com/1/044/333.htm",
-      "summary": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SSD，并额外提供 4 个 E1.S SSD 插槽。在搭配单盘容量为 122TB 的固态硬盘时，整机原始存",
+      "title": "铁威马 F4-425 Pro 铝合金 NAS 新增“枪色”版本：搭 8GB RAM，空机无硬盘版本售 3799 元",
+      "link": "https://www.ithome.com/1/044/485.htm",
+      "summary": "IT之家 12 月 19 日消息，铁威马现已为旗下 F4-425 Pro 铝合金 NAS 新增一款“枪色”版本，其搭载 8GB RAM，仅提供“空机无硬盘”版本可选，定价为 3799 元。该机提供了 4 个 3.5 英寸 SATA 盘位和 3 个 PCIe 3.0×1 的 M.2 固态硬盘位，最大存储容量达 152TB (4×32TB + 3×8TB)，提供 2 个 5GbE RJ45、3 个 U",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:39:29 GMT"
+      "published": "Sat, 19 Dec 2026 05:28:55 GMT"
     },
     {
-      "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
-      "link": "https://www.ithome.com/1/044/332.htm",
-      "summary": "IT之家 12 月 18 日消息，智谱 12 月 18 日在港交所公告，董事会宣布，于 2026 年 12 月 18 日，公司根据 2026 年度股份激励计划授予涉及合共 840,964 股 H 股的奖励，该次授予需待激励对象接受后方可生效。激励对象的类别为员工参与者，奖励的购买价为每股 H 股人民币 0.1 元。上述奖励授予完成后，截至本公告发布之日，计划授权限额内尚有共计 42,536,834",
+      "title": "OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管",
+      "link": "https://www.ithome.com/1/044/483.htm",
+      "summary": "IT之家 12 月 19 日消息，华尔街日报昨日（12 月 18 日）发布博文，报道称 OpenAI 撤回了今年夏季对安全团队汇报架构的调整，公司研究主管将重新直接负责安全团队。IT之家援引博文介绍，OpenAI 今年夏季的安排，是把研究与安全部门划归资历较浅、晋升迅速的高管 Mia Glaese 领导，而最新消息称 OpenAI 已让安全主管 Saachi Jain 改为向首席研究官 Mark ",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:35:47 GMT"
+      "published": "Sat, 19 Dec 2026 05:21:41 GMT"
     },
     {
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "link": "https://www.ithome.com/1/044/331.htm",
-      "summary": "IT之家 12 月 18 日消息，路透社今日报道称，宁德时代于当地时间 12 月 17 日在美国华盛顿特区联邦地区法院对美国国防部（又称战争部）提起诉讼，挑战美国政府将其列入“中国军事企业”名单（即 1260H 清单）的决定。宁德时代于 2025 年 1 月被美国国防部列入上述名单。公司表示，这一认定已经对其声誉造成严重损害，并导致商业机会流失。宁德时代称，已有多家美国大型汽车和能源企业因此终止合",
+      "title": "完美世界旗下“88 完美邮箱”产品与服务将于明年 1 月 18 日 24:00 起停止运营，用户需在限期前转移数据",
+      "link": "https://www.ithome.com/1/044/482.htm",
+      "summary": "IT之家 12 月 19 日消息，完美世界旗下 88 完美邮箱发布公告，宣布因业务调整，88 完美邮箱产品与服务（邮箱后缀：@88.com）将于 2027 年 1 月 18 日 24:00 起停止运营，届时用户将无法通过网页、App、小程序等各渠道使用 88 完美邮箱产品与服务，包括但不限于账号注册与登录、邮件收发、信息通知、网盘储存与分享、团队合作服务、在线管理、密码找回、购买充值（如有）等功能",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:26:19 GMT"
+      "published": "Sat, 19 Dec 2026 05:18:31 GMT"
     },
     {
-      "title": "中汽摩联发布“关于 China GT 上海站 9·5 事故的情况说明”：救援时间线公布，“保安每天 60 元工资”不实",
-      "link": "https://www.ithome.com/1/044/330.htm",
-      "summary": "IT之家 12 月 18 日消息，中汽摩联今日发布“关于 China GT 上海站 9·5 事故的情况说明”。2026 年 9 月 5 日，中国超级跑车锦标赛 (China GT) 上海站 GT3 组别第一回合决赛中，发生一起赛车碰撞起火事故，造成 2 名车手受伤。中汽摩联在说明中承认，事故暴露出行业监管、赛事组织、现场应急体系上的短板：对承办单位及服务机构的安全监督未落到实处；核心专业救援岗位应",
+      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
+      "link": "https://www.ithome.com/1/044/481.htm",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。IT之家援引博文介绍，开",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 14:14:47 GMT"
+      "published": "Sat, 19 Dec 2026 05:06:47 GMT"
     },
     {
-      "title": "中核三门核电 3 号机组开始首次装料，规划建设 6 台百万千瓦级核电机组",
-      "link": "https://www.ithome.com/1/044/328.htm",
-      "summary": "IT之家 12 月 18 日消息，12 月 18 日 15 时 10 分，中核集团旗下中国核电投资控股的三门核电 3 号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。据介绍，首次装料是核电工程建设的关键里程碑。现场将严格执行装料程序，确保 157 组燃料组件全部安全、精准装入反应堆堆芯预定位置。装料完成后，机组将依序开展临界前试验、首次临界、首次并网、功率提升试",
+      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
+      "link": "https://www.ithome.com/1/044/467.htm",
+      "summary": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅需 208 元，折合 8.5 元 / 月，每年仅需 101.9 元：天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI 助手（比如千问、Codex 等）对话框里下指令就行。例如有",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 13:58:44 GMT"
+      "published": "Sat, 19 Dec 2026 04:56:44 GMT"
     },
     {
-      "title": "Linux Mint 27 “Adrien”正式发布：提供三种桌面版本，将支持更新至 2031 年",
-      "link": "https://www.ithome.com/1/044/327.htm",
-      "summary": "IT之家 12 月 18 日消息，Linux Mint 团队今日正式宣布，Linux Mint 27 “Adrien”稳定版正式发布。该版本属于长期支持（LTS）版本，官方承诺提供安全更新至 2031 年。Linux Mint 27 基于 Ubuntu 26.04，采用 Linux Kernel 7.0 内核，提供 Cinnamon、MATE 和 Xfce 三种桌面版本。此次更新还带来了多款新应用",
+      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+      "link": "https://www.ithome.com/1/044/448.htm",
+      "summary": "IT之家 12 月 19 日消息，英国卫报昨日（12 月 18 日）发布博文，称根据英国公司注册处披露的文件，Anthropic 公司 2025 年在英国的员工人均薪酬达 120 万英镑（IT之家注：现汇率约合 1,028.3 万元人民币），较 2024 年（56 万英镑（现汇率约合 479.9 万元人民币））增长 114.29%。IT之家援引博文介绍，Anthropic 公司在全球范围约有 5,",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 13:53:42 GMT"
+      "published": "Sat, 19 Dec 2026 04:40:10 GMT"
     },
     {
-      "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-      "link": "https://www.ithome.com/1/044/322.htm",
-      "summary": "IT之家 12 月 18 日消息，2026 TCL 全球技术创新大会（TIC2026）今日在广州举办。TCL 披露，目前已上线超 1 万个 AI Agent，实现全流程 AI 渗透率超 30%，培养约 2000 名 AI 人才，2026 年 Token 消耗量超过 14 万亿。2023 年至 2025 年，TCL 通过 AI 应用累计创造综合效益超过 25 亿元，预计 2026 年全年将达到 20",
+      "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍电影，《魔兽》将改编电视剧",
+      "link": "https://www.ithome.com/1/044/447.htm",
+      "summary": "IT之家 12 月 19 日消息，当地时间 18 日，天空之舞影业与 XBOX 宣布扩大合作，将把热门科幻射击游戏《光环》拍成电影，并将拥有庞大世界观的奇幻游戏系列《魔兽》改编成电视剧。《魔兽》电视剧将同时取材于即时战略游戏《魔兽争霸》和大型多人在线角色扮演游戏《魔兽世界》，由 Kilter Films 旗下的乔纳森 · 诺兰、丽莎 · 乔伊和雅典娜 · 威克姆共同担任执行制片人。《光环》电影则由",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 13:36:55 GMT"
+      "published": "Sat, 19 Dec 2026 04:31:50 GMT"
     },
     {
-      "title": "张雪：明年欧洲多个赛车强国的优秀车队，都选择张雪机车作为赛车",
-      "link": "https://www.ithome.com/1/044/321.htm",
-      "summary": "IT之家 12 月 18 日消息，张雪机车创始人张雪 12 月 17 日晚更新社媒，他透露欧洲好几个赛车强国的优秀车队都选择了张雪机车作为明年的赛车。张雪在视频中表示，现在欧洲好几个赛车强国的优秀车队，都选择张雪机车作为明年的赛车，曼岛 TT 赛事也有车队选用张雪机车。我们赢了以后，欧美人原本确实很高傲，现在他们也会服。张雪还强调，只要证明了自己的实力，欧美也会认可我们、选择我们。IT之家注意到，",
+      "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+      "link": "https://www.ithome.com/1/044/437.htm",
+      "summary": "IT之家 12 月 19 日消息，在接受 The HUGE* Conversation 采访时，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）表示，在他潜意识里，把 Claude 想象成一只金毛寻回犬（Golden Retriever）。IT之家注：金毛寻回犬常简称“金毛”，是一种体型中大型的犬种。它原本是猎犬，用来在狩猎时把被击落的水鸟叼回给主人，因此叫“寻回犬”。",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 13:28:26 GMT"
+      "published": "Sat, 19 Dec 2026 04:24:31 GMT"
     },
     {
-      "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
-      "link": "https://www.ithome.com/1/044/320.htm",
-      "summary": "IT之家 12 月 18 日消息，2026 和平精英刺激杯总决赛暨年度荣誉颁发盛典于今日 14 时正式开票。开票后，部分用户在购票过程中遇到异常提示，页面显示需要满足游戏等级及活跃度要求才能购票。对此，PEL 和平精英职业联赛联盟发布说明称，经核查，上述提示是由于同一时间购票人数较多、游戏接口繁忙所致。票务平台在接口请求失败后，返回了错误的提示文本。PEL 表示，本次购票不设任何游戏等级、活跃度等",
+      "title": "启程挺进海拔 4087 米昆仑站，我国自研第三代“雪豹”轮式车首次登陆南极",
+      "link": "https://www.ithome.com/1/044/434.htm",
+      "summary": "IT之家 12 月 19 日消息，据新华社今天（19 日）上午报道，首次亮相南极的国产自研第三代“雪豹”6x6 轮式载具，已通过海冰卸运的方式，顺利抵达南极中山站站区。经过近两天的快速检查与物资整备后，第三代、第二代两部“雪豹”车于当地时间 18 日晚与昆仑站队一同从中山站内陆出发基地出征，挺进南极内陆最高冰盖冰穹 A 区域和海拔 4087 米的南极昆仑站。作为一款自主研发制造的面向南极内陆极端环",
       "source": "IT之家",
       "category": "科技商业",
-      "published": "Fri, 18 Dec 2026 13:27:53 GMT"
+      "published": "Sat, 19 Dec 2026 04:18:39 GMT"
     },
     {
       "title": "本周看什么 | 最近值得一看的 9 部作品",
@@ -199,6 +199,30 @@
       "source": "少数派",
       "category": "效率工具",
       "published": "Thu, 17 Dec 2026 08:40:09 +0800"
+    },
+    {
+      "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+      "link": "https://www.solidot.org/story?sid=86209",
+      "summary": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0 的漏洞。漏洞允许未经身份验证的攻击者执行任意代码，目前正被利用。漏洞源于内部缓冲处理不当，攻击者可通过向受影响设备发送特制的 HTTP 请求利用该漏洞。成功利",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 18 Dec 2026 23:46:54 +0800"
+    },
+    {
+      "title": "苹果限制账号换区",
+      "link": "https://www.solidot.org/story?sid=86208",
+      "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使用你的 Apple 设备或 Apple 账户。要将国家或地区更改为中国大陆，你的 Apple 账户必",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 18 Dec 2026 23:36:26 +0800"
+    },
+    {
+      "title": "Linux Mint 27 释出",
+      "link": "https://www.solidot.org/story?sid=86207",
+      "summary": "代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等。更多可查看官方公告。",
+      "source": "奇客 Solidot",
+      "category": "技术",
+      "published": "Fri, 18 Dec 2026 23:22:47 +0800"
     },
     {
       "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
@@ -297,30 +321,6 @@
       "published": "Thu, 17 Dec 2026 15:49:08 +0800"
     },
     {
-      "title": "LG 电视固件包含针对评测网站的特别优化",
-      "link": "https://www.solidot.org/story?sid=86192",
-      "summary": "电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍数，无法被 25 整除，播放此类内容时会出现帧显示时长不一致，导致画面抖动产生不流畅感觉。LG 电视",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 17 Dec 2026 15:30:50 +0800"
-    },
-    {
-      "title": "Google 将允许美国学校退出 AI Mode",
-      "link": "https://www.solidot.org/story?sid=86191",
-      "summary": "一个半月前，Google 负责教育的高管 Chris Phillips 表示搜索和 AI 高度集成，无法分离，美国学校如果想要禁止 AI 那么搜索功能也将会同时被禁止。现在 Google 与 FTC 就 Children's Online Privacy Protection Act 指控达成和解，它已同意支付 10 亿美元，同时允许家长和学校禁用搜索功能中的 AI Mode 和 AI Overv",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 17 Dec 2026 14:41:06 +0800"
-    },
-    {
-      "title": "2024 年全球火灾导致大气 CO2 浓度飙升",
-      "link": "https://www.solidot.org/story?sid=86190",
-      "summary": "一项新研究表明，2024 年全球火灾产生的二氧化碳（CO2）排放引发了地球大气 CO2 出现此前已有记录且前所未有的激增。这项研究表明，气候驱动的火灾增加——尤其是在南美洲热带地区——抵消了二十年来森林砍伐相关的排放下降。2024 年全球地表年平均气温飙升，为世界各地的野火创造了合适的条件。尽管同年化石燃料排放保持相对平稳，但大气 CO2 的增长率却骤升。研究表明，极端高温引发的全球火灾所导致的陆",
-      "source": "奇客 Solidot",
-      "category": "技术",
-      "published": "Thu, 17 Dec 2026 14:04:35 +0800"
-    },
-    {
       "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
       "summary": "这里记录每周值得分享的科技内容，周五发布。...",
@@ -345,128 +345,128 @@
       "published": "2026-12-04T00:08:05Z"
     },
     {
-      "title": "Long Live Anna's Archive",
-      "link": "https://murugappan.com/long-live-annas-archive/",
-      "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 309 # Comments: 90",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 293 # Comments: 247",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 13:33:32 +0000"
+      "published": "Sat, 19 Dec 2026 01:45:19 +0000"
     },
     {
-      "title": "Everything Is Shit Now",
-      "link": "https://enshittification.peng.ly/",
-      "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 686 # Comments: 378",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 394 # Comments: 93",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 12:24:05 +0000"
+      "published": "Fri, 18 Dec 2026 23:17:24 +0000"
     },
     {
-      "title": "IP address retention by ISPs approved in Germany",
-      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 315 # Comments: 229",
+      "title": "Immich v4.0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 235 # Comments: 92",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 11:30:32 +0000"
+      "published": "Fri, 18 Dec 2026 21:51:46 +0000"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 270 # Comments: 110",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 321 # Comments: 302",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 08:44:07 +0000"
+      "published": "Fri, 18 Dec 2026 21:47:17 +0000"
     },
     {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "link": "https://github.com/jonathanmuller/NoModem",
-      "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 448 # Comments: 132",
+      "title": "Luigi Mangione sentenced to 35 years in prison",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50957554 Points: 245 # Co",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 05:40:48 +0000"
+      "published": "Fri, 18 Dec 2026 21:27:37 +0000"
     },
     {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "link": "https://github.com/web-casa/divemakeup",
-      "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 207 # Comments: 94",
+      "title": "Muse Glimmer 1.5",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 435 # Comments: 136",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 05:30:04 +0000"
+      "published": "Fri, 18 Dec 2026 21:24:54 +0000"
     },
     {
-      "title": "The Hacker News community in your city",
-      "link": "https://meet.hn",
-      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 224 # Comments: 90",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Fri, 18 Dec 2026 04:55:30 +0000"
+      "published": "Fri, 18 Dec 2026 20:56:56 +0000"
     },
     {
-      "title": "Pangram Bounty Claimed",
-      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 278 # Comments: 223",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 292 # Comments: 185",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 22:46:08 +0000"
+      "published": "Fri, 18 Dec 2026 20:50:26 +0000"
     },
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 429 # Comments: 133",
+      "title": "Bongo Cat",
+      "link": "https://bongo.cat/",
+      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 224 # Comments: 36",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 20:44:55 +0000"
+      "published": "Fri, 18 Dec 2026 20:06:49 +0000"
     },
     {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "link": "https://blog.magnolia-ca.eu/hello/",
-      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 443 # Comments: 63",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 258 # Comments: 85",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 20:30:57 +0000"
+      "published": "Fri, 18 Dec 2026 19:57:18 +0000"
     },
     {
-      "title": "Mistral 5 Nano and Flash",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1535 # Comments: 368",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 422 # Comments: 79",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 18:33:57 +0000"
+      "published": "Fri, 18 Dec 2026 18:20:59 +0000"
     },
     {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 531 # Comments: 254",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1000 # Comments: 293",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 17:43:42 +0000"
+      "published": "Fri, 18 Dec 2026 18:06:01 +0000"
     },
     {
-      "title": "Go 1.28 Release Candidate is released",
-      "link": "https://go.dev/doc/go1.28",
-      "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 215 # Comments: 89",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.When ",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 17:08:18 +0000"
+      "published": "Fri, 18 Dec 2026 18:04:36 +0000"
     },
     {
-      "title": "Claude Conjectures",
-      "link": "https://www.anthropic.com/conjectures",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 641 # Comments: 383",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 654 # Comments: 540",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 17:05:34 +0000"
+      "published": "Fri, 18 Dec 2026 16:33:12 +0000"
     },
     {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 448 # Comments: 195",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 621 # Comments: 371",
       "source": "Hacker News 精选",
       "category": "技术",
-      "published": "Thu, 17 Dec 2026 16:45:43 +0000"
+      "published": "Fri, 18 Dec 2026 16:15:01 +0000"
     }
   ],
   "count": 58,
   "sources_ok": 5,
   "errors": [],
-  "fetched_at": "2026-12-18T23:41:40+08:00"
+  "fetched_at": "2026-12-19T14:03:29+08:00"
 }
