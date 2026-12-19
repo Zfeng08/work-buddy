@@ -5,27 +5,27 @@
       "note": "北京",
       "cn_id": "101010100",
       "current": {
-        "temperature": -4.3,
-        "apparent": -8.4,
-        "humidity": 38,
-        "wind_speed": 3.1,
+        "temperature": -5.2,
+        "apparent": -9.1,
+        "humidity": 42,
+        "wind_speed": 2.0,
         "weather_code": 0,
-        "pm25": 257.0,
-        "pm10": 261.7,
-        "time": "2026-12-19T21:00"
+        "pm25": 217.9,
+        "pm10": 222.6,
+        "time": "2026-12-19T22:45"
       },
       "daily": [
         {
           "date": "2026-12-19",
           "weather_code": 2,
-          "temp_max": 0.2,
+          "temp_max": 0.4,
           "temp_min": -7.2,
           "precip_prob": 0
         },
         {
           "date": "2026-12-20",
           "weather_code": 1,
-          "temp_max": -0.0,
+          "temp_max": -0.2,
           "temp_min": -9.9,
           "precip_prob": 0
         },
@@ -33,21 +33,21 @@
           "date": "2026-12-21",
           "weather_code": 0,
           "temp_max": 1.9,
-          "temp_min": -8.3,
+          "temp_min": -8.2,
           "precip_prob": 0
         },
         {
           "date": "2026-12-22",
-          "weather_code": 1,
-          "temp_max": 1.1,
-          "temp_min": -8.5,
+          "weather_code": 0,
+          "temp_max": 1.2,
+          "temp_min": -8.4,
           "precip_prob": 0
         },
         {
           "date": "2026-12-23",
-          "weather_code": 3,
-          "temp_max": 3.1,
-          "temp_min": -7.6,
+          "weather_code": 2,
+          "temp_max": 3.0,
+          "temp_min": -7.1,
           "precip_prob": 0
         }
       ]
@@ -57,50 +57,50 @@
       "note": "上海",
       "cn_id": "101020100",
       "current": {
-        "temperature": 4.2,
-        "apparent": 0.4,
+        "temperature": 4.1,
+        "apparent": 0.3,
         "humidity": 93,
-        "wind_speed": 15.4,
+        "wind_speed": 14.5,
         "weather_code": 53,
-        "pm25": 23.2,
-        "pm10": 24.3,
-        "time": "2026-12-19T21:00"
+        "pm25": 23.5,
+        "pm10": 24.7,
+        "time": "2026-12-19T22:45"
       },
       "daily": [
         {
           "date": "2026-12-19",
           "weather_code": 61,
           "temp_max": 7.9,
-          "temp_min": 4.0,
+          "temp_min": 3.8,
           "precip_prob": 100
         },
         {
           "date": "2026-12-20",
           "weather_code": 53,
-          "temp_max": 7.0,
-          "temp_min": 0.5,
+          "temp_max": 6.8,
+          "temp_min": 0.6,
           "precip_prob": 100
         },
         {
           "date": "2026-12-21",
           "weather_code": 3,
-          "temp_max": 6.0,
-          "temp_min": -1.4,
+          "temp_max": 5.8,
+          "temp_min": -1.9,
           "precip_prob": 0
         },
         {
           "date": "2026-12-22",
           "weather_code": 3,
-          "temp_max": 12.7,
-          "temp_min": 0.1,
+          "temp_max": 12.1,
+          "temp_min": -0.8,
           "precip_prob": 0
         },
         {
           "date": "2026-12-23",
           "weather_code": 51,
-          "temp_max": 15.0,
-          "temp_min": 7.0,
-          "precip_prob": 22
+          "temp_max": 14.9,
+          "temp_min": 7.3,
+          "precip_prob": 29
         }
       ]
     },
@@ -109,50 +109,50 @@
       "note": "广东",
       "cn_id": "101280101",
       "current": {
-        "temperature": 8.5,
-        "apparent": 5.3,
-        "humidity": 78,
-        "wind_speed": 13.6,
-        "weather_code": 3,
-        "pm25": 13.0,
-        "pm10": 13.4,
-        "time": "2026-12-19T21:00"
+        "temperature": 7.6,
+        "apparent": 3.7,
+        "humidity": 79,
+        "wind_speed": 17.1,
+        "weather_code": 51,
+        "pm25": 12.2,
+        "pm10": 12.6,
+        "time": "2026-12-19T22:45"
       },
       "daily": [
         {
           "date": "2026-12-19",
           "weather_code": 80,
           "temp_max": 13.2,
-          "temp_min": 7.7,
+          "temp_min": 7.5,
           "precip_prob": 86
         },
         {
           "date": "2026-12-20",
-          "weather_code": 53,
+          "weather_code": 3,
           "temp_max": 12.6,
-          "temp_min": 5.5,
-          "precip_prob": 31
+          "temp_min": 5.1,
+          "precip_prob": 41
         },
         {
           "date": "2026-12-21",
           "weather_code": 0,
-          "temp_max": 14.7,
-          "temp_min": 4.6,
+          "temp_max": 14.4,
+          "temp_min": 4.0,
           "precip_prob": 0
         },
         {
           "date": "2026-12-22",
           "weather_code": 3,
-          "temp_max": 17.3,
-          "temp_min": 8.0,
-          "precip_prob": 0
+          "temp_max": 18.7,
+          "temp_min": 7.7,
+          "precip_prob": 6
         },
         {
           "date": "2026-12-23",
-          "weather_code": 51,
-          "temp_max": 21.6,
-          "temp_min": 12.6,
-          "precip_prob": 15
+          "weather_code": 3,
+          "temp_max": 22.9,
+          "temp_min": 14.4,
+          "precip_prob": 20
         }
       ]
     },
@@ -161,49 +161,49 @@
       "note": "四川",
       "cn_id": "101270101",
       "current": {
-        "temperature": 3.7,
-        "apparent": 1.0,
-        "humidity": 69,
-        "wind_speed": 2.3,
+        "temperature": 2.6,
+        "apparent": -0.5,
+        "humidity": 63,
+        "wind_speed": 2.7,
         "weather_code": 0,
-        "pm25": 88.0,
-        "pm10": 92.4,
-        "time": "2026-12-19T21:00"
+        "pm25": 101.0,
+        "pm10": 106.2,
+        "time": "2026-12-19T22:45"
       },
       "daily": [
         {
           "date": "2026-12-19",
           "weather_code": 3,
-          "temp_max": 7.6,
+          "temp_max": 7.9,
           "temp_min": 1.3,
           "precip_prob": 2
         },
         {
           "date": "2026-12-20",
           "weather_code": 1,
-          "temp_max": 8.3,
-          "temp_min": -1.2,
+          "temp_max": 8.2,
+          "temp_min": -0.9,
           "precip_prob": 0
         },
         {
           "date": "2026-12-21",
           "weather_code": 3,
-          "temp_max": 9.0,
-          "temp_min": -1.1,
+          "temp_max": 8.7,
+          "temp_min": -1.0,
           "precip_prob": 0
         },
         {
           "date": "2026-12-22",
           "weather_code": 2,
-          "temp_max": 9.2,
-          "temp_min": -0.7,
+          "temp_max": 9.1,
+          "temp_min": -0.8,
           "precip_prob": 0
         },
         {
           "date": "2026-12-23",
           "weather_code": 1,
-          "temp_max": 11.6,
-          "temp_min": 0.4,
+          "temp_max": 11.7,
+          "temp_min": 0.1,
           "precip_prob": 0
         }
       ]
@@ -213,14 +213,14 @@
       "note": "浙江",
       "cn_id": "101210101",
       "current": {
-        "temperature": 1.0,
-        "apparent": -3.1,
-        "humidity": 99,
-        "wind_speed": 14.9,
+        "temperature": 0.9,
+        "apparent": -3.4,
+        "humidity": 98,
+        "wind_speed": 15.5,
         "weather_code": 73,
-        "pm25": 21.4,
-        "pm10": 22.3,
-        "time": "2026-12-19T21:00"
+        "pm25": 25.1,
+        "pm10": 27.0,
+        "time": "2026-12-19T22:45"
       },
       "daily": [
         {
@@ -233,33 +233,33 @@
         {
           "date": "2026-12-20",
           "weather_code": 73,
-          "temp_max": 4.0,
-          "temp_min": -2.5,
+          "temp_max": 3.2,
+          "temp_min": -3.5,
           "precip_prob": 100
         },
         {
           "date": "2026-12-21",
           "weather_code": 45,
-          "temp_max": 4.8,
-          "temp_min": -6.7,
+          "temp_max": 4.0,
+          "temp_min": -7.7,
           "precip_prob": 0
         },
         {
           "date": "2026-12-22",
           "weather_code": 45,
-          "temp_max": 9.9,
-          "temp_min": -3.1,
+          "temp_max": 9.3,
+          "temp_min": -4.7,
           "precip_prob": 0
         },
         {
           "date": "2026-12-23",
           "weather_code": 3,
-          "temp_max": 12.7,
-          "temp_min": 1.8,
-          "precip_prob": 6
+          "temp_max": 12.1,
+          "temp_min": 1.4,
+          "precip_prob": 8
         }
       ]
     }
   ],
-  "fetched_at": "2026-12-19T21:14:53+08:00"
+  "fetched_at": "2026-12-19T22:56:30+08:00"
 }
