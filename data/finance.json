@@ -20,21 +20,21 @@
     },
     {
       "name": "恒生指数",
-      "price": 22202.9,
-      "change": 196.26,
-      "change_pct": 0.89
+      "price": 22214.8,
+      "change": 208.16,
+      "change_pct": 0.95
     },
     {
       "name": "腾讯控股",
-      "price": 350.0,
-      "change": 9.0,
-      "change_pct": 2.64
+      "price": 349.4,
+      "change": 8.4,
+      "change_pct": 2.46
     },
     {
       "name": "美元人民币",
-      "price": 6.7064,
-      "change": 0.0034,
-      "change_pct": 0.05
+      "price": 6.7077,
+      "change": 0.0047,
+      "change_pct": 0.07
     }
   ],
   "history": [
@@ -3710,24 +3710,24 @@
         },
         {
           "name": "恒生指数",
-          "price": 22202.9,
-          "change": 196.26,
-          "change_pct": 0.89
+          "price": 22214.8,
+          "change": 208.16,
+          "change_pct": 0.95
         },
         {
           "name": "腾讯控股",
-          "price": 350.0,
-          "change": 9.0,
-          "change_pct": 2.64
+          "price": 349.4,
+          "change": 8.4,
+          "change_pct": 2.46
         },
         {
           "name": "美元人民币",
-          "price": 6.7064,
-          "change": 0.0034,
-          "change_pct": 0.05
+          "price": 6.7077,
+          "change": 0.0047,
+          "change_pct": 0.07
         }
       ]
     }
   ],
-  "fetched_at": "2026-12-21T15:05:54+08:00"
+  "fetched_at": "2026-12-21T16:55:12+08:00"
 }
