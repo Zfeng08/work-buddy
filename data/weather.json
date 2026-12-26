@@ -5,14 +5,14 @@
       "note": "北京",
       "cn_id": "101010100",
       "current": {
-        "temperature": -8.6,
-        "apparent": -13.0,
+        "temperature": -8.7,
+        "apparent": -13.2,
         "humidity": 33,
-        "wind_speed": 4.0,
+        "wind_speed": 4.7,
         "weather_code": 0,
         "pm25": 204.0,
         "pm10": 213.3,
-        "time": "2026-12-26T23:15"
+        "time": "2026-12-26T23:30"
       },
       "daily": [
         {
@@ -60,11 +60,11 @@
         "temperature": -2.9,
         "apparent": -7.6,
         "humidity": 56,
-        "wind_speed": 9.6,
+        "wind_speed": 9.5,
         "weather_code": 0,
         "pm25": 54.7,
         "pm10": 58.6,
-        "time": "2026-12-26T23:15"
+        "time": "2026-12-26T23:30"
       },
       "daily": [
         {
@@ -109,14 +109,14 @@
       "note": "广东",
       "cn_id": "101280101",
       "current": {
-        "temperature": 7.1,
-        "apparent": 1.5,
-        "humidity": 34,
-        "wind_speed": 17.3,
+        "temperature": 7.0,
+        "apparent": 1.4,
+        "humidity": 35,
+        "wind_speed": 17.2,
         "weather_code": 0,
         "pm25": 36.0,
         "pm10": 37.8,
-        "time": "2026-12-26T23:15"
+        "time": "2026-12-26T23:30"
       },
       "daily": [
         {
@@ -163,12 +163,12 @@
       "current": {
         "temperature": 2.1,
         "apparent": -0.7,
-        "humidity": 68,
-        "wind_speed": 2.2,
+        "humidity": 67,
+        "wind_speed": 1.9,
         "weather_code": 1,
         "pm25": 91.3,
         "pm10": 95.0,
-        "time": "2026-12-26T23:15"
+        "time": "2026-12-26T23:30"
       },
       "daily": [
         {
@@ -214,13 +214,13 @@
       "cn_id": "101210101",
       "current": {
         "temperature": -2.5,
-        "apparent": -7.1,
+        "apparent": -7.2,
         "humidity": 59,
-        "wind_speed": 9.8,
+        "wind_speed": 9.7,
         "weather_code": 0,
         "pm25": 96.9,
         "pm10": 102.2,
-        "time": "2026-12-26T23:15"
+        "time": "2026-12-26T23:30"
       },
       "daily": [
         {
@@ -261,5 +261,5 @@
       ]
     }
   ],
-  "fetched_at": "2026-12-26T23:17:32+08:00"
+  "fetched_at": "2026-12-26T23:38:20+08:00"
 }
