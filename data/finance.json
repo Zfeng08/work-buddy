@@ -39,47 +39,6 @@
   ],
   "history": [
     {
-      "date": "2026-10-04",
-      "quotes": [
-        {
-          "name": "上证指数",
-          "price": 3842.19,
-          "change": 11.74,
-          "change_pct": 0.31
-        },
-        {
-          "name": "深证成指",
-          "price": 12887.62,
-          "change": -14.33,
-          "change_pct": -0.11
-        },
-        {
-          "name": "创业板指",
-          "price": 3135.28,
-          "change": -7.28,
-          "change_pct": -0.23
-        },
-        {
-          "name": "恒生指数",
-          "price": 23972.29,
-          "change": -640.98,
-          "change_pct": -2.6
-        },
-        {
-          "name": "腾讯控股",
-          "price": 421.2,
-          "change": -9.8,
-          "change_pct": -2.27
-        },
-        {
-          "name": "美元人民币",
-          "price": 6.705,
-          "change": -0.0015,
-          "change_pct": -0.02
-        }
-      ]
-    },
-    {
       "date": "2026-10-05",
       "quotes": [
         {
@@ -3727,7 +3686,48 @@
           "change_pct": 0.05
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "quotes": [
+        {
+          "name": "上证指数",
+          "price": 3610.97,
+          "change": 27.4,
+          "change_pct": 0.76
+        },
+        {
+          "name": "深证成指",
+          "price": 10497.77,
+          "change": 173.59,
+          "change_pct": 1.68
+        },
+        {
+          "name": "创业板指",
+          "price": 2227.2,
+          "change": 31.86,
+          "change_pct": 1.45
+        },
+        {
+          "name": "恒生指数",
+          "price": 22773.48,
+          "change": 49.67,
+          "change_pct": 0.22
+        },
+        {
+          "name": "腾讯控股",
+          "price": 350.6,
+          "change": -2.2,
+          "change_pct": -0.62
+        },
+        {
+          "name": "美元人民币",
+          "price": 6.665,
+          "change": 0.003,
+          "change_pct": 0.05
+        }
+      ]
     }
   ],
-  "fetched_at": "2027-01-02T01:16:18+08:00"
+  "fetched_at": "2027-01-02T11:30:14+08:00"
 }
