@@ -1,18 +1,18 @@
 {
   "items": [
     {
-      "title": "生产计划主管/经理",
-      "salary": "25-40k·14薪",
+      "title": "生产计划管理专家（计划总监、体系搭建）",
+      "salary": "30-40k",
       "city": "上海",
-      "district": "徐汇区",
-      "exp": "5年以上",
+      "district": "上海",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "上海橙科微电子科技有限公司",
+      "company": "某上海电子/半导体/集成电路上市公司",
       "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1984887439.shtml",
-      "job_id": "84887439",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83746515.shtml",
+      "job_id": "83746515",
       "tier": "core",
       "matched": [
         "计划"
@@ -58,6 +58,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "生产计划主管",
+      "salary": "8-10k",
+      "city": "上海",
+      "district": "上海-惠南",
+      "exp": "3年以上",
+      "edu": "大专",
+      "company": "Becore鸿涛纸制品",
+      "industry": "印刷/包装/造纸",
+      "domain": "家居/家电/轻工",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1979882325.shtml",
+      "job_id": "79882325",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划",
       "salary": "7-10k",
       "city": "上海",
@@ -70,329 +89,6 @@
       "level": "未标注",
       "link": "https://www.liepin.com/a/83557493.shtml",
       "job_id": "83557493",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "18-22k",
-      "city": "上海",
-      "district": "虹口区",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "湖南柠友餐饮管理有限公司",
-      "industry": "餐饮业",
-      "domain": "食品/快消/农牧",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987625015.shtml",
-      "job_id": "87625015",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划经理",
-      "salary": "17-25k·14薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "某上海服装/纺织/皮革上市公司",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83020393.shtml",
-      "job_id": "83020393",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "25-40k",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某国内大型新能源公司",
-      "industry": "新能源汽车",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/80875295.shtml",
-      "job_id": "80875295",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划专员",
-      "salary": "15-20k·15薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "石化",
-      "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/81531381.shtml",
-      "job_id": "81531381",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划员",
-      "salary": "5-7k",
-      "city": "上海",
-      "district": "松江区",
-      "exp": "2年以上",
-      "edu": "中专/中技",
-      "company": "上海天申铜业集团有限公司",
-      "industry": "批发/零售,机械/设备,金属制品",
-      "domain": "物流/贸易/供应链服务",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1986880481.shtml",
-      "job_id": "86880481",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "供应链计划分析师",
-      "salary": "18-24k·14薪",
-      "city": "上海",
-      "district": "上海-淮海路",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "开利公司",
-      "industry": "家电",
-      "domain": "家居/家电/轻工",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987089077.shtml",
-      "job_id": "87089077",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链计划专员",
-      "salary": "8-12k",
-      "city": "上海",
-      "district": "黄浦区",
-      "exp": "1-3年",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "医疗器械",
-      "domain": "医药/医疗器械",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/83332061.shtml",
-      "job_id": "83332061",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "制造部生产管理（生产计划 供应链 MES系统）",
-      "salary": "7-10k·14薪",
-      "city": "上海",
-      "district": "松江区",
-      "exp": "2年以上",
-      "edu": "大专",
-      "company": "某知名公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83618051.shtml",
-      "job_id": "83618051",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料计划（偏PC）",
-      "salary": "10-15k·14薪",
-      "city": "上海",
-      "district": "松江区",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某知名公司",
-      "industry": "金属制品",
-      "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82203201.shtml",
-      "job_id": "82203201",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划",
-      "salary": "20-25k·15薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "某上海人力资源服务公司",
-      "industry": "人力资源服务,咨询服务,IT服务",
-      "domain": "其他/未标注",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82970507.shtml",
-      "job_id": "82970507",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "15-24k·16薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "3-5年",
-      "edu": "学历不限",
-      "company": "某北京能源/水利公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83658231.shtml",
-      "job_id": "83658231",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划物流经理",
-      "salary": "18-23k",
-      "city": "上海",
-      "district": "金山区",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某上海食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82704495.shtml",
-      "job_id": "82704495",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划主管（孟加拉）",
-      "salary": "20-25k",
-      "city": "上海",
-      "district": "上海-航华",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "牧高笛",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1984717621.shtml",
-      "job_id": "84717621",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划管理专家",
-      "salary": "30-40k·15薪",
-      "city": "上海",
-      "district": "浦东新区",
-      "exp": "8-10年",
-      "edu": "本科",
-      "company": "某上海电子/半导体/集成电路上市公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/a/83760005.shtml",
-      "job_id": "83760005",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划员",
-      "salary": "12-15k",
-      "city": "上海",
-      "district": "上海-罗泾",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "上海星合机电有限公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1984075355.shtml",
-      "job_id": "84075355",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "区域交付计划负责人（副总监级）",
-      "salary": "40-70k·15薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "某上海人力资源服务公司",
-      "industry": "人力资源服务",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83483611.shtml",
-      "job_id": "83483611",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划团队负责人",
-      "salary": "15-30k",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某上海大型新能源公司",
-      "industry": "新能源,电力/热力/燃气/水务",
-      "domain": "新能源/电池/光伏",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81490955.shtml",
-      "job_id": "81490955",
       "tier": "core",
       "matched": [
         "计划"
@@ -419,18 +115,341 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "渠道供应链主管",
-      "salary": "24-25k·14薪",
+      "title": "生产计划专员",
+      "salary": "15-20k·15薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5-10年",
+      "edu": "学历不限",
+      "company": "某知名公司",
+      "industry": "石化",
+      "domain": "化工/新材料/建材",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/81531381.shtml",
+      "job_id": "81531381",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划主管（孟加拉）",
+      "salary": "20-25k",
+      "city": "上海",
+      "district": "上海-航华",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "牧高笛",
+      "industry": "服装/纺织/皮革",
+      "domain": "纺织/服装",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1984717621.shtml",
+      "job_id": "84717621",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划员",
+      "salary": "5-7k",
+      "city": "上海",
+      "district": "松江区",
+      "exp": "2年以上",
+      "edu": "中专/中技",
+      "company": "上海天申铜业集团有限公司",
+      "industry": "批发/零售,机械/设备,金属制品",
+      "domain": "物流/贸易/供应链服务",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986880481.shtml",
+      "job_id": "86880481",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "25-40k",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源汽车",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/80875295.shtml",
+      "job_id": "80875295",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划管理专家",
+      "salary": "20-40k·13薪",
+      "city": "上海",
+      "district": "浦东新区",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "某沈阳电子/半导体/集成电路上市公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/83671697.shtml",
+      "job_id": "83671697",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划员",
+      "salary": "10-15k·13薪",
+      "city": "上海",
+      "district": "松江区",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "某上海电气机械/器材公司",
+      "industry": "电气机械/器材",
+      "domain": "机械/装备/自动化",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/83648311.shtml",
+      "job_id": "83648311",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划",
+      "salary": "20-25k·15薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "某上海人力资源服务公司",
+      "industry": "人力资源服务,咨询服务,IT服务",
+      "domain": "其他/未标注",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82970507.shtml",
+      "job_id": "82970507",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "上海总部供应计划与调度经理（制造业/全球供应链）年40-60W13薪双休五险一金",
+      "salary": "30-45k·13薪",
       "city": "上海",
       "district": "徐汇区",
       "exp": "5-10年",
       "edu": "本科",
+      "company": "某上海租赁业公司",
+      "industry": "租赁业,货运/物流/仓储,印刷/包装/造纸",
+      "domain": "家居/家电/轻工",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82759191.shtml",
+      "job_id": "82759191",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "生产计划团队负责人",
+      "salary": "15-30k",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某上海大型新能源公司",
+      "industry": "新能源,电力/热力/燃气/水务",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81490955.shtml",
+      "job_id": "81490955",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "18-22k",
+      "city": "上海",
+      "district": "虹口区",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "湖南柠友餐饮管理有限公司",
+      "industry": "餐饮业",
+      "domain": "食品/快消/农牧",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987625015.shtml",
+      "job_id": "87625015",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "Shopfloor Scheduler/车间计划员",
+      "salary": "7-13k·13薪",
+      "city": "上海",
+      "district": "上海-重固",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "斯伦贝谢中国公司",
+      "industry": "石化,化工",
+      "domain": "化工/新材料/建材",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987215233.shtml",
+      "job_id": "87215233",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "生产计划经理",
+      "salary": "17-25k·14薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "某上海服装/纺织/皮革上市公司",
+      "industry": "服装/纺织/皮革",
+      "domain": "纺织/服装",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83020393.shtml",
+      "job_id": "83020393",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划管理专家",
+      "salary": "30-40k·15薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某上海电子/半导体/集成电路上市公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/83770851.shtml",
+      "job_id": "83770851",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料计划（偏PC）",
+      "salary": "10-15k·14薪",
+      "city": "上海",
+      "district": "松江区",
+      "exp": "3-5年",
+      "edu": "本科",
       "company": "某知名公司",
-      "industry": "科技金融",
+      "industry": "金属制品",
+      "domain": "机械/装备/自动化",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82203201.shtml",
+      "job_id": "82203201",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "30-35k·14薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某上海专业技术服务公司",
+      "industry": "专业技术服务",
       "domain": "其他/未标注",
-      "level": "主管",
-      "link": "https://www.liepin.com/a/83770989.shtml",
-      "job_id": "83770989",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82783419.shtml",
+      "job_id": "82783419",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "供应链分析师（供应计划）",
+      "salary": "15-25k",
+      "city": "上海",
+      "district": "上海-三林",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "开利公司",
+      "industry": "家电",
+      "domain": "家居/家电/轻工",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987171151.shtml",
+      "job_id": "87171151",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经理Supplier Chain Manager",
+      "salary": "30-40k·14薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83360661.shtml",
+      "job_id": "83360661",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购主管、供应链经理/主管（外购）",
+      "salary": "15-30k·14薪",
+      "city": "上海",
+      "district": "浦东新区",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "某沈阳电子/半导体/集成电路上市公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83652861.shtml",
+      "job_id": "83652861",
       "tier": "related",
       "matched": [
         "供应链"
@@ -439,74 +458,17 @@
     },
     {
       "title": "供应链负责人",
-      "salary": "50-80k·15薪",
+      "salary": "40-45k",
       "city": "上海",
       "district": "浦东新区",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某上海电子/半导体/集成电路公司",
-      "industry": "电子/半导体/集成电路,人工智能,计算机硬件",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83483003.shtml",
-      "job_id": "83483003",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "全球供应链经理",
-      "salary": "20-30k",
-      "city": "上海",
-      "district": "上海-亭林",
       "exp": "10年以上",
       "edu": "本科",
-      "company": "上海威可特汽车热交换器制造有限公司",
-      "industry": "整车制造,汽车零部件及配件",
-      "domain": "汽车/零部件",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1974631267.shtml",
-      "job_id": "74631267",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "全球供应链总监",
-      "salary": "45-50k·13薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某国内知名公司",
-      "industry": "新能源,电力/热力/燃气/水务",
-      "domain": "新能源/电池/光伏",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82368991.shtml",
-      "job_id": "82368991",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购供应链部长",
-      "salary": "30-35k·15薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某上海金属制品公司",
-      "industry": "金属制品",
+      "company": "某知名公司",
+      "industry": "办公用品/设备",
       "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83246991.shtml",
-      "job_id": "83246991",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83393993.shtml",
+      "job_id": "83393993",
       "tier": "related",
       "matched": [
         "供应链"
@@ -514,18 +476,75 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购管理部副部长",
-      "salary": "25-40k·14薪",
+      "title": "供应链经理/主管",
+      "salary": "35-55k",
       "city": "上海",
       "district": "黄浦区",
-      "exp": "5年以上",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "国大药房",
-      "industry": "医药流通,批发/零售",
+      "company": "某上海医疗器械公司",
+      "industry": "医疗器械,人工智能",
       "domain": "医药/医疗器械",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987654345.shtml",
-      "job_id": "87654345",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83537005.shtml",
+      "job_id": "83537005",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "50-80k",
+      "city": "上海",
+      "district": "闵行区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某上海新能源公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83774433.shtml",
+      "job_id": "83774433",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监（渠道管理总监）",
+      "salary": "25-35k",
+      "city": "上海",
+      "district": "长宁区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某上海知名公司",
+      "industry": "贸易/进出口,互联网,环保",
+      "domain": "物流/贸易/供应链服务",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81444175.shtml",
+      "job_id": "81444175",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购经理 Sourcing Manager Purchasing Manager Procurement Manager（团队管理）",
+      "salary": "40-60k·15薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某大型知名汽车零部件及配件公司",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82862169.shtml",
+      "job_id": "82862169",
       "tier": "related",
       "matched": [
         "供应链"
@@ -533,118 +552,42 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "央企供应链管理",
-      "salary": "25-35k",
+      "title": "助理采购经理，负责全球Capex/Capital/固定资产项目 Associate Procurement Manager - Global",
+      "salary": "25-35k·15薪",
       "city": "上海",
       "district": "上海",
       "exp": "经验不限",
       "edu": "本科",
-      "company": "某上海大型房地产开发经营公司",
-      "industry": "房地产开发经营,基金/证券/期货",
-      "domain": "地产/建筑",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82972159.shtml",
-      "job_id": "82972159",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "木片供应链管培生",
-      "salary": "10-12k·13薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "",
-      "edu": "硕士",
-      "company": "金光纸业",
-      "industry": "日化,印刷/包装/造纸",
-      "domain": "家居/家电/轻工",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1982020727.shtml",
-      "job_id": "82020727",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链数字化专员",
-      "salary": "18-23k",
-      "city": "上海",
-      "district": "上海",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/83768625.shtml",
-      "job_id": "83768625",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产供应链总监",
-      "salary": "30-50k·15薪",
-      "city": "上海",
-      "district": "上海",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某上海知名服装/纺织/皮革公司",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82938239.shtml",
-      "job_id": "82938239",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "商务总监/供应链总监-贸易公司，国外原厂化工原料采购，英语流利",
-      "salary": "25-35k",
-      "city": "上海",
-      "district": "杨浦区",
-      "exp": "8年以上",
-      "edu": "本科",
-      "company": "某上海贸易进出口公司",
-      "industry": "贸易/进出口",
-      "domain": "物流/贸易/供应链服务",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82329725.shtml",
-      "job_id": "82329725",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购助理",
-      "salary": "6-8k",
-      "city": "上海",
-      "district": "上海-佘山",
-      "exp": "1年以下",
-      "edu": "本科",
-      "company": "上海利柏特工程技术有限公司",
-      "industry": "石化",
+      "company": "某化工公司",
+      "industry": "化工,新材料",
       "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987160487.shtml",
-      "job_id": "87160487",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83605989.shtml",
+      "job_id": "83605989",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·采购"
+    },
+    {
+      "title": "供应链总监（Supply Chain Director）",
+      "salary": "40-70k",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "某大型知名日化公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82631175.shtml",
+      "job_id": "82631175",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
     },
     {
       "title": "供应链总监",
@@ -652,13 +595,13 @@
       "city": "上海",
       "district": "上海",
       "exp": "10年以上",
-      "edu": "大专",
-      "company": "某国内人力资源服务公司",
-      "industry": "人力资源服务",
-      "domain": "其他/未标注",
+      "edu": "本科",
+      "company": "某服装/纺织/皮革公司",
+      "industry": "服装/纺织/皮革",
+      "domain": "纺织/服装",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83734483.shtml",
-      "job_id": "83734483",
+      "link": "https://www.liepin.com/a/81995227.shtml",
+      "job_id": "81995227",
       "tier": "related",
       "matched": [
         "供应链"
@@ -666,56 +609,113 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "Supply Chain Program Manager / 供应链项目经理",
-      "salary": "20-35k",
+      "title": "Global Sourcing Asia Sr. Engineer",
+      "salary": "18-28k·14薪",
+      "city": "上海",
+      "district": "上海-三林",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "开利公司",
+      "industry": "家电",
+      "domain": "家居/家电/轻工",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/job/1987176523.shtml",
+      "job_id": "87176523",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购副总经理",
+      "salary": "65-85k",
       "city": "上海",
       "district": "闵行区",
       "exp": "10年以上",
-      "edu": "本科",
-      "company": "某上海通信设备公司",
-      "industry": "通信设备,电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82628267.shtml",
-      "job_id": "82628267",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监（汽车电机原料、控制器芯片）",
-      "salary": "40-60k·15薪",
-      "city": "上海",
-      "district": "嘉定区",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某上海大型整车制造公司",
-      "industry": "整车制造,贸易/进出口",
-      "domain": "汽车/零部件",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83150235.shtml",
-      "job_id": "83150235",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划员",
-      "salary": "9-12k·14薪",
-      "city": "苏州",
-      "district": "苏州",
-      "exp": "3年以上",
       "edu": "大专",
-      "company": "某苏州大型机械/设备公司",
+      "company": "某广州房地产开发经营公司",
+      "industry": "房地产开发经营",
+      "domain": "地产/建筑",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83777775.shtml",
+      "job_id": "83777775",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "上海-Supply Chain Lead (亚太背景，大外资）",
+      "salary": "30-40k·13薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82911557.shtml",
+      "job_id": "82911557",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "50-80k·16薪",
+      "city": "上海",
+      "district": "上海",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某北京大型电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路,机械/设备",
+      "domain": "半导体/电子/光电",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81397715.shtml",
+      "job_id": "81397715",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "Supply Chain Specialist",
+      "salary": "8-10k",
+      "city": "上海",
+      "district": "上海-曹路",
+      "exp": "1-3年",
+      "edu": "本科",
+      "company": "卡尔蔡司(上海)管理有限公司",
+      "industry": "电气机械/器材",
+      "domain": "机械/装备/自动化",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1981022973.shtml",
+      "job_id": "81022973",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "Order Support 生产计划员",
+      "salary": "9-13k·13薪",
+      "city": "苏州",
+      "district": "昆山",
+      "exp": "1-3年",
+      "edu": "本科",
+      "company": "阿法拉伐",
       "industry": "机械/设备",
       "domain": "机械/装备/自动化",
       "level": "专员/员",
-      "link": "https://www.liepin.com/a/83748655.shtml",
-      "job_id": "83748655",
+      "link": "https://www.liepin.com/job/1987270809.shtml",
+      "job_id": "87270809",
       "tier": "core",
       "matched": [
         "计划"
@@ -761,18 +761,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "苏州-高级生产计划员",
-      "salary": "15-17k·15薪",
+      "title": "高级生产计划员",
+      "salary": "17-23k",
       "city": "苏州",
       "district": "苏州",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "某苏州大型汽车零部件及配件公司",
-      "industry": "汽车零部件及配件",
+      "company": "某苏州大型整车制造公司",
+      "industry": "整车制造",
       "domain": "汽车/零部件",
       "level": "专家/资深",
-      "link": "https://www.liepin.com/a/83093495.shtml",
-      "job_id": "83093495",
+      "link": "https://www.liepin.com/a/82067177.shtml",
+      "job_id": "82067177",
       "tier": "core",
       "matched": [
         "计划"
@@ -837,25 +837,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划（需英文流利）-500强外企",
-      "salary": "12-17k·15薪",
-      "city": "苏州",
-      "district": "苏州",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "某上海大型医疗器械公司",
-      "industry": "医疗器械",
-      "domain": "医药/医疗器械",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/80780127.shtml",
-      "job_id": "80780127",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "计划经理/生产计划经理",
       "salary": "12-16k·13薪",
       "city": "苏州",
@@ -868,6 +849,25 @@
       "level": "经理",
       "link": "https://www.liepin.com/a/80694631.shtml",
       "job_id": "80694631",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划（需英文流利）-500强外企",
+      "salary": "12-17k·15薪",
+      "city": "苏州",
+      "district": "苏州",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "某上海大型医疗器械公司",
+      "industry": "医疗器械",
+      "domain": "医药/医疗器械",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/80780127.shtml",
+      "job_id": "80780127",
       "tier": "core",
       "matched": [
         "计划"
@@ -894,37 +894,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "PMC经理",
-      "salary": "12-18k·13薪",
+      "title": "生产计划员",
+      "salary": "9-12k·14薪",
       "city": "苏州",
       "district": "苏州",
-      "exp": "10年以上",
-      "edu": "大专",
-      "company": "某国内印刷包装上市公司",
-      "industry": "印刷/包装/造纸",
-      "domain": "家居/家电/轻工",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83035937.shtml",
-      "job_id": "83035937",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划专员",
-      "salary": "10-13k",
-      "city": "苏州",
-      "district": "苏州",
-      "exp": "3-5年",
+      "exp": "3年以上",
       "edu": "大专",
       "company": "某苏州大型机械/设备公司",
       "industry": "机械/设备",
       "domain": "机械/装备/自动化",
       "level": "专员/员",
-      "link": "https://www.liepin.com/a/83342507.shtml",
-      "job_id": "83342507",
+      "link": "https://www.liepin.com/a/83748655.shtml",
+      "job_id": "83748655",
       "tier": "core",
       "matched": [
         "计划"
@@ -970,18 +951,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "AUTO汽车事业部-苏州-高级生产计划员",
-      "salary": "15-17k·13薪",
+      "title": "苏州-高级生产计划员",
+      "salary": "15-17k·15薪",
       "city": "苏州",
       "district": "苏州",
-      "exp": "3-5年",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "某苏州大型整车制造公司",
-      "industry": "整车制造",
+      "company": "某苏州大型汽车零部件及配件公司",
+      "industry": "汽车零部件及配件",
       "domain": "汽车/零部件",
       "level": "专家/资深",
-      "link": "https://www.liepin.com/a/82219709.shtml",
-      "job_id": "82219709",
+      "link": "https://www.liepin.com/a/83093495.shtml",
+      "job_id": "83093495",
       "tier": "core",
       "matched": [
         "计划"
@@ -1008,8 +989,8 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "资深计划/物控",
-      "salary": "18-23k·14薪",
+      "title": "海外计划资深/高级主管（必须有海外项目经验）",
+      "salary": "20-30k·14薪",
       "city": "苏州",
       "district": "工业园区",
       "exp": "5年以上",
@@ -1017,9 +998,9 @@
       "company": "海辰储能",
       "industry": "新能源",
       "domain": "新能源/电池/光伏",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1985973235.shtml",
-      "job_id": "85973235",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1986058289.shtml",
+      "job_id": "86058289",
       "tier": "core",
       "matched": [
         "计划"
@@ -1046,37 +1027,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "10-20k·14薪",
+      "title": "生产计划专员",
+      "salary": "10-13k",
       "city": "苏州",
       "district": "苏州",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "上海思埃然医疗科技有限公司",
-      "industry": "医疗器械",
-      "domain": "医药/医疗器械",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1982955607.shtml",
-      "job_id": "82955607",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划",
-      "salary": "8-11k",
-      "city": "苏州",
-      "district": "吴中区",
       "exp": "3-5年",
-      "edu": "本科",
-      "company": "某苏州金属制品公司",
-      "industry": "金属制品",
+      "edu": "大专",
+      "company": "某苏州大型机械/设备公司",
+      "industry": "机械/设备",
       "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/80553895.shtml",
-      "job_id": "80553895",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/83342507.shtml",
+      "job_id": "83342507",
       "tier": "core",
       "matched": [
         "计划"
@@ -1103,18 +1065,56 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划专员 (MJ000259)",
-      "salary": "7-10k",
+      "title": "生产计划员",
+      "salary": "15-17k·13薪",
       "city": "苏州",
-      "district": "张家港",
-      "exp": "3-5年",
+      "district": "苏州",
+      "exp": "3年以上",
       "edu": "本科",
-      "company": "莱士格",
-      "industry": "其他制造业",
+      "company": "某上海其他商务服务业公司",
+      "industry": "其他商务服务业",
       "domain": "其他/未标注",
       "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987623575.shtml",
-      "job_id": "87623575",
+      "link": "https://www.liepin.com/a/83367979.shtml",
+      "job_id": "83367979",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "AUTO汽车事业部-苏州-高级生产计划员",
+      "salary": "15-17k·13薪",
+      "city": "苏州",
+      "district": "苏州",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "某苏州大型整车制造公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/82219709.shtml",
+      "job_id": "82219709",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "物流与生产计划经理",
+      "salary": "12-18k·13薪",
+      "city": "苏州",
+      "district": "昆山",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "石化",
+      "domain": "化工/新材料/建材",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/81204419.shtml",
+      "job_id": "81204419",
       "tier": "core",
       "matched": [
         "计划"
@@ -1141,61 +1141,61 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购员",
-      "salary": "5-6k",
-      "city": "苏州",
-      "district": "张家港",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "优易电缆(张家港)有限公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987627785.shtml",
-      "job_id": "87627785",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "采购跟单 (MJ000404)",
-      "salary": "5-6k",
-      "city": "苏州",
-      "district": "张家港",
-      "exp": "1-3年",
-      "edu": "本科",
-      "company": "莱士格",
-      "industry": "其他制造业",
-      "domain": "其他/未标注",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987644169.shtml",
-      "job_id": "87644169",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "女装供应链经理",
+      "title": "供应链总监",
       "salary": "20-25k",
       "city": "苏州",
-      "district": "苏州",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "某知名公司",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82943139.shtml",
-      "job_id": "82943139",
+      "district": "张家港",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某苏州化工上市公司",
+      "industry": "化工",
+      "domain": "化工/新材料/建材",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81934785.shtml",
+      "job_id": "81934785",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经理Supplier Chain Manager",
+      "salary": "30-40k·14薪",
+      "city": "苏州",
+      "district": "苏州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83360651.shtml",
+      "job_id": "83360651",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购员/Buyer",
+      "salary": "10-15k·13薪",
+      "city": "苏州",
+      "district": "苏州-彩香",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "韶瑞重工(广东)有限公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987100637.shtml",
+      "job_id": "87100637",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
     },
     {
       "title": "采购经理",
@@ -1217,18 +1217,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "工程采购助理",
-      "salary": "5-7k",
+      "title": "采购总监（肉类、水产）",
+      "salary": "25-50k",
       "city": "苏州",
-      "district": "工业园区",
-      "exp": "1-3年",
+      "district": "苏州",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "上海扬好信息科技有限公司",
-      "industry": "工程管理/勘察/监理,建筑/工程设计,房地产开发经营",
-      "domain": "地产/建筑",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987653489.shtml",
-      "job_id": "87653489",
+      "company": "某苏州食品/饮料/酒水上市公司",
+      "industry": "食品/饮料/酒水,餐饮业",
+      "domain": "食品/快消/农牧",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83511331.shtml",
+      "job_id": "83511331",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1236,18 +1236,37 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "Regional Commodity Manager/中国区商品采购经理",
-      "salary": "25-30k·13薪",
+      "title": "资深锂电设备采购",
+      "salary": "20-25k·14薪",
       "city": "苏州",
-      "district": "苏州-阳山",
+      "district": "工业园区",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "海辰储能",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/job/1986830531.shtml",
+      "job_id": "86830531",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购经理/主管",
+      "salary": "20-25k·14薪",
+      "city": "苏州",
+      "district": "昆山",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "克诺尔中国",
-      "industry": "汽车零部件及配件,轨道交通/船舶设备",
+      "company": "某知名公司",
+      "industry": "整车制造",
       "domain": "汽车/零部件",
       "level": "经理",
-      "link": "https://www.liepin.com/job/1987293379.shtml",
-      "job_id": "87293379",
+      "link": "https://www.liepin.com/a/75662121.shtml",
+      "job_id": "75662121",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1255,56 +1274,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "项目采购经理",
-      "salary": "15-20k·14薪",
+      "title": "采购主管",
+      "salary": "20-40k·14薪",
       "city": "苏州",
-      "district": "苏州-同里",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "新能环境",
-      "industry": "环保",
-      "domain": "化工/新材料/建材",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1986624541.shtml",
-      "job_id": "86624541",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "Procurement Specialist",
-      "salary": "16-20k",
-      "city": "苏州",
-      "district": "工业园区",
+      "district": "昆山",
       "exp": "3-5年",
-      "edu": "本科",
-      "company": "维益食品公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1984551561.shtml",
-      "job_id": "84551561",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "采购专员",
-      "salary": "8-9k·13薪",
-      "city": "苏州",
-      "district": "常熟",
-      "exp": "2年以上",
-      "edu": "本科",
-      "company": "博瑞策生物技术(上海)有限公司",
-      "industry": "生物技术",
-      "domain": "医药/医疗器械",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1982567603.shtml",
-      "job_id": "82567603",
+      "edu": "大专",
+      "company": "易得迅机电(昆山)有限公司",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1987657683.shtml",
+      "job_id": "87657683",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1331,37 +1312,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购总监",
-      "salary": "20-30k",
+      "title": "采购专员",
+      "salary": "6-8k·13薪",
       "city": "苏州",
-      "district": "苏州-张浦",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "数科想象科技(上海)有限公司",
-      "industry": "机械/设备,计算机软件",
-      "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1986008063.shtml",
-      "job_id": "86008063",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "时尚女装买手（采购）",
-      "salary": "9-14k",
-      "city": "苏州",
-      "district": "常熟",
-      "exp": "1-3年",
+      "district": "张家港",
+      "exp": "3-5年",
       "edu": "大专",
-      "company": "爱莱吾优女装连锁",
-      "industry": "咨询服务",
-      "domain": "其他/未标注",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1986765065.shtml",
-      "job_id": "86765065",
+      "company": "上海如鲲新材料股份有限公司",
+      "industry": "化工,新材料",
+      "domain": "化工/新材料/建材",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987658165.shtml",
+      "job_id": "87658165",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1369,42 +1331,80 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "采购经理（家纺）",
-      "salary": "20-30k",
-      "city": "苏州",
-      "district": "苏州",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某服装/纺织/皮革公司",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83476145.shtml",
-      "job_id": "83476145",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链开发（半导体设备零组件的寻源）",
+      "title": "供应链经理",
       "salary": "20-30k",
       "city": "苏州",
       "district": "苏州",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "某苏州电子/半导体/集成电路公司",
-      "industry": "电子/半导体/集成电路,电气机械/器材,机械/设备",
-      "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/79260115.shtml",
-      "job_id": "79260115",
+      "company": "某南京专业技术服务公司",
+      "industry": "专业技术服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83567799.shtml",
+      "job_id": "83567799",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购副经理（紧固件）",
+      "salary": "15-20k·13薪",
+      "city": "苏州",
+      "district": "苏州",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某苏州大型金属制品公司",
+      "industry": "金属制品",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83211403.shtml",
+      "job_id": "83211403",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购经理",
+      "salary": "20-25k",
+      "city": "苏州",
+      "district": "相城区",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "某苏州知名公司",
+      "industry": "家电",
+      "domain": "家居/家电/轻工",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82058261.shtml",
+      "job_id": "82058261",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "化妆品包材寻源采购（内外包材） 软管/铝管、印刷类(纸箱/标签)、注塑(瓶子/盖子)、泵及外包(消费品包装/灌装/混料/0DM)",
+      "salary": "20-25k",
+      "city": "苏州",
+      "district": "苏州",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "某大型知名日化公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/79837575.shtml",
+      "job_id": "79837575",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
     },
     {
       "title": "生产计划/物料管理总监(PMC)",
@@ -1445,25 +1445,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管(PMC)",
-      "salary": "15-25k",
-      "city": "杭州",
-      "district": "余杭区",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "杭州土星动力科技有限公司",
-      "industry": "其他制造业",
-      "domain": "其他/未标注",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987575069.shtml",
-      "job_id": "87575069",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划",
       "salary": "20-25k",
       "city": "杭州",
@@ -1483,18 +1464,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "Master Production Planner（生产计划）",
-      "salary": "13-18k·13薪",
+      "title": "产销协同生产计划经理",
+      "salary": "22-29k·14薪",
       "city": "杭州",
-      "district": "杭州-下沙",
+      "district": "杭州",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "溯高美索克曼中国",
-      "industry": "批发/零售,贸易/进出口",
-      "domain": "物流/贸易/供应链服务",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987462989.shtml",
-      "job_id": "87462989",
+      "company": "某北京专业服务公司",
+      "industry": "人力资源服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83612533.shtml",
+      "job_id": "83612533",
       "tier": "core",
       "matched": [
         "计划"
@@ -1521,6 +1502,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "Master Production Planner（生产计划）",
+      "salary": "13-18k·13薪",
+      "city": "杭州",
+      "district": "杭州-下沙",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "溯高美索克曼中国",
+      "industry": "批发/零售,贸易/进出口",
+      "domain": "物流/贸易/供应链服务",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987462989.shtml",
+      "job_id": "87462989",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划专员（杭州）",
       "salary": "8-13k",
       "city": "杭州",
@@ -1533,44 +1533,6 @@
       "level": "专员/员",
       "link": "https://www.liepin.com/job/1985961319.shtml",
       "job_id": "85961319",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划员",
-      "salary": "7-12k",
-      "city": "杭州",
-      "district": "杭州-北山",
-      "exp": "1-3年",
-      "edu": "大专",
-      "company": "上海东健",
-      "industry": "工程施工",
-      "domain": "地产/建筑",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1986975169.shtml",
-      "job_id": "86975169",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划专员",
-      "salary": "7-14k·14薪",
-      "city": "杭州",
-      "district": "杭州-山阴",
-      "exp": "1-3年",
-      "edu": "本科",
-      "company": "传化智联",
-      "industry": "化工,货运/物流/仓储",
-      "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1975040227.shtml",
-      "job_id": "75040227",
       "tier": "core",
       "matched": [
         "计划"
@@ -1616,25 +1578,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管",
-      "salary": "15-22k·14薪",
-      "city": "杭州",
-      "district": "临平区",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "春风动力",
-      "industry": "其他制造业",
-      "domain": "其他/未标注",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987556623.shtml",
-      "job_id": "87556623",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划主管/经理(PMC)",
       "salary": "20-27k",
       "city": "杭州",
@@ -1654,18 +1597,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划与采购",
-      "salary": "12-15k",
+      "title": "生产计划主管",
+      "salary": "15-22k·14薪",
       "city": "杭州",
-      "district": "杭州-九堡",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "毛戈平科技",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1983249587.shtml",
-      "job_id": "83249587",
+      "district": "临平区",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "春风动力",
+      "industry": "其他制造业",
+      "domain": "其他/未标注",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1987556623.shtml",
+      "job_id": "87556623",
       "tier": "core",
       "matched": [
         "计划"
@@ -1692,6 +1635,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "服装生产计划经理",
+      "salary": "20-25k·13薪",
+      "city": "杭州",
+      "district": "余杭区",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某广州大型服装/纺织/皮革公司",
+      "industry": "货运/物流/仓储",
+      "domain": "物流/贸易/供应链服务",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/80930583.shtml",
+      "job_id": "80930583",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "资深生产物料计划/副经理",
       "salary": "18-26k·13薪",
       "city": "杭州",
@@ -1711,18 +1673,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "8-17k",
+      "title": "集团生产计划经理",
+      "salary": "25-35k·14薪",
       "city": "杭州",
-      "district": "余杭区",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "艾赛斯(杭州)复合材料有限公司",
-      "industry": "金属制品",
+      "district": "临平区",
+      "exp": "经验不限",
+      "edu": "学历不限",
+      "company": "某杭州整车制造上市公司",
+      "industry": "轨道交通/船舶设备",
       "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987486595.shtml",
-      "job_id": "87486595",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83621399.shtml",
+      "job_id": "83621399",
       "tier": "core",
       "matched": [
         "计划"
@@ -1730,37 +1692,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划经理",
-      "salary": "18-25k·14薪",
+      "title": "供应链-生产计划专员-外购成品-滨江",
+      "salary": "9-15k·15薪",
       "city": "杭州",
-      "district": "杭州-长河",
-      "exp": "10年以上",
+      "district": "滨江区",
+      "exp": "1-3年",
       "edu": "本科",
-      "company": "矽力杰半导体技术(杭州)有限公司",
-      "industry": "电子/半导体/集成电路",
+      "company": "海康威视",
+      "industry": "智能硬件/消费电子,物联网",
       "domain": "半导体/电子/光电",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1987409419.shtml",
-      "job_id": "87409419",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "产销协同生产计划经理",
-      "salary": "22-29k·14薪",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某北京专业服务公司",
-      "industry": "人力资源服务",
-      "domain": "其他/未标注",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83612533.shtml",
-      "job_id": "83612533",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1981486875.shtml",
+      "job_id": "81486875",
       "tier": "core",
       "matched": [
         "计划"
@@ -1787,37 +1730,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "计划总监/供应链总监（跨境电商   消费电子行业）",
-      "salary": "50-70k",
+      "title": "生产计划主管(PMC)",
+      "salary": "15-25k",
       "city": "杭州",
       "district": "余杭区",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某杭州贸易进出口公司",
-      "industry": "贸易/进出口,汽车交易/后市场",
-      "domain": "物流/贸易/供应链服务",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82072965.shtml",
-      "job_id": "82072965",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "18-25k",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某杭州机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82763625.shtml",
-      "job_id": "82763625",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "杭州土星动力科技有限公司",
+      "industry": "其他制造业",
+      "domain": "其他/未标注",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1987575069.shtml",
+      "job_id": "87575069",
       "tier": "core",
       "matched": [
         "计划"
@@ -1825,18 +1749,94 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "供应链负责人",
-      "salary": "75-100k·14薪",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "8-10k",
+      "city": "杭州",
+      "district": "钱塘区",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "嘉丰汽车座椅(杭州)有限公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1978227309.shtml",
+      "job_id": "78227309",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "供应链计划负责人",
+      "salary": "35-60k",
       "city": "杭州",
       "district": "杭州",
       "exp": "10年以上",
       "edu": "本科",
-      "company": "某知名公司",
-      "industry": "人力资源服务",
+      "company": "某杭州大型贸易进出口公司",
+      "industry": "贸易/进出口,汽车交易/后市场",
+      "domain": "物流/贸易/供应链服务",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83681033.shtml",
+      "job_id": "83681033",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "生产计划经理",
+      "salary": "25-35k",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某杭州其他制造业上市公司",
+      "industry": "轨道交通/船舶设备",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83631089.shtml",
+      "job_id": "83631089",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "10-15k·14薪",
+      "city": "杭州",
+      "district": "杭州-长河",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "烟台睿创微纳技术股份有限公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987270341.shtml",
+      "job_id": "87270341",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "活体供应链（负责人）活体物流体系搭建或大型宠物企业活体供应链管理经验者优先。",
+      "salary": "75-95k",
+      "city": "杭州",
+      "district": "余杭区",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某南京IT服务公司",
+      "industry": "IT服务",
       "domain": "其他/未标注",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82869201.shtml",
-      "job_id": "82869201",
+      "link": "https://www.liepin.com/a/82803443.shtml",
+      "job_id": "82803443",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1844,18 +1844,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链总监",
-      "salary": "40-60k",
+      "title": "Logistic Specialist / 物流专家",
+      "salary": "9-11k·13薪",
       "city": "杭州",
       "district": "杭州",
-      "exp": "5-10年",
-      "edu": "学历不限",
+      "exp": "3-5年",
+      "edu": "本科",
       "company": "某知名公司",
-      "industry": "电子商务,服装/纺织/皮革,批发/零售",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83250417.shtml",
-      "job_id": "83250417",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/82650197.shtml",
+      "job_id": "82650197",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1882,56 +1882,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链主管（外企 偏采购）",
-      "salary": "17-22k·13薪",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某杭州大型机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "主管",
-      "link": "https://www.liepin.com/a/83756447.shtml",
-      "job_id": "83756447",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
       "title": "供应链总监",
-      "salary": "35-50k",
+      "salary": "35-60k·13薪",
       "city": "杭州",
-      "district": "杭州-南苑",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "汉尔姆建筑科技有限公司",
-      "industry": "建材,专业技术服务,学术/科研",
-      "domain": "化工/新材料/建材",
+      "district": "滨江区",
+      "exp": "8年以上",
+      "edu": "大专",
+      "company": "某杭州大型电子商务公司",
+      "industry": "电子商务",
+      "domain": "半导体/电子/光电",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1981296915.shtml",
-      "job_id": "81296915",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购供应链经理&总监（自行车供应商开发经验）",
-      "salary": "30-60k·13薪",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某国内大型整车制造公司",
-      "industry": "整车制造",
-      "domain": "汽车/零部件",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83450133.shtml",
-      "job_id": "83450133",
+      "link": "https://www.liepin.com/a/83776241.shtml",
+      "job_id": "83776241",
       "tier": "related",
       "matched": [
         "供应链"
@@ -1958,94 +1920,56 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购部经理",
-      "salary": "15-20k",
+      "title": "供应链主管（外企 偏采购）",
+      "salary": "17-22k·13薪",
       "city": "杭州",
       "district": "杭州",
-      "exp": "3年以上",
-      "edu": "学历不限",
-      "company": "某杭州工程施工公司",
-      "industry": "工程施工",
-      "domain": "地产/建筑",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83656567.shtml",
-      "job_id": "83656567",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "采购经理",
-      "salary": "18-20k",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某批发/零售公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83467665.shtml",
-      "job_id": "83467665",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "大供应链总监",
-      "salary": "25-40k",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "10年以上",
-      "edu": "学历不限",
-      "company": "某杭州农林牧渔公司",
-      "industry": "农/林/牧/渔",
-      "domain": "食品/快消/农牧",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81762221.shtml",
-      "job_id": "81762221",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "资深锂电设备采购",
-      "salary": "20-25k·14薪",
-      "city": "杭州",
-      "district": "杭州-下沙",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "海辰储能",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1986817219.shtml",
-      "job_id": "86817219",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "原药采购",
-      "salary": "8-15k·13薪",
-      "city": "杭州",
-      "district": "杭州-钱江新城",
       "exp": "3-5年",
       "edu": "本科",
-      "company": "永农",
-      "industry": "制药,生物技术",
-      "domain": "医药/医疗器械",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1965136855.shtml",
-      "job_id": "65136855",
+      "company": "某杭州大型机械/设备公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/83756447.shtml",
+      "job_id": "83756447",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "品类采购负责人（非生产性材料）",
+      "salary": "45-50k",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内整车制造上市公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/80882031.shtml",
+      "job_id": "80882031",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购专家",
+      "salary": "25-35k",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某杭州知名上市公司",
+      "industry": "新能源,电气机械/器材,电子/半导体/集成电路",
+      "domain": "新能源/电池/光伏",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/81047961.shtml",
+      "job_id": "81047961",
       "tier": "related",
       "matched": [
         "供应链"
@@ -2053,18 +1977,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "供应链总监（食品、饮料），杭州西湖新兴饮料赛道企业，要求年采购规模大于5亿。",
-      "salary": "40-50k",
+      "title": "供应链经理",
+      "salary": "15-20k",
       "city": "杭州",
-      "district": "杭州",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某国内大型人力资源服务公司",
-      "industry": "人力资源服务",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81435519.shtml",
-      "job_id": "81435519",
+      "district": "西湖区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某杭州制药上市公司",
+      "industry": "制药,医疗机构,医疗器械",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82893691.shtml",
+      "job_id": "82893691",
       "tier": "related",
       "matched": [
         "供应链"
@@ -2072,42 +1996,118 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链总监",
-      "salary": "35-55k·13薪",
-      "city": "杭州",
-      "district": "杭州",
-      "exp": "8年以上",
-      "edu": "大专",
-      "company": "某杭州大型电子商务公司",
-      "industry": "电子商务",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83027625.shtml",
-      "job_id": "83027625",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "80-100k",
+      "title": "供应链副总裁",
+      "salary": "100-150k·16薪",
       "city": "杭州",
       "district": "杭州",
       "exp": "10年以上",
-      "edu": "大专",
-      "company": "某杭州服装/纺织/皮革公司",
-      "industry": "服装/纺织/皮革",
-      "domain": "纺织/服装",
+      "edu": "本科",
+      "company": "某大型消费品电商公司",
+      "industry": "互联网/电商,食品/饮料/日化,批发零售",
+      "domain": "食品/快消/农牧",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82040721.shtml",
-      "job_id": "82040721",
+      "link": "https://www.liepin.com/a/83210277.shtml",
+      "job_id": "83210277",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经理Supplier Chain Manager",
+      "salary": "30-40k·14薪",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83360665.shtml",
+      "job_id": "83360665",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监 大型公司经验 家具家电跨境供应链 上市公司 oem采购",
+      "salary": "40-70k·14薪",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某杭州大型贸易进出口公司",
+      "industry": "贸易/进出口,基金/证券/期货",
+      "domain": "物流/贸易/供应链服务",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/80778185.shtml",
+      "job_id": "80778185",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "30-60k",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "某杭州大型服装/纺织/皮革公司",
+      "industry": "服装/纺织/皮革,互联网",
+      "domain": "纺织/服装",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82226431.shtml",
+      "job_id": "82226431",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购订单履行总监-base地点：杭州",
+      "salary": "30-40k·14薪",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名公司",
+      "industry": "通信设备,IT服务",
+      "domain": "半导体/电子/光电",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82386539.shtml",
+      "job_id": "82386539",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "集团采购总监",
+      "salary": "40-60k",
+      "city": "杭州",
+      "district": "杭州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "浙江某知名集团家具公司",
+      "industry": "家具制造",
+      "domain": "家居/家电/轻工",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81069953.shtml",
+      "job_id": "81069953",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
     },
     {
       "title": "生产计划工程师 (MJ001595)",
@@ -2186,6 +2186,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "生产计划",
+      "salary": "7-11k·18薪",
+      "city": "南京",
+      "district": "南京-仙林",
+      "exp": "1-3年",
+      "edu": "本科",
+      "company": "博世华域转向",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987096391.shtml",
+      "job_id": "87096391",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划经理（生产计划、pm、物料）大型国际公司，待遇好",
       "salary": "30-55k",
       "city": "南京",
@@ -2205,18 +2224,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划",
-      "salary": "7-11k·18薪",
+      "title": "生产计划专员（光伏行业）",
+      "salary": "8-13k",
       "city": "南京",
-      "district": "南京-仙林",
-      "exp": "1-3年",
-      "edu": "本科",
-      "company": "博世华域转向",
-      "industry": "汽车零部件及配件",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987096391.shtml",
-      "job_id": "87096391",
+      "district": "南京-东善桥",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "江苏协航能源科技有限公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986363377.shtml",
+      "job_id": "86363377",
       "tier": "core",
       "matched": [
         "计划"
@@ -2262,25 +2281,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划专员（光伏行业）",
-      "salary": "8-13k",
-      "city": "南京",
-      "district": "南京-东善桥",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "江苏协航能源科技有限公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1986363377.shtml",
-      "job_id": "86363377",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "PMC 经理|家具行业订单式采购无库存的优先",
       "salary": "20-30k",
       "city": "南京",
@@ -2319,18 +2319,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划专员",
-      "salary": "8-12k",
+      "title": "生产计划员",
+      "salary": "5-9k",
       "city": "南京",
       "district": "南京-秣陵",
-      "exp": "3-5年",
+      "exp": "2年以上",
       "edu": "本科",
-      "company": "南京国兆光电科技有限公司",
+      "company": "南京茂莱控股有限公司",
       "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
       "level": "专员/员",
-      "link": "https://www.liepin.com/job/1968418493.shtml",
-      "job_id": "68418493",
+      "link": "https://www.liepin.com/job/1987604769.shtml",
+      "job_id": "87604769",
       "tier": "core",
       "matched": [
         "计划"
@@ -2377,6 +2377,25 @@
     },
     {
       "title": "生产计划员",
+      "salary": "10-13k·14薪",
+      "city": "南京",
+      "district": "江宁区",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "南京恒立智能",
+      "industry": "新能源汽车",
+      "domain": "汽车/零部件",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987431785.shtml",
+      "job_id": "87431785",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划员",
       "salary": "6-8k",
       "city": "南京",
       "district": "江宁区",
@@ -2395,18 +2414,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划员",
-      "salary": "10-13k·14薪",
+      "title": "生产计划专员",
+      "salary": "8-11k",
       "city": "南京",
-      "district": "江宁区",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "南京恒立智能",
-      "industry": "新能源汽车",
-      "domain": "汽车/零部件",
+      "district": "南京-东善桥",
+      "exp": "2年以上",
+      "edu": "大专",
+      "company": "江苏协航能源科技有限公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
       "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987431785.shtml",
-      "job_id": "87431785",
+      "link": "https://www.liepin.com/job/1986834209.shtml",
+      "job_id": "86834209",
       "tier": "core",
       "matched": [
         "计划"
@@ -2433,18 +2452,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划采购负责人",
-      "salary": "12-16k·15薪",
+      "title": "生产计划工程师（精密机械业务）",
+      "salary": "15-20k",
       "city": "南京",
-      "district": "南京-仙林",
-      "exp": "5-10年",
+      "district": "南京-东善桥",
+      "exp": "5年以上",
       "edu": "本科",
-      "company": "天加环境科技",
-      "industry": "机械/设备",
+      "company": "汇川技术",
+      "industry": "工业自动化",
       "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1986326593.shtml",
-      "job_id": "86326593",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987211715.shtml",
+      "job_id": "87211715",
       "tier": "core",
       "matched": [
         "计划"
@@ -2452,18 +2471,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管",
-      "salary": "12-15k",
+      "title": "生产计划员",
+      "salary": "15-20k",
       "city": "南京",
-      "district": "南京-东善桥",
-      "exp": "3-5年",
+      "district": "南京-开发区",
+      "exp": "3年以上",
       "edu": "本科",
-      "company": "南京国兆光电科技有限公司",
+      "company": "南京酷科电子科技有限公司",
       "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1986924527.shtml",
-      "job_id": "86924527",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1942064887.shtml",
+      "job_id": "42064887",
       "tier": "core",
       "matched": [
         "计划"
@@ -2509,232 +2528,23 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "需求计划主管",
-      "salary": "7-10k",
-      "city": "南京",
-      "district": "南京-仙林",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "西麦食品",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987635969.shtml",
-      "job_id": "87635969",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监（巧兮兮）",
-      "salary": "20-40k",
-      "city": "南京",
-      "district": "南京-新街口",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "银嘉控股集团(南京)有限公司",
-      "industry": "电子商务,食品/饮料/酒水",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1987122317.shtml",
-      "job_id": "87122317",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链负责人（鞋服）",
-      "salary": "30-50k",
-      "city": "南京",
-      "district": "南京-东善桥",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "江苏天马网络科技集团有限公司",
-      "industry": "互联网",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1987636291.shtml",
-      "job_id": "87636291",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "15-25k·13薪",
+      "title": "高级采购经理",
+      "salary": "60-90k·14薪",
       "city": "南京",
       "district": "江宁区",
-      "exp": "5-10年",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "某南京电气机械/器材上市公司",
-      "industry": "电气机械/器材,电子/半导体/集成电路",
+      "company": "某南京大型机械/设备公司",
+      "industry": "机械/设备",
       "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83396725.shtml",
-      "job_id": "83396725",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购工程师-半导体设备厂",
-      "salary": "15-30k",
-      "city": "南京",
-      "district": "南京",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某长沙大型新能源公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82861561.shtml",
-      "job_id": "82861561",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链订货产品专家",
-      "salary": "30-50k·15薪",
-      "city": "南京",
-      "district": "建邺区",
-      "exp": "8年以上",
-      "edu": "本科",
-      "company": "某南京批发/零售上市公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/a/80913293.shtml",
-      "job_id": "80913293",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "间接采购负责人（非生产材料）",
-      "salary": "45-50k",
-      "city": "南京",
-      "district": "南京",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某国内整车制造上市公司",
-      "industry": "整车制造",
-      "domain": "汽车/零部件",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/80880959.shtml",
-      "job_id": "80880959",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "60-80k",
-      "city": "南京",
-      "district": "江宁区",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某南京大型食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82358049.shtml",
-      "job_id": "82358049",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "材料采购专员",
-      "salary": "5-7k",
-      "city": "南京",
-      "district": "南京-双闸",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "福建中伟半导体材料有限公司",
-      "industry": "新材料,电子/半导体/集成电路,化工",
-      "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987141083.shtml",
-      "job_id": "87141083",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "采购高级经理",
-      "salary": "25-45k·15薪",
-      "city": "南京",
-      "district": "南京",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "某生物技术公司",
-      "industry": "制药/生物工程",
-      "domain": "医药/医疗器械",
       "level": "经理",
-      "link": "https://www.liepin.com/a/83205501.shtml",
-      "job_id": "83205501",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "生产供应链主管（10641）",
-      "salary": "10-15k·14薪",
-      "city": "南京",
-      "district": "南京-西善桥",
-      "exp": "2-5年",
-      "edu": "本科",
-      "company": "迪卡侬全球采购和智能制造",
-      "industry": "服装/纺织/皮革,贸易/进出口,工业自动化",
-      "domain": "纺织/服装",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987474061.shtml",
-      "job_id": "87474061",
+      "link": "https://www.liepin.com/a/83777799.shtml",
+      "job_id": "83777799",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
-    },
-    {
-      "title": "海外采购经理（英语采购）",
-      "salary": "35-55k",
-      "city": "南京",
-      "district": "南京",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某知名公司",
-      "industry": "家具/家居",
-      "domain": "家居/家电/轻工",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83765559.shtml",
-      "job_id": "83765559",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
     },
     {
       "title": "供应链总监",
@@ -2775,18 +2585,56 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购高级经理（结构件/新品项目Sourcing）",
-      "salary": "45-75k·14薪",
+      "title": "供应链订货产品专家",
+      "salary": "30-50k·15薪",
       "city": "南京",
-      "district": "江宁区",
-      "exp": "经验不限",
+      "district": "建邺区",
+      "exp": "8年以上",
       "edu": "本科",
-      "company": "某南京大型机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83758155.shtml",
-      "job_id": "83758155",
+      "company": "某南京批发/零售上市公司",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/80913293.shtml",
+      "job_id": "80913293",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "间接采购负责人（非生产材料）",
+      "salary": "45-50k",
+      "city": "南京",
+      "district": "南京",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内整车制造上市公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/80880959.shtml",
+      "job_id": "80880959",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "物流采购负责人",
+      "salary": "40-55k·14薪",
+      "city": "南京",
+      "district": "南京-朝天宫",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "海辰储能",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1986918355.shtml",
+      "job_id": "86918355",
       "tier": "related",
       "matched": [
         "供应链"
@@ -2794,23 +2642,194 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "商务采购",
-      "salary": "15-30k",
+      "title": "采购工程师（结构件方向）",
+      "salary": "8-13k·14薪",
       "city": "南京",
-      "district": "南京",
-      "exp": "2-10年",
-      "edu": "大专",
-      "company": "某长沙大型新能源公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
+      "district": "南京-摄山",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "仁迈生物",
+      "industry": "医疗器械,生物技术",
+      "domain": "医药/医疗器械",
       "level": "未标注",
-      "link": "https://www.liepin.com/a/82811677.shtml",
-      "job_id": "82811677",
+      "link": "https://www.liepin.com/job/1955896737.shtml",
+      "job_id": "55896737",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·采购"
+    },
+    {
+      "title": "高级采购经理",
+      "salary": "50-80k·14薪",
+      "city": "南京",
+      "district": "江宁区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某南京大型机械/设备公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83777809.shtml",
+      "job_id": "83777809",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经理-南京半导体设备25K/月",
+      "salary": "15-25k",
+      "city": "南京",
+      "district": "南京",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某南京电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83774747.shtml",
+      "job_id": "83774747",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "40-55k",
+      "city": "南京",
+      "district": "南京",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "博昂人资",
+      "industry": "专业服务",
+      "domain": "其他/未标注",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82869603.shtml",
+      "job_id": "82869603",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经营成本负责人",
+      "salary": "100-200k",
+      "city": "南京",
+      "district": "南京",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某南京批发/零售上市公司",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83340897.shtml",
+      "job_id": "83340897",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购工程师-品类采购",
+      "salary": "10-20k·13薪",
+      "city": "南京",
+      "district": "南京",
+      "exp": "经验不限",
+      "edu": "学历不限",
+      "company": "布雷博(南京)制动系统有限公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987326857.shtml",
+      "job_id": "87326857",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购专员/经理",
+      "salary": "12-20k",
+      "city": "南京",
+      "district": "南京",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/80560569.shtml",
+      "job_id": "80560569",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购专员",
+      "salary": "5-7k·14薪",
+      "city": "南京",
+      "district": "南京-仙林",
+      "exp": "1-3年",
+      "edu": "本科",
+      "company": "仁迈生物",
+      "industry": "医疗器械,生物技术",
+      "domain": "医药/医疗器械",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1964033785.shtml",
+      "job_id": "64033785",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "高级采购经理",
+      "salary": "60-90k·14薪",
+      "city": "南京",
+      "district": "江宁区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某南京大型机械/设备公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83777787.shtml",
+      "job_id": "83777787",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "生产计划",
+      "salary": "14-15k",
+      "city": "宁波",
+      "district": "宁波",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "浙江摩多巴克斯科技股份有限公司",
+      "industry": "新能源汽车,机械/设备,新材料",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1951001503.shtml",
+      "job_id": "51001503",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
     },
     {
       "title": "生产调度",
@@ -2832,37 +2851,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "13-18k",
+      "title": "生产计划/物料管理(发泡类产品PMC)",
+      "salary": "7-10k·13薪",
       "city": "宁波",
-      "district": "余姚",
-      "exp": "5-10年",
+      "district": "慈溪",
+      "exp": "5年以上",
       "edu": "大专",
-      "company": "吉文金属",
-      "industry": "汽车零部件及配件",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987121535.shtml",
-      "job_id": "87121535",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "钣金生产计划专员",
-      "salary": "6-8k",
-      "city": "宁波",
-      "district": "宁波-洪塘",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "浙江明安电气成套设备有限公司",
-      "industry": "融资未公开",
+      "company": "浙江善力高科新材料有限公司",
+      "industry": "文娱用品/器材",
       "domain": "其他/未标注",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987643631.shtml",
-      "job_id": "87643631",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987286091.shtml",
+      "job_id": "87286091",
       "tier": "core",
       "matched": [
         "计划"
@@ -2908,6 +2908,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "生产计划主管",
+      "salary": "10-20k",
+      "city": "宁波",
+      "district": "余姚",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "余姚市精艺塑业有限公司",
+      "industry": "食品/饮料/酒水,橡胶/塑料制品",
+      "domain": "食品/快消/农牧",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1981300835.shtml",
+      "job_id": "81300835",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划专员",
       "salary": "7-9k·13薪",
       "city": "宁波",
@@ -2920,25 +2939,6 @@
       "level": "专员/员",
       "link": "https://www.liepin.com/job/1982623579.shtml",
       "job_id": "82623579",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划专员/主管",
-      "salary": "8-13k",
-      "city": "宁波",
-      "district": "余姚",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "余姚市精艺塑业有限公司",
-      "industry": "食品/饮料/酒水,橡胶/塑料制品",
-      "domain": "食品/快消/农牧",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1982255885.shtml",
-      "job_id": "82255885",
       "tier": "core",
       "matched": [
         "计划"
@@ -2984,6 +2984,25 @@
       "source": "猎聘·供应链"
     },
     {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "13-18k",
+      "city": "宁波",
+      "district": "余姚",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "吉文金属",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987121535.shtml",
+      "job_id": "87121535",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划经理",
       "salary": "15-25k",
       "city": "宁波",
@@ -3003,18 +3022,113 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "钣金生产计划专员",
+      "salary": "6-8k",
+      "city": "宁波",
+      "district": "宁波-洪塘",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "浙江明安电气成套设备有限公司",
+      "industry": "融资未公开",
+      "domain": "其他/未标注",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987643631.shtml",
+      "job_id": "87643631",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划/物料管理(PMC)",
-      "salary": "11-12k",
+      "salary": "18-25k",
+      "city": "宁波",
+      "district": "宁波",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "某宁波大型电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/80798061.shtml",
+      "job_id": "80798061",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "PMC生产计划",
+      "salary": "8-9k",
+      "city": "宁波",
+      "district": "奉化区",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "浙江金钕新材料科技有限公司",
+      "industry": "新材料",
+      "domain": "化工/新材料/建材",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1967585277.shtml",
+      "job_id": "67585277",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划专员/主管",
+      "salary": "8-13k",
+      "city": "宁波",
+      "district": "余姚",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "余姚市精艺塑业有限公司",
+      "industry": "食品/饮料/酒水,橡胶/塑料制品",
+      "domain": "食品/快消/农牧",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1982255885.shtml",
+      "job_id": "82255885",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划主管",
+      "salary": "9-11k",
       "city": "宁波",
       "district": "慈溪",
-      "exp": "3-5年",
-      "edu": "中专/中技",
+      "exp": "5-10年",
+      "edu": "大专",
       "company": "某宁波大型整车制造公司",
       "industry": "整车制造",
       "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82703305.shtml",
-      "job_id": "82703305",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/83511465.shtml",
+      "job_id": "83511465",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划主管",
+      "salary": "10-14k",
+      "city": "宁波",
+      "district": "宁波-骆驼",
+      "exp": "3年以上",
+      "edu": "学历不限",
+      "company": "宁波达尔机械科技有限公司",
+      "industry": "电气机械/器材,机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1986421945.shtml",
+      "job_id": "86421945",
       "tier": "core",
       "matched": [
         "计划"
@@ -3060,139 +3174,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "PMC生产计划",
-      "salary": "8-9k",
-      "city": "宁波",
-      "district": "奉化区",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "浙江金钕新材料科技有限公司",
-      "industry": "新材料",
-      "domain": "化工/新材料/建材",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1967585277.shtml",
-      "job_id": "67585277",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "物控专员（MC专员）",
-      "salary": "7-15k",
-      "city": "宁波",
-      "district": "宁波-浒山",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "宁波天人电器有限公司",
-      "industry": "家电",
-      "domain": "家居/家电/轻工",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1984167329.shtml",
-      "job_id": "84167329",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划主管",
-      "salary": "10-20k",
-      "city": "宁波",
-      "district": "余姚",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "余姚市精艺塑业有限公司",
-      "industry": "食品/饮料/酒水,橡胶/塑料制品",
-      "domain": "食品/快消/农牧",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1981300835.shtml",
-      "job_id": "81300835",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划主管",
-      "salary": "10-14k",
-      "city": "宁波",
-      "district": "宁波-骆驼",
-      "exp": "3年以上",
-      "edu": "学历不限",
-      "company": "宁波达尔机械科技有限公司",
-      "industry": "电气机械/器材,机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1986421945.shtml",
-      "job_id": "86421945",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划主管",
-      "salary": "9-11k",
-      "city": "宁波",
-      "district": "慈溪",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "某宁波大型整车制造公司",
-      "industry": "整车制造",
-      "domain": "汽车/零部件",
-      "level": "主管",
-      "link": "https://www.liepin.com/a/83511465.shtml",
-      "job_id": "83511465",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划员（果壳）",
-      "salary": "6-9k",
-      "city": "宁波",
-      "district": "宁波-首南",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "宁波果壳电子商务有限公司",
-      "industry": "互联网",
-      "domain": "其他/未标注",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987389865.shtml",
-      "job_id": "87389865",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "18-25k",
-      "city": "宁波",
-      "district": "宁波",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "某宁波大型电子/半导体/集成电路公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/80798061.shtml",
-      "job_id": "80798061",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "PMC主管",
       "salary": "8-15k",
       "city": "宁波",
@@ -3212,23 +3193,42 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "物控",
-      "salary": "6-12k",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "11-12k",
       "city": "宁波",
-      "district": "宁波-浒山",
+      "district": "慈溪",
       "exp": "3-5年",
-      "edu": "大专",
-      "company": "宁波天人电器有限公司",
-      "industry": "家电",
-      "domain": "家居/家电/轻工",
+      "edu": "中专/中技",
+      "company": "某宁波大型整车制造公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1984022375.shtml",
-      "job_id": "84022375",
+      "link": "https://www.liepin.com/a/82703305.shtml",
+      "job_id": "82703305",
       "tier": "core",
       "matched": [
         "计划"
       ],
-      "source": "猎聘·供应链"
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "海曙工厂生产计划专员",
+      "salary": "6-10k",
+      "city": "宁波",
+      "district": "海曙区",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "地山智能",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1976650379.shtml",
+      "job_id": "76650379",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
     },
     {
       "title": "供应链总监",
@@ -3243,25 +3243,6 @@
       "level": "总监/负责人",
       "link": "https://www.liepin.com/a/81815679.shtml",
       "job_id": "81815679",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "16-25k·14薪",
-      "city": "宁波",
-      "district": "鄞州区",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某贸易进出口公司",
-      "industry": "贸易/进出口",
-      "domain": "物流/贸易/供应链服务",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83263599.shtml",
-      "job_id": "83263599",
       "tier": "related",
       "matched": [
         "供应链"
@@ -3288,6 +3269,82 @@
       "source": "猎聘·供应链"
     },
     {
+      "title": "生产经理/供应链经理（针织类）",
+      "salary": "30-35k·14薪",
+      "city": "宁波",
+      "district": "宁波",
+      "exp": "10年以上",
+      "edu": "大专",
+      "company": "某宁波大型批发/零售公司",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82899003.shtml",
+      "job_id": "82899003",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链交付经理",
+      "salary": "19-25k·13薪",
+      "city": "宁波",
+      "district": "宁波-洪塘",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "浙江摩多巴克斯科技股份有限公司",
+      "industry": "新能源汽车,机械/设备,新材料",
+      "domain": "汽车/零部件",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1976705447.shtml",
+      "job_id": "76705447",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链中心经理",
+      "salary": "20-30k",
+      "city": "宁波",
+      "district": "宁波",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某宁波大型食品/饮料/酒水公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83736969.shtml",
+      "job_id": "83736969",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "20-35k",
+      "city": "宁波",
+      "district": "余姚",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "宁波永基精密科技有限公司",
+      "industry": "橡胶/塑料制品,汽车零部件及配件,机械/设备",
+      "domain": "化工/新材料/建材",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1986121495.shtml",
+      "job_id": "86121495",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
       "title": "供应链副总监（供应链体系方向）（家电行业/汽车零部件/五金件行业）",
       "salary": "25-35k",
       "city": "宁波",
@@ -3300,6 +3357,101 @@
       "level": "总监/负责人",
       "link": "https://www.liepin.com/a/83557333.shtml",
       "job_id": "83557333",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购总监",
+      "salary": "18-25k",
+      "city": "宁波",
+      "district": "鄞州区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某宁波电子/半导体/集成电路公司",
+      "industry": "电气机械/器材",
+      "domain": "机械/装备/自动化",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82481041.shtml",
+      "job_id": "82481041",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "供应链经理/总监",
+      "salary": "15-25k·13薪",
+      "city": "宁波",
+      "district": "宁波",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某宁波科技推广服务公司",
+      "industry": "科技推广服务",
+      "domain": "其他/未标注",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81308651.shtml",
+      "job_id": "81308651",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链管理部部长（双休、机械）",
+      "salary": "18-25k",
+      "city": "宁波",
+      "district": "鄞州区",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "宁波东方机械设备进出口有限公司",
+      "industry": "批发/零售,机械/设备",
+      "domain": "物流/贸易/供应链服务",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82877811.shtml",
+      "job_id": "82877811",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "40-70k·20薪",
+      "city": "宁波",
+      "district": "宁波-中河",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "宁波精成电机有限公司",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1987657479.shtml",
+      "job_id": "87657479",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链中心经理",
+      "salary": "20-30k",
+      "city": "宁波",
+      "district": "海曙区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某宁波大型食品/饮料/酒水公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83736883.shtml",
+      "job_id": "83736883",
       "tier": "related",
       "matched": [
         "供应链"
@@ -3326,170 +3478,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链中心经理",
-      "salary": "20-30k",
-      "city": "宁波",
-      "district": "海曙区",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某宁波大型食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83744507.shtml",
-      "job_id": "83744507",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链高级经理",
-      "salary": "35-45k·15薪",
-      "city": "宁波",
-      "district": "鄞州区",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某宁波大型汽车零部件及配件公司",
-      "industry": "汽车零部件及配件",
-      "domain": "汽车/零部件",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83301641.shtml",
-      "job_id": "83301641",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购专员/助理",
-      "salary": "5-8k",
-      "city": "宁波",
-      "district": "宁波-浒山",
-      "exp": "1-3年",
-      "edu": "大专",
-      "company": "宁波天人电器有限公司",
-      "industry": "家电",
-      "domain": "家居/家电/轻工",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1983137657.shtml",
-      "job_id": "83137657",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "跨境供应链负责人",
-      "salary": "35-45k",
+      "title": "采购经理",
+      "salary": "30-60k",
       "city": "宁波",
       "district": "宁波",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某宁波大型办公用品/设备公司",
-      "industry": "办公用品/设备",
-      "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82236557.shtml",
-      "job_id": "82236557",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产经理/供应链经理（针织类）",
-      "salary": "30-35k·14薪",
-      "city": "宁波",
-      "district": "宁波",
-      "exp": "10年以上",
-      "edu": "大专",
-      "company": "某宁波大型批发/零售公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82899003.shtml",
-      "job_id": "82899003",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购总监",
-      "salary": "70-100k",
-      "city": "宁波",
-      "district": "宁波",
-      "exp": "10年以上",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "人力资源服务",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83759473.shtml",
-      "job_id": "83759473",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "采购工程师-电子原材料",
-      "salary": "15-20k",
-      "city": "宁波",
-      "district": "北仑区",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某宁波人工智能公司",
-      "industry": "人工智能,智能硬件/消费电子,物联网",
-      "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83000463.shtml",
-      "job_id": "83000463",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "20-35k",
-      "city": "宁波",
-      "district": "余姚",
       "exp": "5年以上",
-      "edu": "大专",
-      "company": "宁波永基精密科技有限公司",
-      "industry": "橡胶/塑料制品,汽车零部件及配件,机械/设备",
-      "domain": "化工/新材料/建材",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1986121495.shtml",
-      "job_id": "86121495",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链中心总监（采购）",
-      "salary": "20-30k",
-      "city": "宁波",
-      "district": "慈溪",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82444503.shtml",
-      "job_id": "82444503",
+      "edu": "学历不限",
+      "company": "某大型知名电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83733783.shtml",
+      "job_id": "83733783",
       "tier": "related",
       "matched": [
         "供应链"
@@ -3497,18 +3497,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "采购",
-      "salary": "8-10k",
+      "title": "采购经理（40万左右）",
+      "salary": "25-30k·13薪",
       "city": "宁波",
       "district": "宁波",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "宁波东海集团有限公司",
-      "industry": "电气机械/器材",
+      "exp": "6年以上",
+      "edu": "本科",
+      "company": "某宁波机械/设备上市公司",
+      "industry": "机械/设备,电力/热力/燃气/水务",
       "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987145379.shtml",
-      "job_id": "87145379",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/80633875.shtml",
+      "job_id": "80633875",
       "tier": "related",
       "matched": [
         "供应链"
@@ -3554,25 +3554,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "15-20k·13薪",
-      "city": "无锡",
-      "district": "无锡",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "某国内大型新能源公司",
-      "industry": "新能源汽车",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/80461437.shtml",
-      "job_id": "80461437",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划经理",
       "salary": "15-25k",
       "city": "无锡",
@@ -3585,6 +3566,25 @@
       "level": "经理",
       "link": "https://www.liepin.com/a/80604835.shtml",
       "job_id": "80604835",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "15-20k·13薪",
+      "city": "无锡",
+      "district": "无锡",
+      "exp": "3年以上",
+      "edu": "大专",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源汽车",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/80461437.shtml",
+      "job_id": "80461437",
       "tier": "core",
       "matched": [
         "计划"
@@ -3744,25 +3744,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC) （江苏无锡）",
-      "salary": "15-20k·13薪",
-      "city": "无锡",
-      "district": "江阴",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "某国内大型新能源公司",
-      "industry": "新能源汽车",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83395209.shtml",
-      "job_id": "83395209",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划/物料管理(PMC)",
       "salary": "6-8k",
       "city": "无锡",
@@ -3775,6 +3756,25 @@
       "level": "未标注",
       "link": "https://www.liepin.com/job/1983821187.shtml",
       "job_id": "83821187",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC) （江苏无锡）",
+      "salary": "15-20k·13薪",
+      "city": "无锡",
+      "district": "江阴",
+      "exp": "3年以上",
+      "edu": "大专",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源汽车",
+      "domain": "汽车/零部件",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/83395209.shtml",
+      "job_id": "83395209",
       "tier": "core",
       "matched": [
         "计划"
@@ -3858,25 +3858,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管 / Master Planner",
-      "salary": "16-20k·14薪",
-      "city": "无锡",
-      "district": "无锡",
-      "exp": "8年以上",
-      "edu": "本科",
-      "company": "某大型汽车零部件及配件公司",
-      "industry": "汽车零部件及配件,机械/设备,货运/物流/仓储",
-      "domain": "汽车/零部件",
-      "level": "主管",
-      "link": "https://www.liepin.com/a/80400203.shtml",
-      "job_id": "80400203",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划经理",
       "salary": "15-25k·14薪",
       "city": "无锡",
@@ -3896,23 +3877,23 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "物料质量经理",
-      "salary": "35-45k",
+      "title": "生产计划主管 / Master Planner",
+      "salary": "16-20k·14薪",
       "city": "无锡",
       "district": "无锡",
-      "exp": "5-10年",
+      "exp": "8年以上",
       "edu": "本科",
-      "company": "某知名公司",
-      "industry": "科技推广服务",
-      "domain": "其他/未标注",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83212229.shtml",
-      "job_id": "83212229",
+      "company": "某大型汽车零部件及配件公司",
+      "industry": "汽车零部件及配件,机械/设备,货运/物流/仓储",
+      "domain": "汽车/零部件",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/80400203.shtml",
+      "job_id": "80400203",
       "tier": "core",
       "matched": [
         "计划"
       ],
-      "source": "猎聘·供应链"
+      "source": "猎聘·生产计划/物料管理"
     },
     {
       "title": "生产计划员",
@@ -3934,75 +3915,37 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "供应链总监/经理（半导体零部件）",
-      "salary": "25-35k",
-      "city": "无锡",
-      "district": "无锡-梅村",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "无锡升滕半导体技术有限公司",
-      "industry": "金属制品",
-      "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1986579377.shtml",
-      "job_id": "86579377",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链经理/主管（化妆品ODM）",
-      "salary": "15-20k",
-      "city": "无锡",
-      "district": "无锡",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某国内制药公司",
-      "industry": "制药",
-      "domain": "医药/医疗器械",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83403443.shtml",
-      "job_id": "83403443",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "其他供应链/物流/采购/贸易职位",
-      "salary": "12-16k·13薪",
+      "title": "生产计划专员",
+      "salary": "7-10k·14薪",
       "city": "无锡",
       "district": "无锡-鸿山",
-      "exp": "5-10年",
+      "exp": "1-3年",
       "edu": "本科",
-      "company": "隆基绿能",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987638595.shtml",
-      "job_id": "87638595",
-      "tier": "related",
+      "company": "先锋精科",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1982497199.shtml",
+      "job_id": "82497199",
+      "tier": "core",
       "matched": [
-        "供应链"
+        "计划"
       ],
-      "source": "猎聘·供应链"
+      "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "供应链总监",
-      "salary": "50-80k·14薪",
+      "title": "Supply Chain Manager(江阴)",
+      "salary": "20-21k·15薪",
       "city": "无锡",
-      "district": "无锡",
+      "district": "江阴",
       "exp": "10年以上",
       "edu": "本科",
-      "company": "某国内计算机软件公司",
-      "industry": "计算机软件",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83751307.shtml",
-      "job_id": "83751307",
+      "company": "阿法拉伐",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1985645125.shtml",
+      "job_id": "85645125",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4029,23 +3972,61 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链经理",
-      "salary": "20-30k·15薪",
+      "title": "供应链经理Supplier Chain Manager",
+      "salary": "30-40k·14薪",
       "city": "无锡",
-      "district": "无锡-东亭",
-      "exp": "5-10年",
+      "district": "无锡",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "通威拜欧玛",
-      "industry": "农/林/牧/渔",
-      "domain": "食品/快消/农牧",
+      "company": "某知名公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
       "level": "经理",
-      "link": "https://www.liepin.com/job/1981123089.shtml",
-      "job_id": "81123089",
+      "link": "https://www.liepin.com/a/83360673.shtml",
+      "job_id": "83360673",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链经理",
+      "salary": "15-18k",
+      "city": "无锡",
+      "district": "江阴",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "某国内制药公司",
+      "industry": "制药",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82659627.shtml",
+      "job_id": "82659627",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购负责人（间接方向）",
+      "salary": "40-50k",
+      "city": "无锡",
+      "district": "无锡",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某知名新能源上市公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82051627.shtml",
+      "job_id": "82051627",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
     },
     {
       "title": "供应链总监",
@@ -4067,37 +4048,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "Sourcing Engineer / 供应商开发工程师（紧固件）",
-      "salary": "8-12k",
+      "title": "供应链总监",
+      "salary": "50-80k·15薪",
       "city": "无锡",
-      "district": "新吴区",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "博尔豪夫(中国)紧固件有限公司",
-      "industry": "整车制造,机械/设备",
-      "domain": "汽车/零部件",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1984341921.shtml",
-      "job_id": "84341921",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "Supply Chain Manager(江阴)",
-      "salary": "20-21k·15薪",
-      "city": "无锡",
-      "district": "江阴",
+      "district": "滨湖区",
       "exp": "10年以上",
       "edu": "本科",
-      "company": "阿法拉伐",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1985645125.shtml",
-      "job_id": "85645125",
+      "company": "某国内机械制造上市公司",
+      "industry": "新材料,机械/设备",
+      "domain": "化工/新材料/建材",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83506451.shtml",
+      "job_id": "83506451",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4105,56 +4067,56 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链负责人（医疗器械）",
-      "salary": "20-30k·13薪",
+      "title": "供应链总监/经理（半导体零部件）",
+      "salary": "25-35k",
+      "city": "无锡",
+      "district": "无锡-梅村",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "无锡升滕半导体技术有限公司",
+      "industry": "金属制品",
+      "domain": "机械/装备/自动化",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1986579377.shtml",
+      "job_id": "86579377",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "Supply Chain Program Manager，供应链项目经理SCPM",
+      "salary": "18-25k·13薪",
       "city": "无锡",
       "district": "无锡",
-      "exp": "经验不限",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "某国内医疗器械公司",
-      "industry": "医疗器械",
-      "domain": "医药/医疗器械",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/80633535.shtml",
-      "job_id": "80633535",
+      "company": "某国内大型通信设备公司",
+      "industry": "通信设备",
+      "domain": "半导体/电子/光电",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82461109.shtml",
+      "job_id": "82461109",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
-    },
-    {
-      "title": "Regional Category Manager APAC – Mechanical Components 亚太区域采购经理 - 机械部件",
-      "salary": "15-20k·13薪",
-      "city": "无锡",
-      "district": "无锡-清名桥",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "艾纳康风力发电设备(上海)有限公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1987272491.shtml",
-      "job_id": "87272491",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
     },
     {
       "title": "供应链总监",
-      "salary": "30-50k·16薪",
+      "salary": "50-80k·14薪",
       "city": "无锡",
       "district": "无锡",
-      "exp": "5-10年",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "某国内智能硬件/消费电子公司",
+      "company": "某国内计算机软件公司",
       "industry": "计算机软件",
       "domain": "其他/未标注",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83680753.shtml",
-      "job_id": "83680753",
+      "link": "https://www.liepin.com/a/83751307.shtml",
+      "job_id": "83751307",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4162,18 +4124,37 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购主管",
-      "salary": "10-15k",
+      "title": "供应链经理/主管（化妆品ODM）",
+      "salary": "15-20k",
       "city": "无锡",
-      "district": "无锡-梅村",
-      "exp": "8年以上",
+      "district": "无锡",
+      "exp": "3-5年",
       "edu": "本科",
-      "company": "无锡尚佰环球电子商务有限公司",
-      "industry": "互联网,电子商务",
-      "domain": "半导体/电子/光电",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1984060235.shtml",
-      "job_id": "84060235",
+      "company": "某国内制药公司",
+      "industry": "制药",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83403443.shtml",
+      "job_id": "83403443",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "间接采购负责人",
+      "salary": "35-50k·14薪",
+      "city": "无锡",
+      "district": "无锡",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某国内知名上市公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83775555.shtml",
+      "job_id": "83775555",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4200,18 +4181,37 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链经理",
-      "salary": "15-25k",
+      "title": "采购经理（BE 材料与设备）",
+      "salary": "20-25k·14薪",
       "city": "无锡",
-      "district": "江阴",
+      "district": "新吴区",
       "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某上海制药公司",
-      "industry": "制药,化工,食品/饮料/酒水",
-      "domain": "医药/医疗器械",
+      "edu": "本科",
+      "company": "某国内大型电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
       "level": "经理",
-      "link": "https://www.liepin.com/a/80682621.shtml",
-      "job_id": "80682621",
+      "link": "https://www.liepin.com/a/81622033.shtml",
+      "job_id": "81622033",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "供应链经理",
+      "salary": "14-21k",
+      "city": "无锡",
+      "district": "无锡",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内人力资源服务公司",
+      "industry": "人力资源服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/80931679.shtml",
+      "job_id": "80931679",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4238,75 +4238,37 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划（精研智行）",
-      "salary": "7-9k",
+      "title": "生产计划高级经理（钣金厂）",
+      "salary": "15-25k",
       "city": "常州",
       "district": "常州-白云",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "精研",
+      "company": "格力博",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1987318643.shtml",
+      "job_id": "87318643",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划经理（集成电路测试）",
+      "salary": "12-16k·13薪",
+      "city": "常州",
+      "district": "天宁区",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "某国内电子/半导体/集成电路公司",
       "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1973170295.shtml",
-      "job_id": "73170295",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划专员",
-      "salary": "6-10k",
-      "city": "常州",
-      "district": "武进区",
-      "exp": "3-5年",
-      "edu": "学历不限",
-      "company": "某国内工业自动化公司",
-      "industry": "工业自动化,机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/82692763.shtml",
-      "job_id": "82692763",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划专员",
-      "salary": "7-8k",
-      "city": "常州",
-      "district": "新北区",
-      "exp": "5-7年",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "专业技术服务",
-      "domain": "其他/未标注",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/80511485.shtml",
-      "job_id": "80511485",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划员",
-      "salary": "9-11k·13薪",
-      "city": "常州",
-      "district": "常州-延政中路",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "中科朗恩斯",
-      "industry": "整车制造,汽车零部件及配件",
-      "domain": "汽车/零部件",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1962446597.shtml",
-      "job_id": "62446597",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83480549.shtml",
+      "job_id": "83480549",
       "tier": "core",
       "matched": [
         "计划"
@@ -4326,101 +4288,6 @@
       "level": "未标注",
       "link": "https://www.liepin.com/a/83694801.shtml",
       "job_id": "83694801",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划主管",
-      "salary": "9-12k·13薪",
-      "city": "常州",
-      "district": "常州",
-      "exp": "5-10年",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "贸易/进出口,电子/半导体/集成电路",
-      "domain": "物流/贸易/供应链服务",
-      "level": "主管",
-      "link": "https://www.liepin.com/a/83724549.shtml",
-      "job_id": "83724549",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "主计划（机械行业，小批量多品种）",
-      "salary": "11-15k·14薪",
-      "city": "常州",
-      "district": "常州",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某国内印刷包装公司",
-      "industry": "印刷/包装/造纸",
-      "domain": "家居/家电/轻工",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82079599.shtml",
-      "job_id": "82079599",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划",
-      "salary": "22-35k·17薪",
-      "city": "常州",
-      "district": "溧阳",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "某国内新能源上市公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82580869.shtml",
-      "job_id": "82580869",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划主管（精研智行）",
-      "salary": "10-15k",
-      "city": "常州",
-      "district": "常州-白云",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "精研",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1973170235.shtml",
-      "job_id": "73170235",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划高级经理（钣金厂）",
-      "salary": "15-25k",
-      "city": "常州",
-      "district": "常州-白云",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "格力博",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1987318643.shtml",
-      "job_id": "87318643",
       "tier": "core",
       "matched": [
         "计划"
@@ -4448,17 +4315,17 @@
     },
     {
       "title": "生产计划员",
-      "salary": "6-8k",
+      "salary": "9-11k·13薪",
       "city": "常州",
-      "district": "常州-人民中路",
-      "exp": "1-3年",
-      "edu": "大专",
-      "company": "常州市成渊汽车零部件有限公司",
-      "industry": "整车制造",
+      "district": "常州-延政中路",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "中科朗恩斯",
+      "industry": "整车制造,汽车零部件及配件",
       "domain": "汽车/零部件",
       "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987495913.shtml",
-      "job_id": "87495913",
+      "link": "https://www.liepin.com/job/1962446597.shtml",
+      "job_id": "62446597",
       "tier": "core",
       "matched": [
         "计划"
@@ -4466,42 +4333,61 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "PMC生产计划",
-      "salary": "7-9k",
-      "city": "常州",
-      "district": "武进区",
-      "exp": "1-3年",
-      "edu": "大专",
-      "company": "某知名公司",
-      "industry": "矿产开采",
-      "domain": "化工/新材料/建材",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83736563.shtml",
-      "job_id": "83736563",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划经理",
-      "salary": "20-25k·13薪",
+      "title": "生产计划主管",
+      "salary": "9-12k·13薪",
       "city": "常州",
       "district": "常州",
-      "exp": "经验不限",
-      "edu": "大专",
+      "exp": "5-10年",
+      "edu": "学历不限",
       "company": "某知名公司",
-      "industry": "贸易/进出口",
+      "industry": "贸易/进出口,电子/半导体/集成电路",
       "domain": "物流/贸易/供应链服务",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83523317.shtml",
-      "job_id": "83523317",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/83724549.shtml",
+      "job_id": "83724549",
       "tier": "core",
       "matched": [
         "计划"
       ],
       "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产调度",
+      "salary": "12-18k·13薪",
+      "city": "常州",
+      "district": "常州",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "赛得利(常州)纤维有限公司",
+      "industry": "服装/纺织/皮革",
+      "domain": "纺织/服装",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1948118957.shtml",
+      "job_id": "48118957",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产主计划",
+      "salary": "8-11k",
+      "city": "常州",
+      "district": "常州",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "某知名公司",
+      "industry": "家电",
+      "domain": "家居/家电/轻工",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/79031165.shtml",
+      "job_id": "79031165",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
     },
     {
       "title": "PC生产计划+生管计划+PMC+常州",
@@ -4523,18 +4409,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划经理（集成电路测试）",
-      "salary": "12-16k·13薪",
+      "title": "生产计划专员",
+      "salary": "6-10k",
       "city": "常州",
-      "district": "天宁区",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "某国内电子/半导体/集成电路公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83480549.shtml",
-      "job_id": "83480549",
+      "district": "武进区",
+      "exp": "3-5年",
+      "edu": "学历不限",
+      "company": "某国内工业自动化公司",
+      "industry": "工业自动化,机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/82692763.shtml",
+      "job_id": "82692763",
       "tier": "core",
       "matched": [
         "计划"
@@ -4542,18 +4428,37 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "5-8k·13薪",
+      "title": "生产计划（精研智行）",
+      "salary": "7-9k",
       "city": "常州",
-      "district": "常州-大学城",
-      "exp": "3-8年",
-      "edu": "大专",
-      "company": "博凯机械(上海)有限公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
+      "district": "常州-白云",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "精研",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1987635577.shtml",
-      "job_id": "87635577",
+      "link": "https://www.liepin.com/job/1973170295.shtml",
+      "job_id": "73170295",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "PMC生产计划",
+      "salary": "7-9k",
+      "city": "常州",
+      "district": "武进区",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "某知名公司",
+      "industry": "矿产开采",
+      "domain": "化工/新材料/建材",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/83736563.shtml",
+      "job_id": "83736563",
       "tier": "core",
       "matched": [
         "计划"
@@ -4599,18 +4504,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "生产计划专员",
-      "salary": "7-10k",
+      "title": "生产计划经理",
+      "salary": "20-25k·13薪",
       "city": "常州",
-      "district": "常州-龙虎塘",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "上海海逸科贸有限公司",
-      "industry": "化工",
-      "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1967791331.shtml",
-      "job_id": "67791331",
+      "district": "常州",
+      "exp": "经验不限",
+      "edu": "大专",
+      "company": "某知名公司",
+      "industry": "贸易/进出口",
+      "domain": "物流/贸易/供应链服务",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83523317.shtml",
+      "job_id": "83523317",
       "tier": "core",
       "matched": [
         "计划"
@@ -4637,18 +4542,113 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "海外供应链规划（总监）",
-      "salary": "50-70k",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "5-8k·13薪",
       "city": "常州",
-      "district": "常州",
-      "exp": "7年以上",
+      "district": "常州-大学城",
+      "exp": "3-8年",
+      "edu": "大专",
+      "company": "博凯机械(上海)有限公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987635577.shtml",
+      "job_id": "87635577",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划主管（精研智行）",
+      "salary": "10-15k",
+      "city": "常州",
+      "district": "常州-白云",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "精研",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1973170235.shtml",
+      "job_id": "73170235",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划专员",
+      "salary": "7-10k",
+      "city": "常州",
+      "district": "常州-龙虎塘",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "上海海逸科贸有限公司",
+      "industry": "化工",
+      "domain": "化工/新材料/建材",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1967791331.shtml",
+      "job_id": "67791331",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划专员",
+      "salary": "7-8k",
+      "city": "常州",
+      "district": "新北区",
+      "exp": "5-7年",
+      "edu": "学历不限",
+      "company": "某知名公司",
+      "industry": "专业技术服务",
+      "domain": "其他/未标注",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/80511485.shtml",
+      "job_id": "80511485",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/主计划（PC）",
+      "salary": "12-23k·16薪",
+      "city": "常州",
+      "district": "溧阳",
+      "exp": "3-5年",
       "edu": "本科",
       "company": "某国内大型新能源公司",
       "industry": "新能源",
       "domain": "新能源/电池/光伏",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/83673455.shtml",
+      "job_id": "83673455",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生管物流总监",
+      "salary": "20-35k",
+      "city": "常州",
+      "district": "金坛区",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81067127.shtml",
-      "job_id": "81067127",
+      "link": "https://www.liepin.com/a/81918655.shtml",
+      "job_id": "81918655",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4675,139 +4675,6 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链负责人",
-      "salary": "35-65k·16薪",
-      "city": "常州",
-      "district": "武进区",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "某国内其他制造业上市公司",
-      "industry": "其他制造业",
-      "domain": "其他/未标注",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/80555805.shtml",
-      "job_id": "80555805",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购总监",
-      "salary": "25-40k",
-      "city": "常州",
-      "district": "常州-圩塘",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "吉恩药业",
-      "industry": "化工,制药",
-      "domain": "化工/新材料/建材",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1979898487.shtml",
-      "job_id": "79898487",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "50-80k·14薪",
-      "city": "常州",
-      "district": "常州",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某深圳贸易进出口公司",
-      "industry": "贸易/进出口,电子商务",
-      "domain": "物流/贸易/供应链服务",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81713429.shtml",
-      "job_id": "81713429",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "集团供应链总经理",
-      "salary": "150-160k·15薪",
-      "city": "常州",
-      "district": "常州",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某北京大型智能硬件/消费电子公司",
-      "industry": "智能硬件/消费电子,人工智能,整车制造",
-      "domain": "半导体/电子/光电",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82774653.shtml",
-      "job_id": "82774653",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购副经理",
-      "salary": "15-25k",
-      "city": "常州",
-      "district": "常州",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "某知名公司",
-      "industry": "家电",
-      "domain": "家居/家电/轻工",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/81302385.shtml",
-      "job_id": "81302385",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链中心负责人（光伏/储能）",
-      "salary": "50-75k",
-      "city": "常州",
-      "district": "新北区",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某国内大型新能源公司",
-      "industry": "新能源,科技推广服务",
-      "domain": "新能源/电池/光伏",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/79920737.shtml",
-      "job_id": "79920737",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链负责人",
-      "salary": "90-100k",
-      "city": "常州",
-      "district": "常州",
-      "exp": "10年以上",
-      "edu": "本科",
-      "company": "某国内大型机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82492275.shtml",
-      "job_id": "82492275",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
       "title": "供应链经理Supplier Chain Manager",
       "salary": "30-40k·14薪",
       "city": "常州",
@@ -4820,6 +4687,25 @@
       "level": "经理",
       "link": "https://www.liepin.com/a/83360685.shtml",
       "job_id": "83360685",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链高级经理",
+      "salary": "15-30k",
+      "city": "常州",
+      "district": "常州",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "某知名公司",
+      "industry": "批发/零售,电气机械/器材",
+      "domain": "物流/贸易/供应链服务",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/80483497.shtml",
+      "job_id": "80483497",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4846,18 +4732,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "供应链高级经理",
-      "salary": "15-30k",
+      "title": "集团供应链总经理",
+      "salary": "150-160k·15薪",
       "city": "常州",
       "district": "常州",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "某知名公司",
-      "industry": "批发/零售,电气机械/器材",
-      "domain": "物流/贸易/供应链服务",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某北京大型智能硬件/消费电子公司",
+      "industry": "智能硬件/消费电子,人工智能,整车制造",
+      "domain": "半导体/电子/光电",
       "level": "经理",
-      "link": "https://www.liepin.com/a/80483497.shtml",
-      "job_id": "80483497",
+      "link": "https://www.liepin.com/a/82774653.shtml",
+      "job_id": "82774653",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4865,18 +4751,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购副部长（精研智行）",
-      "salary": "11-18k",
+      "title": "Advanced Indirect Operations Buyer间接采购专员",
+      "salary": "8-13k·13薪",
       "city": "常州",
-      "district": "常州-白云",
-      "exp": "8年以上",
-      "edu": "大专",
-      "company": "精研",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987305347.shtml",
-      "job_id": "87305347",
+      "district": "金坛区",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "autoliv",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986035669.shtml",
+      "job_id": "86035669",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4884,18 +4770,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "生管物流总监",
-      "salary": "20-35k",
+      "title": "生管物流总监（动力电池）",
+      "salary": "25-35k·17薪",
       "city": "常州",
-      "district": "金坛区",
-      "exp": "10年以上",
-      "edu": "学历不限",
+      "district": "常州",
+      "exp": "5-10年",
+      "edu": "大专",
       "company": "某国内大型新能源公司",
       "industry": "新能源",
       "domain": "新能源/电池/光伏",
       "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81918655.shtml",
-      "job_id": "81918655",
+      "link": "https://www.liepin.com/a/80736217.shtml",
+      "job_id": "80736217",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4903,18 +4789,132 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购经理",
-      "salary": "20-25k",
+      "title": "供应链负责人",
+      "salary": "90-100k",
       "city": "常州",
       "district": "常州",
       "exp": "10年以上",
-      "edu": "学历不限",
-      "company": "某国内机械/设备公司",
+      "edu": "本科",
+      "company": "某国内大型机械/设备公司",
       "industry": "机械/设备",
       "domain": "机械/装备/自动化",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82329051.shtml",
-      "job_id": "82329051",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82492275.shtml",
+      "job_id": "82492275",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "项目采购工程师（头部的德国汽车零部件外企 eLION 行走机械电动化产品平台）",
+      "salary": "15-28k·15薪",
+      "city": "常州",
+      "district": "常州",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "某咨询服务公司",
+      "industry": "咨询服务",
+      "domain": "其他/未标注",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/80746855.shtml",
+      "job_id": "80746855",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购副总经理",
+      "salary": "20-40k·16薪",
+      "city": "常州",
+      "district": "武进区",
+      "exp": "8年以上",
+      "edu": "本科",
+      "company": "江药集团",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1977401765.shtml",
+      "job_id": "77401765",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购总监",
+      "salary": "30-40k",
+      "city": "常州",
+      "district": "常州",
+      "exp": "10年以上",
+      "edu": "大专",
+      "company": "某国内原材料及加工公司",
+      "industry": "环保",
+      "domain": "化工/新材料/建材",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/61587345.shtml",
+      "job_id": "61587345",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "海外供应链规划专家",
+      "salary": "40-55k·20薪",
+      "city": "常州",
+      "district": "金坛区",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内大型新能源公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/a/81669541.shtml",
+      "job_id": "81669541",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "50-70k",
+      "city": "常州",
+      "district": "常州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某国内大型机械/设备公司",
+      "industry": "机械/设备",
+      "domain": "机械/装备/自动化",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82316117.shtml",
+      "job_id": "82316117",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购负责人",
+      "salary": "55-70k·15薪",
+      "city": "常州",
+      "district": "常州",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某国内其他制造业上市公司",
+      "industry": "其他制造业",
+      "domain": "其他/未标注",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/82494511.shtml",
+      "job_id": "82494511",
       "tier": "related",
       "matched": [
         "供应链"
@@ -4960,37 +4960,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "资深生产计划（PMC）",
-      "salary": "10-15k",
-      "city": "南通",
-      "district": "海门区",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "江苏兴南创芯材料技术有限公司",
-      "industry": "专业技术服务",
-      "domain": "其他/未标注",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1987520249.shtml",
-      "job_id": "87520249",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划经理",
-      "salary": "14-20k",
+      "salary": "12-20k",
       "city": "南通",
-      "district": "南通-南大街",
-      "exp": "5年以上",
+      "district": "启东",
+      "exp": "3-5年",
       "edu": "大专",
       "company": "木里木外",
       "industry": "装饰装修",
       "domain": "家居/家电/轻工",
       "level": "经理",
-      "link": "https://www.liepin.com/job/1985502441.shtml",
-      "job_id": "85502441",
+      "link": "https://www.liepin.com/job/1979900235.shtml",
+      "job_id": "79900235",
       "tier": "core",
       "matched": [
         "计划"
@@ -4998,37 +4979,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划专员",
-      "salary": "6-12k·15薪",
+      "title": "生产计划主管",
+      "salary": "8-12k·15薪",
       "city": "南通",
       "district": "南通-益寿路",
-      "exp": "3-5年",
-      "edu": "大专",
+      "exp": "3年以上",
+      "edu": "本科",
       "company": "思源电气",
       "industry": "电力/热力/燃气/水务",
       "domain": "新能源/电池/光伏",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1981744827.shtml",
-      "job_id": "81744827",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划经理",
-      "salary": "13-20k",
-      "city": "南通",
-      "district": "启东",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "姚记扑克",
-      "industry": "批发/零售,货运/物流/仓储",
-      "domain": "物流/贸易/供应链服务",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1976837011.shtml",
-      "job_id": "76837011",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1978701815.shtml",
+      "job_id": "78701815",
       "tier": "core",
       "matched": [
         "计划"
@@ -5055,6 +5017,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "资深生产计划（PMC）",
+      "salary": "10-15k",
+      "city": "南通",
+      "district": "海门区",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "江苏兴南创芯材料技术有限公司",
+      "industry": "专业技术服务",
+      "domain": "其他/未标注",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/job/1987520249.shtml",
+      "job_id": "87520249",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划/物料管理(PMC)",
       "salary": "15-20k·13薪",
       "city": "南通",
@@ -5074,18 +5055,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划员",
-      "salary": "7-10k",
+      "title": "生产计划经理",
+      "salary": "13-20k",
       "city": "南通",
       "district": "启东",
-      "exp": "1-3年",
-      "edu": "本科",
-      "company": "点夺机电工程江苏有限公司",
-      "industry": "房地产开发经营",
-      "domain": "地产/建筑",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1961557247.shtml",
-      "job_id": "61557247",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "姚记扑克",
+      "industry": "批发/零售,货运/物流/仓储",
+      "domain": "物流/贸易/供应链服务",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1976837011.shtml",
+      "job_id": "76837011",
       "tier": "core",
       "matched": [
         "计划"
@@ -5093,18 +5074,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划",
-      "salary": "3-5k",
+      "title": "生产计划经理",
+      "salary": "10-15k",
       "city": "南通",
-      "district": "南通",
-      "exp": "经验不限",
-      "edu": "大专",
-      "company": "南通蒂龙针织制衣有限公司",
+      "district": "通州区",
+      "exp": "6年以上",
+      "edu": "学历不限",
+      "company": "南通卡琪世家纺织科技有限公司",
       "industry": "服装/纺织/皮革",
       "domain": "纺织/服装",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1938697199.shtml",
-      "job_id": "38697199",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1979952127.shtml",
+      "job_id": "79952127",
       "tier": "core",
       "matched": [
         "计划"
@@ -5150,56 +5131,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管",
-      "salary": "8-12k",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "6-10k",
       "city": "南通",
-      "district": "海安",
-      "exp": "3年以上",
-      "edu": "大专",
-      "company": "江苏利之弘汽车内饰有限公司",
-      "industry": "其他制造业",
-      "domain": "其他/未标注",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987312329.shtml",
-      "job_id": "87312329",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划经理",
-      "salary": "12-20k",
-      "city": "南通",
-      "district": "启东",
+      "district": "海门区",
       "exp": "3-5年",
       "edu": "大专",
-      "company": "木里木外",
-      "industry": "装饰装修",
+      "company": "上海无间建筑设计有限公司",
+      "industry": "装饰装修,建筑/工程设计",
       "domain": "家居/家电/轻工",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1979900235.shtml",
-      "job_id": "79900235",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划",
-      "salary": "10-15k·15薪",
-      "city": "南通",
-      "district": "崇川区",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "思格新能源",
-      "industry": "新能源,人工智能,物联网",
-      "domain": "新能源/电池/光伏",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1973071865.shtml",
-      "job_id": "73071865",
+      "link": "https://www.liepin.com/job/1972631081.shtml",
+      "job_id": "72631081",
       "tier": "core",
       "matched": [
         "计划"
@@ -5207,18 +5150,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划主管",
-      "salary": "8-10k·13薪",
+      "title": "生产计划专员",
+      "salary": "7-12k·15薪",
       "city": "南通",
-      "district": "启东",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "启东辰乔智能科技有限公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1970350021.shtml",
-      "job_id": "70350021",
+      "district": "南通-益寿路",
+      "exp": "3年以上",
+      "edu": "本科",
+      "company": "思源电气",
+      "industry": "电力/热力/燃气/水务",
+      "domain": "新能源/电池/光伏",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986723623.shtml",
+      "job_id": "86723623",
       "tier": "core",
       "matched": [
         "计划"
@@ -5245,6 +5188,25 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "生产计划主管",
+      "salary": "8-12k",
+      "city": "南通",
+      "district": "海安",
+      "exp": "3年以上",
+      "edu": "大专",
+      "company": "江苏利之弘汽车内饰有限公司",
+      "industry": "其他制造业",
+      "domain": "其他/未标注",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1987312329.shtml",
+      "job_id": "87312329",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "生产计划",
       "salary": "5-6k",
       "city": "南通",
@@ -5264,18 +5226,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划员",
-      "salary": "6-8k",
+      "title": "生产计划主管",
+      "salary": "8-10k·13薪",
       "city": "南通",
       "district": "启东",
-      "exp": "经验不限",
+      "exp": "5-10年",
       "edu": "大专",
-      "company": "某国内大型机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/a/82528213.shtml",
-      "job_id": "82528213",
+      "company": "启东辰乔智能科技有限公司",
+      "industry": "批发/零售",
+      "domain": "物流/贸易/供应链服务",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1970350021.shtml",
+      "job_id": "70350021",
       "tier": "core",
       "matched": [
         "计划"
@@ -5283,18 +5245,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "高级生产计划专员",
-      "salary": "12-15k·14薪",
+      "title": "生产计划pmc主管",
+      "salary": "10-15k·13薪",
       "city": "南通",
-      "district": "崇川区",
+      "district": "海安",
       "exp": "5-10年",
-      "edu": "本科",
-      "company": "泰科电子（上海）有限公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1980864067.shtml",
-      "job_id": "80864067",
+      "edu": "大专",
+      "company": "中智海洋",
+      "industry": "轨道交通/船舶设备",
+      "domain": "机械/装备/自动化",
+      "level": "主管",
+      "link": "https://www.liepin.com/job/1987215205.shtml",
+      "job_id": "87215205",
       "tier": "core",
       "matched": [
         "计划"
@@ -5303,36 +5265,17 @@
     },
     {
       "title": "生产计划主管",
-      "salary": "5-9k",
-      "city": "南通",
-      "district": "海安",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "南通新源特种纤维有限公司",
-      "industry": "其他行业",
-      "domain": "其他/未标注",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1976835037.shtml",
-      "job_id": "76835037",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "6-10k",
+      "salary": "10-15k",
       "city": "南通",
       "district": "海门区",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "上海无间建筑设计有限公司",
-      "industry": "装饰装修,建筑/工程设计",
-      "domain": "家居/家电/轻工",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1972631081.shtml",
-      "job_id": "72631081",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某国内电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/81469767.shtml",
+      "job_id": "81469767",
       "tier": "core",
       "matched": [
         "计划"
@@ -5340,37 +5283,75 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "Sr. Supply Chain Analyst",
-      "salary": "15-20k·16薪",
+      "title": "生产计划经理",
+      "salary": "14-20k",
       "city": "南通",
-      "district": "通州区",
+      "district": "南通-南大街",
+      "exp": "5年以上",
+      "edu": "大专",
+      "company": "木里木外",
+      "industry": "装饰装修",
+      "domain": "家居/家电/轻工",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1985502441.shtml",
+      "job_id": "85502441",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划专员",
+      "salary": "6-12k·15薪",
+      "city": "南通",
+      "district": "南通-益寿路",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "思源电气",
+      "industry": "电力/热力/燃气/水务",
+      "domain": "新能源/电池/光伏",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1981744827.shtml",
+      "job_id": "81744827",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "英文口语流利-（高级）计划主管",
+      "salary": "12-24k·17薪",
+      "city": "南通",
+      "district": "南通",
       "exp": "5-10年",
       "edu": "本科",
-      "company": "安费诺高速技术(南通)有限公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1987651291.shtml",
-      "job_id": "87651291",
-      "tier": "related",
+      "company": "某知名公司",
+      "industry": "整车制造",
+      "domain": "汽车/零部件",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/81452637.shtml",
+      "job_id": "81452637",
+      "tier": "core",
       "matched": [
-        "供应链"
+        "计划"
       ],
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链合规（高级）经理",
-      "salary": "28-45k",
+      "title": "供应链专员(J10149)",
+      "salary": "18-25k·14薪",
       "city": "南通",
-      "district": "崇川区",
-      "exp": "10年以上",
+      "district": "南通-唐闸",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "某国内生物技术公司",
-      "industry": "生物技术",
-      "domain": "医药/医疗器械",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83769257.shtml",
-      "job_id": "83769257",
+      "company": "深圳尚阳通科技股份有限公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986983779.shtml",
+      "job_id": "86983779",
       "tier": "related",
       "matched": [
         "供应链"
@@ -5397,6 +5378,25 @@
       "source": "猎聘·供应链"
     },
     {
+      "title": "供应链物流主管",
+      "salary": "13-21k·14薪",
+      "city": "南通",
+      "district": "南通",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "某大型制药公司",
+      "industry": "制药",
+      "domain": "医药/医疗器械",
+      "level": "主管",
+      "link": "https://www.liepin.com/a/83764977.shtml",
+      "job_id": "83764977",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
       "title": "采购员",
       "salary": "8-10k",
       "city": "南通",
@@ -5414,25 +5414,6 @@
         "供应链"
       ],
       "source": "猎聘·采购"
-    },
-    {
-      "title": "全球供应链经理GSM",
-      "salary": "20-25k",
-      "city": "南通",
-      "district": "南通",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "某上海大型计算机硬件公司",
-      "industry": "计算机硬件",
-      "domain": "其他/未标注",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83459455.shtml",
-      "job_id": "83459455",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
     },
     {
       "title": "供应链经理",
@@ -5454,23 +5435,23 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购经理",
-      "salary": "10-15k",
+      "title": "全球供应链经理GSM",
+      "salary": "20-25k",
       "city": "南通",
       "district": "南通",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "某国内食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "某上海大型计算机硬件公司",
+      "industry": "计算机硬件",
+      "domain": "其他/未标注",
       "level": "经理",
-      "link": "https://www.liepin.com/a/81318303.shtml",
-      "job_id": "81318303",
+      "link": "https://www.liepin.com/a/83459455.shtml",
+      "job_id": "83459455",
       "tier": "related",
       "matched": [
         "供应链"
       ],
-      "source": "猎聘·采购"
+      "source": "猎聘·供应链"
     },
     {
       "title": "采购经理",
@@ -5492,75 +5473,37 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "采购",
-      "salary": "7-10k",
-      "city": "南通",
-      "district": "崇川区",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "某知名公司",
-      "industry": "装饰装修",
-      "domain": "家居/家电/轻工",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82895755.shtml",
-      "job_id": "82895755",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "品类采购工程师-储能-钣金件",
-      "salary": "20-30k",
-      "city": "南通",
-      "district": "启东",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "某国内大型新能源公司",
-      "industry": "新能源,电力/热力/燃气/水务",
-      "domain": "新能源/电池/光伏",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/81982105.shtml",
-      "job_id": "81982105",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "供应链专员(J10149)",
-      "salary": "18-25k·14薪",
-      "city": "南通",
-      "district": "南通-唐闸",
-      "exp": "5-10年",
-      "edu": "本科",
-      "company": "深圳尚阳通科技股份有限公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1986983779.shtml",
-      "job_id": "86983779",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监",
-      "salary": "30-35k·14薪",
+      "title": "采购经理",
+      "salary": "10-15k",
       "city": "南通",
       "district": "南通",
-      "exp": "10年以上",
+      "exp": "5-10年",
+      "edu": "大专",
+      "company": "某国内食品/饮料/酒水公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/81318303.shtml",
+      "job_id": "81318303",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "Sr. Supply Chain Analyst",
+      "salary": "15-20k·16薪",
+      "city": "南通",
+      "district": "通州区",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "某制药公司",
-      "industry": "制药",
-      "domain": "医药/医疗器械",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/82833263.shtml",
-      "job_id": "82833263",
+      "company": "安费诺高速技术(南通)有限公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/job/1987651291.shtml",
+      "job_id": "87651291",
       "tier": "related",
       "matched": [
         "供应链"
@@ -5587,6 +5530,25 @@
       "source": "猎聘·供应链"
     },
     {
+      "title": "供应链合规（高级）经理",
+      "salary": "28-45k",
+      "city": "南通",
+      "district": "崇川区",
+      "exp": "10年以上",
+      "edu": "本科",
+      "company": "某国内生物技术公司",
+      "industry": "生物技术",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83769257.shtml",
+      "job_id": "83769257",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
       "title": "胶带/胶粘材料Sourcing专员",
       "salary": "15-25k",
       "city": "南通",
@@ -5599,6 +5561,25 @@
       "level": "专员/员",
       "link": "https://www.liepin.com/job/1987445527.shtml",
       "job_id": "87445527",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
+      "title": "采购专员/助理",
+      "salary": "8-13k·13薪",
+      "city": "南通",
+      "district": "南通",
+      "exp": "经验不限",
+      "edu": "学历不限",
+      "company": "某国内大型汽车零部件及配件公司",
+      "industry": "汽车零部件及配件",
+      "domain": "汽车/零部件",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/a/83776009.shtml",
+      "job_id": "83776009",
       "tier": "related",
       "matched": [
         "供应链"
@@ -5625,18 +5606,37 @@
       "source": "猎聘·采购"
     },
     {
+      "title": "Sourcing Engineer",
+      "salary": "12-18k·13薪",
+      "city": "南通",
+      "district": "南通-益寿路",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "Wilspec",
+      "industry": "贸易/进出口,仪器仪表,机械/设备",
+      "domain": "物流/贸易/供应链服务",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987617333.shtml",
+      "job_id": "87617333",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
+    },
+    {
       "title": "生产计划副部长",
       "salary": "20-30k·14薪",
       "city": "成都",
       "district": "成都",
-      "exp": "7年以上",
+      "exp": "10年以上",
       "edu": "本科",
-      "company": "某成都电子/半导体/集成电路公司",
+      "company": "某成都大型电子/半导体/集成电路公司",
       "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
       "level": "未标注",
-      "link": "https://www.liepin.com/a/83079473.shtml",
-      "job_id": "83079473",
+      "link": "https://www.liepin.com/a/83084399.shtml",
+      "job_id": "83084399",
       "tier": "core",
       "matched": [
         "计划"
@@ -5682,25 +5682,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "矿山生产调度",
-      "salary": "40-50k·15薪",
-      "city": "成都",
-      "district": "成都",
-      "exp": "10年以上",
-      "edu": "硕士",
-      "company": "某国内矿产开采上市公司",
-      "industry": "矿产开采",
-      "domain": "化工/新材料/建材",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/82809995.shtml",
-      "job_id": "82809995",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "生产计划/物料管理(PMC)",
       "salary": "6-14k·13薪",
       "city": "成都",
@@ -5721,17 +5702,36 @@
     },
     {
       "title": "生产计划/物料管理(PMC)",
-      "salary": "10-25k",
+      "salary": "9-15k·13薪",
       "city": "成都",
-      "district": "成都-双楠",
-      "exp": "8年以上",
+      "district": "成都-柳城",
+      "exp": "3-5年",
       "edu": "本科",
-      "company": "伟力得",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
+      "company": "四川百利药业有限责任公司",
+      "industry": "制药",
+      "domain": "医药/医疗器械",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1986810645.shtml",
-      "job_id": "86810645",
+      "link": "https://www.liepin.com/job/1986850803.shtml",
+      "job_id": "86850803",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "矿山生产调度",
+      "salary": "40-50k·15薪",
+      "city": "成都",
+      "district": "成都",
+      "exp": "10年以上",
+      "edu": "硕士",
+      "company": "某国内矿产开采上市公司",
+      "industry": "矿产开采",
+      "domain": "化工/新材料/建材",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/82809995.shtml",
+      "job_id": "82809995",
       "tier": "core",
       "matched": [
         "计划"
@@ -5759,17 +5759,17 @@
     },
     {
       "title": "生产计划/物料管理(PMC)",
-      "salary": "4-5k",
+      "salary": "10-25k",
       "city": "成都",
-      "district": "成都-红光",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "四川新世纪彩艺包装有限公司",
-      "industry": "印刷/包装/造纸",
-      "domain": "家居/家电/轻工",
+      "district": "成都-双楠",
+      "exp": "8年以上",
+      "edu": "本科",
+      "company": "伟力得",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1966852915.shtml",
-      "job_id": "66852915",
+      "link": "https://www.liepin.com/job/1986810645.shtml",
+      "job_id": "86810645",
       "tier": "core",
       "matched": [
         "计划"
@@ -5777,75 +5777,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产调度",
-      "salary": "5-8k",
-      "city": "成都",
-      "district": "成都-龙泉",
-      "exp": "经验不限",
-      "edu": "本科",
-      "company": "成都光明派特贵金属有限公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1938774999.shtml",
-      "job_id": "38774999",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "（上市公司）PMC总监",
-      "salary": "25-45k",
+      "title": "生产计划副部长",
+      "salary": "20-30k·14薪",
       "city": "成都",
       "district": "成都",
-      "exp": "10年以上",
+      "exp": "7年以上",
       "edu": "本科",
-      "company": "某知名上市公司",
-      "industry": "房地产开发经营,机械/设备",
-      "domain": "地产/建筑",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/80591435.shtml",
-      "job_id": "80591435",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "计划部经理（IVD）",
-      "salary": "20-25k",
-      "city": "成都",
-      "district": "成都",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某成都医疗器械上市公司",
-      "industry": "医疗器械",
-      "domain": "医药/医疗器械",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/81678317.shtml",
-      "job_id": "81678317",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "20-40k·13薪",
-      "city": "成都",
-      "district": "成都",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "某成都通信设备上市公司",
-      "industry": "通信设备,IT服务",
+      "company": "某成都电子/半导体/集成电路公司",
+      "industry": "电子/半导体/集成电路",
       "domain": "半导体/电子/光电",
       "level": "未标注",
-      "link": "https://www.liepin.com/a/82051295.shtml",
-      "job_id": "82051295",
+      "link": "https://www.liepin.com/a/83079473.shtml",
+      "job_id": "83079473",
       "tier": "core",
       "matched": [
         "计划"
@@ -5872,18 +5815,56 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划",
-      "salary": "6-7k",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "5-6k",
       "city": "成都",
       "district": "成都-丽春",
-      "exp": "5年以上",
+      "exp": "1-3年",
       "edu": "大专",
       "company": "四川航大新材料有限公司",
       "industry": "航空/航天设备",
       "domain": "机械/装备/自动化",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1987301419.shtml",
-      "job_id": "87301419",
+      "link": "https://www.liepin.com/job/1987522581.shtml",
+      "job_id": "87522581",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划经理【航空器/汽车/电机】",
+      "salary": "15-20k",
+      "city": "成都",
+      "district": "金堂县",
+      "exp": "5年以上",
+      "edu": "本科",
+      "company": "信必优信息技术有限公司",
+      "industry": "IT服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1987044437.shtml",
+      "job_id": "87044437",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "4-5k",
+      "city": "成都",
+      "district": "温江区",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "四川活态药业有限公司",
+      "industry": "制药",
+      "domain": "医药/医疗器械",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1952775747.shtml",
+      "job_id": "52775747",
       "tier": "core",
       "matched": [
         "计划"
@@ -5910,18 +5891,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "计划生产调度",
-      "salary": "6-11k·13薪",
+      "title": "生产计划",
+      "salary": "3-4k",
       "city": "成都",
-      "district": "简阳",
-      "exp": "3年以上",
-      "edu": "本科",
-      "company": "星火时空(成都)科技有限公司",
-      "industry": "学术/科研",
-      "domain": "其他/未标注",
+      "district": "成都-郫筒",
+      "exp": "1-3年",
+      "edu": "大专",
+      "company": "汇馨食品",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1981043587.shtml",
-      "job_id": "81043587",
+      "link": "https://www.liepin.com/job/1937281545.shtml",
+      "job_id": "37281545",
       "tier": "core",
       "matched": [
         "计划"
@@ -5929,18 +5910,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "资深计划物控",
-      "salary": "18-23k·14薪",
+      "title": "PMC经理",
+      "salary": "15-20k·15薪",
       "city": "成都",
-      "district": "成都-金马",
-      "exp": "5年以上",
+      "district": "龙泉驿区",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "海辰储能",
+      "company": "惠州亿纬锂能股份有限公司",
       "industry": "新能源",
       "domain": "新能源/电池/光伏",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1985942971.shtml",
-      "job_id": "85942971",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1983311951.shtml",
+      "job_id": "83311951",
       "tier": "core",
       "matched": [
         "计划"
@@ -5948,37 +5929,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "计划及采购总监",
-      "salary": "25-40k",
+      "title": "生产计划/物料管理(PMC)",
+      "salary": "20-40k·13薪",
       "city": "成都",
       "district": "成都",
       "exp": "3-5年",
-      "edu": "学历不限",
-      "company": "某北京大型食品/饮料/酒水公司",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81580613.shtml",
-      "job_id": "81580613",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·采购"
-    },
-    {
-      "title": "生产计划副部长",
-      "salary": "20-30k·14薪",
-      "city": "成都",
-      "district": "成都",
-      "exp": "10年以上",
       "edu": "本科",
-      "company": "某成都大型电子/半导体/集成电路公司",
-      "industry": "电子/半导体/集成电路",
+      "company": "某成都通信设备上市公司",
+      "industry": "通信设备,IT服务",
       "domain": "半导体/电子/光电",
       "level": "未标注",
-      "link": "https://www.liepin.com/a/83084399.shtml",
-      "job_id": "83084399",
+      "link": "https://www.liepin.com/a/82051295.shtml",
+      "job_id": "82051295",
       "tier": "core",
       "matched": [
         "计划"
@@ -6005,18 +5967,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划/物料管理(PMC)",
-      "salary": "5-6k",
+      "title": "生产计划",
+      "salary": "6-7k",
       "city": "成都",
       "district": "成都-丽春",
-      "exp": "1-3年",
+      "exp": "5年以上",
       "edu": "大专",
       "company": "四川航大新材料有限公司",
       "industry": "航空/航天设备",
       "domain": "机械/装备/自动化",
       "level": "未标注",
-      "link": "https://www.liepin.com/job/1987522581.shtml",
-      "job_id": "87522581",
+      "link": "https://www.liepin.com/job/1987301419.shtml",
+      "job_id": "87301419",
       "tier": "core",
       "matched": [
         "计划"
@@ -6024,37 +5986,94 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产调度员",
-      "salary": "4-8k",
+      "title": "计划生产调度",
+      "salary": "6-11k·13薪",
       "city": "成都",
-      "district": "青白江区",
-      "exp": "5-10年",
-      "edu": "大专",
-      "company": "四川齐能新型材料有限公司",
-      "industry": "新材料",
-      "domain": "化工/新材料/建材",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1964394331.shtml",
-      "job_id": "64394331",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "供应链高级工作助理",
-      "salary": "22-35k·13薪",
-      "city": "成都",
-      "district": "龙泉驿区",
-      "exp": "10年以上",
+      "district": "简阳",
+      "exp": "3年以上",
       "edu": "本科",
-      "company": "成都鹿岛品牌管理有限公司",
+      "company": "星火时空(成都)科技有限公司",
+      "industry": "学术/科研",
+      "domain": "其他/未标注",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1981043587.shtml",
+      "job_id": "81043587",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "计划部经理（IVD）",
+      "salary": "20-25k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "某成都医疗器械上市公司",
+      "industry": "医疗器械",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/81678317.shtml",
+      "job_id": "81678317",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "进度控制工程师（计划）",
+      "salary": "11-20k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "某成都石化公司",
+      "industry": "石化,工程施工",
+      "domain": "化工/新材料/建材",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/83624021.shtml",
+      "job_id": "83624021",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "团餐供应链分公司总经理",
+      "salary": "50-80k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "10年以上",
+      "edu": "大专",
+      "company": "某上海批发/零售公司",
       "industry": "批发/零售",
       "domain": "物流/贸易/供应链服务",
-      "level": "专家/资深",
-      "link": "https://www.liepin.com/job/1987089575.shtml",
-      "job_id": "87089575",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82406777.shtml",
+      "job_id": "82406777",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "60-90k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "经验不限",
+      "edu": "本科",
+      "company": "某国内知名上市公司",
+      "industry": "矿产开采,新材料,科技推广服务",
+      "domain": "化工/新材料/建材",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/83271909.shtml",
+      "job_id": "83271909",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6081,25 +6100,6 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链专员",
-      "salary": "8-12k",
-      "city": "成都",
-      "district": "成都-华阳",
-      "exp": "3-10年",
-      "edu": "本科",
-      "company": "知否瑞达",
-      "industry": "智能硬件/消费电子,物联网,自动驾驶",
-      "domain": "半导体/电子/光电",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987018911.shtml",
-      "job_id": "87018911",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
       "title": "供应链总监",
       "salary": "30-35k",
       "city": "成都",
@@ -6119,23 +6119,42 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链总监",
-      "salary": "60-90k",
+      "title": "供应链专员",
+      "salary": "8-12k",
       "city": "成都",
-      "district": "成都",
-      "exp": "经验不限",
+      "district": "成都-华阳",
+      "exp": "3-10年",
       "edu": "本科",
-      "company": "某国内知名上市公司",
-      "industry": "矿产开采,新材料,科技推广服务",
-      "domain": "化工/新材料/建材",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83271909.shtml",
-      "job_id": "83271909",
+      "company": "知否瑞达",
+      "industry": "智能硬件/消费电子,物联网,自动驾驶",
+      "domain": "半导体/电子/光电",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987018911.shtml",
+      "job_id": "87018911",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购工程师（设备辅料）",
+      "salary": "10-15k·15薪",
+      "city": "成都",
+      "district": "龙泉驿区",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "惠州亿纬锂能股份有限公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1982364105.shtml",
+      "job_id": "82364105",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·采购"
     },
     {
       "title": "供应链部长",
@@ -6176,18 +6195,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "采购负责人（电池铝箔",
-      "salary": "25-40k",
+      "title": "采购主管/经理（原料猪禽类）",
+      "salary": "10-15k",
       "city": "成都",
-      "district": "武侯区",
-      "exp": "5-10年",
+      "district": "成都",
+      "exp": "1-3年",
       "edu": "大专",
-      "company": "某国内新能源公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/83569495.shtml",
-      "job_id": "83569495",
+      "company": "某成都大型食品/饮料/酒水公司",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/81578221.shtml",
+      "job_id": "81578221",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6214,8 +6233,8 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "服装供应链业务总监",
-      "salary": "30-50k·13薪",
+      "title": "供应链高级工作助理",
+      "salary": "22-35k·13薪",
       "city": "成都",
       "district": "龙泉驿区",
       "exp": "10年以上",
@@ -6223,71 +6242,14 @@
       "company": "成都鹿岛品牌管理有限公司",
       "industry": "批发/零售",
       "domain": "物流/贸易/供应链服务",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1984620873.shtml",
-      "job_id": "84620873",
+      "level": "专家/资深",
+      "link": "https://www.liepin.com/job/1987089575.shtml",
+      "job_id": "87089575",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链与交付中心经理",
-      "salary": "12-24k·14薪",
-      "city": "成都",
-      "district": "成都",
-      "exp": "10年以上",
-      "edu": "学历不限",
-      "company": "某成都专业技术服务公司",
-      "industry": "专业技术服务",
-      "domain": "其他/未标注",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/82188297.shtml",
-      "job_id": "82188297",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "供应链总监-显示行业，base成都",
-      "salary": "60-90k",
-      "city": "成都",
-      "district": "成都",
-      "exp": "10年以上",
-      "edu": "学历不限",
-      "company": "某知名公司",
-      "industry": "电子/半导体/集成电路",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/a/81158919.shtml",
-      "job_id": "81158919",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购经理",
-      "salary": "10-13k",
-      "city": "成都",
-      "district": "成都",
-      "exp": "5年以上",
-      "edu": "大专",
-      "company": "某成都大型医药流通公司",
-      "industry": "医药流通",
-      "domain": "医药/医疗器械",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/83436883.shtml",
-      "job_id": "83436883",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·采购"
     },
     {
       "title": "采购专员/助理",
@@ -6309,23 +6271,61 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "采购主管（非标件方向） (MJ000248)",
-      "salary": "10-15k·13薪",
+      "title": "供应链与交付中心经理",
+      "salary": "12-24k·14薪",
       "city": "成都",
-      "district": "双流区",
-      "exp": "5年以上",
+      "district": "成都",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "某成都专业技术服务公司",
+      "industry": "专业技术服务",
+      "domain": "其他/未标注",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/82188297.shtml",
+      "job_id": "82188297",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购经理",
+      "salary": "12-24k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "5-10年",
       "edu": "大专",
-      "company": "傲势科技",
-      "industry": "航空/航天设备,机械/设备,专业技术服务",
-      "domain": "机械/装备/自动化",
-      "level": "主管",
-      "link": "https://www.liepin.com/job/1987571685.shtml",
-      "job_id": "87571685",
+      "company": "某成都大型医药流通公司",
+      "industry": "医药流通",
+      "domain": "医药/医疗器械",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/83435063.shtml",
+      "job_id": "83435063",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·采购"
+    },
+    {
+      "title": "供应链总监-显示行业，base成都",
+      "salary": "60-90k",
+      "city": "成都",
+      "district": "成都",
+      "exp": "10年以上",
+      "edu": "学历不限",
+      "company": "某知名公司",
+      "industry": "电子/半导体/集成电路",
+      "domain": "半导体/电子/光电",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/a/81158919.shtml",
+      "job_id": "81158919",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
     },
     {
       "title": "生产计划",
@@ -6347,18 +6347,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划实习生",
-      "salary": "2k",
+      "title": "生产计划专员",
+      "salary": "5-8k",
       "city": "昆明",
       "district": "昆明-洛羊",
-      "exp": "",
+      "exp": "2年以上",
       "edu": "大专",
       "company": "光筑农业集团有限公司",
       "industry": "农/林/牧/渔",
       "domain": "食品/快消/农牧",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1987197633.shtml",
-      "job_id": "87197633",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987197469.shtml",
+      "job_id": "87197469",
       "tier": "core",
       "matched": [
         "计划"
@@ -6385,18 +6385,18 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "生产计划专员",
-      "salary": "5-8k",
+      "title": "生产计划实习生",
+      "salary": "2k",
       "city": "昆明",
       "district": "昆明-洛羊",
-      "exp": "2年以上",
+      "exp": "",
       "edu": "大专",
       "company": "光筑农业集团有限公司",
       "industry": "农/林/牧/渔",
       "domain": "食品/快消/农牧",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987197469.shtml",
-      "job_id": "87197469",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1987197633.shtml",
+      "job_id": "87197633",
       "tier": "core",
       "matched": [
         "计划"
@@ -6480,44 +6480,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "物料员",
-      "salary": "5-8k",
-      "city": "昆明",
-      "district": "昆明-经济技术开发区",
-      "exp": "3-5年",
-      "edu": "本科",
-      "company": "云南度弘科技有限公司",
-      "industry": "计算机硬件",
-      "domain": "其他/未标注",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1987061399.shtml",
-      "job_id": "87061399",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
-      "title": "PMC经理",
-      "salary": "8-13k",
-      "city": "昆明",
-      "district": "昆明-永昌",
-      "exp": "3-5年",
-      "edu": "大专",
-      "company": "昆明冠生园食品",
-      "industry": "食品/饮料/酒水",
-      "domain": "食品/快消/农牧",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1974931087.shtml",
-      "job_id": "74931087",
-      "tier": "core",
-      "matched": [
-        "计划"
-      ],
-      "source": "猎聘·生产计划/物料管理"
-    },
-    {
       "title": "PMC主管",
       "salary": "9-13k",
       "city": "昆明",
@@ -6575,6 +6537,44 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
+      "title": "物料员",
+      "salary": "5-8k",
+      "city": "昆明",
+      "district": "昆明-经济技术开发区",
+      "exp": "3-5年",
+      "edu": "本科",
+      "company": "云南度弘科技有限公司",
+      "industry": "计算机硬件",
+      "domain": "其他/未标注",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1987061399.shtml",
+      "job_id": "87061399",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
+      "title": "PMC经理",
+      "salary": "8-13k",
+      "city": "昆明",
+      "district": "昆明-永昌",
+      "exp": "3-5年",
+      "edu": "大专",
+      "company": "昆明冠生园食品",
+      "industry": "食品/饮料/酒水",
+      "domain": "食品/快消/农牧",
+      "level": "经理",
+      "link": "https://www.liepin.com/job/1974931087.shtml",
+      "job_id": "74931087",
+      "tier": "core",
+      "matched": [
+        "计划"
+      ],
+      "source": "猎聘·生产计划/物料管理"
+    },
+    {
       "title": "供应链中台经理",
       "salary": "12-15k",
       "city": "昆明",
@@ -6613,25 +6613,6 @@
       "source": "猎聘·生产计划/物料管理"
     },
     {
-      "title": "大宗供应链项目专才（煤炭、钢材、硫酸铵、农产品）",
-      "salary": "10-25k",
-      "city": "昆明",
-      "district": "昆明-前卫",
-      "exp": "2年以上",
-      "edu": "本科",
-      "company": "恒益集团",
-      "industry": "房地产开发经营,银行",
-      "domain": "地产/建筑",
-      "level": "未标注",
-      "link": "https://www.liepin.com/job/1981975577.shtml",
-      "job_id": "81975577",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
       "title": "医药供应链解决方案经理（云南）",
       "salary": "12-20k",
       "city": "昆明",
@@ -6651,23 +6632,61 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "高级采购经理",
-      "salary": "15-30k",
+      "title": "大宗供应链项目专才（煤炭、钢材、硫酸铵、农产品）",
+      "salary": "10-25k",
       "city": "昆明",
-      "district": "昆明",
-      "exp": "5-10年",
+      "district": "昆明-前卫",
+      "exp": "2年以上",
       "edu": "本科",
-      "company": "某大型知名新材料公司",
-      "industry": "新材料,新能源",
+      "company": "恒益集团",
+      "industry": "房地产开发经营,银行",
+      "domain": "地产/建筑",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1981975577.shtml",
+      "job_id": "81975577",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
+      "title": "采购业务经理",
+      "salary": "30-50k",
+      "city": "昆明",
+      "district": "西山区",
+      "exp": "8年以上",
+      "edu": "大专",
+      "company": "云南正邦科技有限公司",
+      "industry": "化工",
       "domain": "化工/新材料/建材",
       "level": "经理",
-      "link": "https://www.liepin.com/a/81678011.shtml",
-      "job_id": "81678011",
+      "link": "https://www.liepin.com/job/1979844871.shtml",
+      "job_id": "79844871",
       "tier": "related",
       "matched": [
         "供应链"
       ],
       "source": "猎聘·采购"
+    },
+    {
+      "title": "供应链总监",
+      "salary": "25-30k",
+      "city": "昆明",
+      "district": "官渡区",
+      "exp": "5-10年",
+      "edu": "本科",
+      "company": "云南宇泽新能源",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "总监/负责人",
+      "link": "https://www.liepin.com/job/1985327831.shtml",
+      "job_id": "85327831",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
     },
     {
       "title": "供应链总监",
@@ -6689,37 +6708,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "供应链专员",
-      "salary": "4-6k·13薪",
+      "title": "采购/矿山机械配件/985/211",
+      "salary": "8-10k",
       "city": "昆明",
-      "district": "昆明-茨坝",
+      "district": "安宁",
       "exp": "2年以上",
-      "edu": "大专",
-      "company": "昆明茨坝矿山机械有限公司",
-      "industry": "电气机械/器材",
+      "edu": "本科",
+      "company": "某国内机械/设备公司",
+      "industry": "机械/设备",
       "domain": "机械/装备/自动化",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1981243997.shtml",
-      "job_id": "81243997",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购经理（上市集团公司，紧急！！！）",
-      "salary": "20-27k·15薪",
-      "city": "昆明",
-      "district": "昆明",
-      "exp": "经验不限",
-      "edu": "学历不限",
-      "company": "某苏州新能源公司",
-      "industry": "新能源",
-      "domain": "新能源/电池/光伏",
-      "level": "经理",
-      "link": "https://www.liepin.com/a/81788869.shtml",
-      "job_id": "81788869",
+      "level": "未标注",
+      "link": "https://www.liepin.com/a/83733405.shtml",
+      "job_id": "83733405",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6727,18 +6727,18 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "供应链拓展专员（高提成+分红）",
-      "salary": "3-8k",
+      "title": "鲜花供应链COO 【奖金+期权】",
+      "salary": "30-55k",
       "city": "昆明",
-      "district": "昆明-福海",
-      "exp": "1-3年",
-      "edu": "大专",
-      "company": "云南天使医家养老服务有限公司",
-      "industry": "其他生活服务",
+      "district": "官渡区",
+      "exp": "5年以上",
+      "edu": "学历不限",
+      "company": "武汉心情不错科技有限公司",
+      "industry": "互联网",
       "domain": "其他/未标注",
-      "level": "专员/员",
-      "link": "https://www.liepin.com/job/1982051715.shtml",
-      "job_id": "82051715",
+      "level": "未标注",
+      "link": "https://www.liepin.com/job/1981701675.shtml",
+      "job_id": "81701675",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6765,6 +6765,25 @@
       "source": "猎聘·供应链"
     },
     {
+      "title": "供应链专员",
+      "salary": "6-7k",
+      "city": "昆明",
+      "district": "昆明-世纪城",
+      "exp": "1年以上",
+      "edu": "学历不限",
+      "company": "云南特宇商贸有限公司",
+      "industry": "货运/物流/仓储",
+      "domain": "物流/贸易/供应链服务",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1982231059.shtml",
+      "job_id": "82231059",
+      "tier": "related",
+      "matched": [
+        "供应链"
+      ],
+      "source": "猎聘·供应链"
+    },
+    {
       "title": "供应链经理",
       "salary": "12-20k",
       "city": "昆明",
@@ -6784,37 +6803,18 @@
       "source": "猎聘·供应链"
     },
     {
-      "title": "鲜花供应链经理",
-      "salary": "6-8k",
-      "city": "昆明",
-      "district": "官渡区",
-      "exp": "1-3年",
-      "edu": "本科",
-      "company": "云南花跃宝鲜花有限责任公司",
-      "industry": "批发/零售",
-      "domain": "物流/贸易/供应链服务",
-      "level": "经理",
-      "link": "https://www.liepin.com/job/1983884689.shtml",
-      "job_id": "83884689",
-      "tier": "related",
-      "matched": [
-        "供应链"
-      ],
-      "source": "猎聘·供应链"
-    },
-    {
-      "title": "采购主管/经理-矿山设备企业，月薪8-10k，工作地点昆明安宁；要求985/211学历",
-      "salary": "8-10k",
+      "title": "高级采购经理",
+      "salary": "15-30k",
       "city": "昆明",
       "district": "昆明",
-      "exp": "3-5年",
+      "exp": "5-10年",
       "edu": "本科",
-      "company": "某大型石化公司",
-      "industry": "石化",
+      "company": "某大型知名新材料公司",
+      "industry": "新材料,新能源",
       "domain": "化工/新材料/建材",
       "level": "经理",
-      "link": "https://www.liepin.com/a/83733099.shtml",
-      "job_id": "83733099",
+      "link": "https://www.liepin.com/a/81678011.shtml",
+      "job_id": "81678011",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6822,37 +6822,37 @@
       "source": "猎聘·采购"
     },
     {
-      "title": "供应链品控负责人（鲜花）",
-      "salary": "15-16k",
+      "title": "采购经理（上市集团公司，紧急！！！）",
+      "salary": "20-27k·15薪",
       "city": "昆明",
-      "district": "官渡区",
-      "exp": "5年以上",
-      "edu": "本科",
-      "company": "花伍科技",
-      "industry": "互联网,电子商务",
-      "domain": "半导体/电子/光电",
-      "level": "总监/负责人",
-      "link": "https://www.liepin.com/job/1983978953.shtml",
-      "job_id": "83978953",
+      "district": "昆明",
+      "exp": "经验不限",
+      "edu": "学历不限",
+      "company": "某苏州新能源公司",
+      "industry": "新能源",
+      "domain": "新能源/电池/光伏",
+      "level": "经理",
+      "link": "https://www.liepin.com/a/81788869.shtml",
+      "job_id": "81788869",
       "tier": "related",
       "matched": [
         "供应链"
       ],
-      "source": "猎聘·供应链"
+      "source": "猎聘·采购"
     },
     {
-      "title": "采购/矿山机械配件/985/211",
-      "salary": "8-10k",
+      "title": "采购助理",
+      "salary": "4-7k·13薪",
       "city": "昆明",
-      "district": "安宁",
-      "exp": "2年以上",
+      "district": "昆明-昆阳",
+      "exp": "1-3年",
       "edu": "本科",
-      "company": "某国内机械/设备公司",
-      "industry": "机械/设备",
-      "domain": "机械/装备/自动化",
-      "level": "未标注",
-      "link": "https://www.liepin.com/a/83733405.shtml",
-      "job_id": "83733405",
+      "company": "昆明腾洋光学仪器有限公司",
+      "industry": "仪器仪表",
+      "domain": "半导体/电子/光电",
+      "level": "专员/员",
+      "link": "https://www.liepin.com/job/1986005629.shtml",
+      "job_id": "86005629",
       "tier": "related",
       "matched": [
         "供应链"
@@ -6864,27 +6864,27 @@
   "core": 211,
   "related": 150,
   "domains": {
-    "机械/装备/自动化": 51,
-    "半导体/电子/光电": 50,
-    "其他/未标注": 47,
-    "化工/新材料/建材": 36,
-    "新能源/电池/光伏": 32,
-    "汽车/零部件": 31,
-    "食品/快消/农牧": 25,
-    "物流/贸易/供应链服务": 25,
-    "医药/医疗器械": 21,
-    "家居/家电/轻工": 20,
-    "纺织/服装": 12,
-    "地产/建筑": 11
+    "机械/装备/自动化": 52,
+    "半导体/电子/光电": 51,
+    "其他/未标注": 48,
+    "化工/新材料/建材": 37,
+    "汽车/零部件": 36,
+    "新能源/电池/光伏": 34,
+    "物流/贸易/供应链服务": 28,
+    "食品/快消/农牧": 23,
+    "医药/医疗器械": 20,
+    "家居/家电/轻工": 16,
+    "纺织/服装": 10,
+    "地产/建筑": 6
   },
   "levels": {
-    "未标注": 105,
-    "经理": 77,
-    "总监/负责人": 66,
-    "专员/员": 62,
-    "主管": 34,
-    "专家/资深": 17
+    "未标注": 97,
+    "经理": 90,
+    "总监/负责人": 61,
+    "专员/员": 58,
+    "主管": 35,
+    "专家/资深": 20
   },
   "errors": [],
-  "fetched_at": "2027-01-02T01:17:20+08:00"
+  "fetched_at": "2027-01-02T15:40:58+08:00"
 }
